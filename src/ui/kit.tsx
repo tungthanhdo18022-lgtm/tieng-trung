@@ -71,7 +71,7 @@ export function Stroke({ c, size = 160, auto, loop, light, mi = true, onClick }:
   const el = useRef<HTMLDivElement>(null); const w = useRef<HanziWriter | null>(null); const [bad, setBad] = useState(false);
   useEffect(() => {
     if (!el.current) return; el.current.innerHTML = ''; setBad(false); let live = true;
-    const h = HanziWriter.create(el.current, c, { width: size, height: size, padding: size * 0.07, showOutline: true, strokeColor: light ? '#ffffff' : cssv('--ink'), outlineColor: light ? 'rgba(255,255,255,.18)' : cssv('--line'), radicalColor: light ? '#ff9a8b' : cssv('--red'), strokeAnimationSpeed: 1.1, delayBetweenStrokes: 160, delayBetweenLoops: 2600, charDataLoader: (ch: string, ok: (d: any) => void) => { strokeData(ch).then((d) => live && ok(d)).catch(() => live && setBad(true)); } } as any);
+    const h = HanziWriter.create(el.current, c, { width: size, height: size, padding: size * 0.07, showOutline: true, strokeColor: light ? '#2b1000' : cssv('--ink'), outlineColor: light ? '#ffe3c4' : cssv('--line'), radicalColor: light ? '#ea5b00' : cssv('--pri-3'), strokeAnimationSpeed: 1.1, delayBetweenStrokes: 160, delayBetweenLoops: 2600, charDataLoader: (ch: string, ok: (d: any) => void) => { strokeData(ch).then((d) => live && ok(d)).catch(() => live && setBad(true)); } } as any);
     w.current = h; const calm = matchMedia('(prefers-reduced-motion: reduce)').matches; if (loop && !calm) h.loopCharacterAnimation(); else if (auto && !calm) h.animateCharacter();
     return () => { live = false; h.pauseAnimation?.(); };
   }, [c, size]);

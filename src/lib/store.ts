@@ -2,7 +2,7 @@ import { useSyncExternalStore } from 'react';
 import type { Card } from 'ts-fsrs';
 /** Toàn bộ tiến độ học, lưu trong trình duyệt của người học. */
 export type Profile = { done: boolean; name: string; mins: number; days: number[]; target: 1 | 2 | 3; date: string; start: 'zero' | 'pinyin' | 'h1' | 'h2'; region: 'bac' | 'trung' | 'nam'; quiet: boolean };
-export type Settings = { py: 'always' | 'new' | 'tap'; rate: number; theme: 'auto' | 'light' | 'dark'; autoplay: boolean; sfx: boolean; size: 0 | 1 | 2 };
+export type Settings = { py: 'always' | 'new' | 'tap'; rate: number; theme: 'auto' | 'light' | 'dark'; autoplay: boolean; sfx: boolean; size: 0 | 1 | 2; look?: number };
 export type SCard = { s: number; d: number; due: number; last: number; r: number; l: number; st: number; e: number; sc: number; ls: number };
 export type DayLog = { sec: number; n: number; ok: number; units: string[]; rev: number; speak: number; sk?: Record<string, [number, number, number]> };
 export type Mistake = { id: string; kind: string; word?: string; q: string; right: string; mine: string; day: string; fixed?: boolean; n?: number };
@@ -29,10 +29,12 @@ export const diffDays = (a: string, b: string) => Math.round((+parseDay(b) - +pa
 const KEY = 'tieng-trung.v1';
 export const fresh = (): State => ({
   v: 1, created: dayStr(), profile: { done: false, name: '', mins: 30, days: [1, 2, 3, 4, 5, 6, 0], target: 1, date: '', start: 'zero', region: 'bac', quiet: false },
-  set: { py: 'always', rate: 1, theme: 'auto', autoplay: true, sfx: true, size: 0 }, units: {}, cards: {}, star: [], skill: {}, sound: {}, log: {}, wrong: [], mock: [], plan: null, nv: {}, again: [], hw: {}, asks: [], given: [], saved: [], todayMins: null,
+  set: { py: 'always', rate: 1, theme: 'light', autoplay: true, sfx: true, size: 0, look: 2 }, units: {}, cards: {}, star: [], skill: {}, sound: {}, log: {}, wrong: [], mock: [], plan: null, nv: {}, again: [], hw: {}, asks: [], given: [], saved: [], todayMins: null,
 });
+/** Bộ màu mới (look 2) mặc định sáng: bản cũ đang "theo máy" thì chuyển sang sáng một lần, sau đó giữ đúng lựa chọn của người dùng */
+const looks = (c: Settings): Settings => (c.look === 2 ? c : { ...c, look: 2, theme: c.theme === 'dark' ? 'dark' : 'light' });
 function load(): State {
-  try { const j = JSON.parse(localStorage.getItem(KEY) || 'null'); if (j?.v === 1) { const f = fresh(); return { ...f, ...j, profile: { ...f.profile, ...j.profile }, set: { ...f.set, ...j.set } }; } } catch { /* dữ liệu hỏng thì bắt đầu lại */ }
+  try { const j = JSON.parse(localStorage.getItem(KEY) || 'null'); if (j?.v === 1) { const f = fresh(); return { ...f, ...j, profile: { ...f.profile, ...j.profile }, set: looks({ ...f.set, look: 0, ...j.set }) }; } } catch { /* dữ liệu hỏng thì bắt đầu lại */ }
   return fresh();
 }
 let state: State = load(); const subs = new Set<() => void>(); let timer = 0;
@@ -44,7 +46,7 @@ export function update(fn: (s: State) => State | void) {
 }
 window.addEventListener('pagehide', save); window.addEventListener('storage', (e) => { if (e.key === KEY && e.newValue) { state = load(); subs.forEach((f) => f()); } });
 export const useStore = <T,>(sel: (s: State) => T): T => useSyncExternalStore((f) => { subs.add(f); return () => subs.delete(f); }, () => sel(state));
-export function importState(txt: string) { const j = JSON.parse(txt); if (j?.v !== 1 || !j.profile) throw new Error('Tệp không đúng định dạng'); const f = fresh(); state = { ...f, ...j, profile: { ...f.profile, ...j.profile }, set: { ...f.set, ...j.set } }; save(); subs.forEach((x) => x()); }
+export function importState(txt: string) { const j = JSON.parse(txt); if (j?.v !== 1 || !j.profile) throw new Error('Tệp không đúng định dạng'); const f = fresh(); state = { ...f, ...j, profile: { ...f.profile, ...j.profile }, set: looks({ ...f.set, look: 0, ...j.set }) }; save(); subs.forEach((x) => x()); }
 export function resetAll() { state = fresh(); save(); subs.forEach((f) => f()); }
 
 const today = (s: State): DayLog => { const d = dayStr(); const cur = s.log[d] || { sec: 0, n: 0, ok: 0, units: [], rev: 0, speak: 0 }; const c = { ...cur }; s.log = { ...s.log, [d]: c }; return c; };

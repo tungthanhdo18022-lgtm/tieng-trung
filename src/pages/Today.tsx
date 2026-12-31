@@ -28,7 +28,7 @@ export function Today() {
   const curLesson = cur?.unit ? UNIT.get(cur.unit)?.lesson : undefined; const L = LESSONS.find((l) => l.id === curLesson); const slack = s.profile.date ? diffDays(sim.end, s.profile.date) : null;
   return <div className="stack l">
     <section className="hero">
-      <svg className="waves" viewBox="0 0 900 260" preserveAspectRatio="none" aria-hidden="true"><g fill="none" strokeWidth="2" strokeLinecap="round"><path d="M-10 70H230C300 70 300 40 420 40S560 150 640 160 800 80 910 60" stroke="#7fd1b6" strokeOpacity=".45" /><path d="M-10 190C90 188 150 120 260 96S400 210 500 214 640 120 760 118 860 190 910 230" stroke="#f0705e" strokeOpacity=".5" /><path d="M-10 230C120 240 200 160 330 170S520 240 640 236 800 170 910 160" stroke="#8fb0ff" strokeOpacity=".32" /></g></svg>
+      <svg className="waves" viewBox="0 0 900 260" preserveAspectRatio="none" aria-hidden="true"><g fill="none" strokeWidth="2" strokeLinecap="round"><path d="M-10 70H230C300 70 300 40 420 40S560 150 640 160 800 80 910 60" stroke="#fff" strokeOpacity=".55" /><path d="M-10 190C90 188 150 120 260 96S400 210 500 214 640 120 760 118 860 190 910 230" stroke="#e24a00" strokeOpacity=".45" /><path d="M-10 230C120 240 200 160 330 170S520 240 640 236 800 170 910 160" stroke="#fff6c9" strokeOpacity=".9" /></g></svg>
       <div className="stack">
         <div><p className="mute">{greet()}{s.profile.name ? `, ${s.profile.name}` : ''}. {fmtDay(today, true)}</p>
           <h1 style={{ marginTop: 6 }}>{!tasks.length ? 'Bạn đã học hết lộ trình' : left.length ? `Hôm nay: ${left.length} việc, ${leftMin} phút` : 'Xong bài hôm nay!'}</h1></div>
@@ -52,7 +52,7 @@ export function Today() {
       <section className="stack">
         <div className="card stack"><div className="row sp"><h3>Tuần này</h3><span className="tag a"><Fire size={18} weight="fill" />{st} ngày liền</span></div>
           <div className="week">{wk.map((d) => { const l = s.log[d], hit = !!l && (l.n > 0 || l.units.length > 0), off = !s.profile.days.includes(parseDay(d).getDay()); return <div key={d} className={`${hit ? 'hit' : ''}${off && !hit ? ' off' : ''}${d === today ? ' tod' : ''}`} title={l ? `${Math.round(l.sec / 60)} phút, ${l.n} câu` : off ? 'Ngày nghỉ' : ''}><div className="cell zh">{hit ? '学' : ''}</div>{WD[parseDay(d).getDay()]}</div>; })}</div></div>
-        <div className="card stack"><div className="row sp"><h3>Đường tới HSK {s.profile.target}</h3><a className="jade b" href="#/lo-trinh">Xem lịch</a></div>
+        <div className="card stack"><div className="row sp"><h3>Đường tới HSK {s.profile.target}</h3><a className="pri b" href="#/lo-trinh">Xem lịch</a></div>
           <div><div className="row sp" style={{ marginBottom: 6 }}><span>{learned} / {goal} từ đã học</span><span className="mute">{known} từ nhớ chắc</span></div><Bar v={learned / goal} /></div>
           <p>{sim.days.length ? <>Với {s.profile.mins} phút mỗi ngày, bạn học xong vào <b>{fmtDay(sim.end)}/{parseDay(sim.end).getFullYear()}</b>.</> : 'Bạn đã học xong toàn bộ bài của mục tiêu này. Giờ chỉ cần ôn và thi thử.'}</p>
           {slack != null && sim.days.length > 0 && <p className={slack >= 5 ? 'jade b' : 'red b'}>{slack >= 5 ? `Kịp ngày thi, còn dư ${slack} ngày để ôn.` : 'Chưa kịp ngày thi. Vào Lộ trình để chỉnh số phút.'}</p>}

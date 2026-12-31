@@ -22,10 +22,10 @@ function DialogueTab({ L }: { L: Lesson }) {
 }
 export function LessonPage({ id }: { id: string }) {
   const s = useStore((x) => x); const [tab, setTab] = useState<'plan' | 'w' | 'd' | 'g' | 'c'>('plan'); 
-  const L = lessonOf(id), P = packOf(id), S = STARTER.find((x) => x.id === id); if (!L && !P && !S) return <p>Không có bài này. <a className="jade b" href="#/lo-trinh">Về lộ trình</a></p>;
+  const L = lessonOf(id), P = packOf(id), S = STARTER.find((x) => x.id === id); if (!L && !P && !S) return <p>Không có bài này. <a className="pri b" href="#/lo-trinh">Về lộ trình</a></p>;
   const units = UNITS.filter((u) => u.lesson === id && u.kind !== 'mock' && u.kind !== 'k'); const next = units.find((u) => !isDone(s, u)); const ids = lessonIds(), at = ids.indexOf(id); const pr = lessonProgress(s, id); const words = wordsOf(id);
   return <div className="stack l">
-    <header className="stack s"><p className="mute"><a href="#/lo-trinh" className="jade b">Lộ trình</a> · {lessonLabel(id)}</p><h1>{L?.title || P?.title || S?.title}</h1>{L && <p className="zh" style={{ fontSize: 26 }}>{L.zh}</p>}<p className="mute">{L?.sub || S?.sub || `25 từ ${LV_NAME(3)}, mỗi từ có câu ví dụ, cách viết và bài tập.`}</p><div style={{ maxWidth: 420 }}><Bar v={pr} /></div>
+    <header className="stack s"><p className="mute"><a href="#/lo-trinh" className="pri b">Lộ trình</a> · {lessonLabel(id)}</p><h1>{L?.title || P?.title || S?.title}</h1>{L && <p className="zh" style={{ fontSize: 26 }}>{L.zh}</p>}<p className="mute">{L?.sub || S?.sub || `25 từ ${LV_NAME(3)}, mỗi từ có câu ví dụ, cách viết và bài tập.`}</p><div style={{ maxWidth: 420 }}><Bar v={pr} /></div>
       {next && <div style={{ marginTop: 8 }}><a className="btn p" href={`#/hoc/${next.id}`}>{pr ? 'Học tiếp' : 'Bắt đầu'}: {next.title.toLowerCase()}</a></div>}</header>
     {!S && <Seg v={tab} set={setTab} items={L ? [['plan', 'Cách học'], ['w', 'Từ vựng'], ['d', 'Hội thoại'], ['g', 'Ngữ pháp'], ['c', 'Chữ viết']] : [['plan', 'Cách học'], ['w', 'Từ vựng']]} />}
     {(tab === 'plan' || S) && <div className="grid2" style={{ alignItems: 'start' }}>

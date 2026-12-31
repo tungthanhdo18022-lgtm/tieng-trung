@@ -23,7 +23,7 @@ import { Sheet } from './ui/kit';
 const read = () => decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('?')[0].split('/');
 export const go = (h: string) => { location.hash = '#/' + h; };
 const NAV = [['', 'Hôm nay', House], ['lo-trinh', 'Lộ trình', Path], ['phat-am', 'Phát âm', Microphone], ['tu-vung', 'Từ vựng', Books], ['luyen', 'Luyện tập', Barbell], ['thi', 'Thi thử', Exam], ['tien-bo', 'Tiến bộ', ChartLineUp], ['cach-hoc', 'Cách học', BookOpenText], ['cai-dat', 'Cài đặt', GearSix]] as const;
-const Logo = () => <a className="logo" href="#/"><svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="17" fill="var(--deep)" /><path d="M32 9v46M9 32h46" stroke="#5fae97" strokeOpacity=".45" strokeWidth="1.4" strokeDasharray="3 3" /><path d="M14 22h36" stroke="#e9f6f0" strokeWidth="5" strokeLinecap="round" /><path d="M14 48C22 47 25 33 32 33s6 11 11 11 6-7 7-11" stroke="#f0705e" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" fill="none" /></svg><span>Hán Mỗi Ngày</span></a>;
+const Logo = () => <a className="logo" href="#/"><svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="17" fill="#ff7a14" /><path d="M36 13c2-7 9-9 15-7-1 7-7 11-15 7Z" fill="#17913f" /><path d="M13 27h38" stroke="#fff" strokeWidth="5.4" strokeLinecap="round" fill="none" /><path d="M13 51C21 50 25 37 32 37s6 10 11 10 6-6 8-10" stroke="#fff" strokeWidth="5.4" strokeLinecap="round" strokeLinejoin="round" fill="none" /></svg><span>Hán Mỗi Ngày</span></a>;
 export function App() {
   const [r, setR] = useState(read); const set = useStore((s) => s.set); const done = useStore((s) => s.profile.done);
   useEffect(() => { const f = () => { stop(); setR(read()); window.scrollTo(0, 0); }; window.addEventListener('hashchange', f); const v = () => { if (!document.hidden) ensurePlan(); }; document.addEventListener('visibilitychange', v); return () => { window.removeEventListener('hashchange', f); document.removeEventListener('visibilitychange', v); }; }, []);
@@ -41,6 +41,6 @@ export function App() {
       <main className="main" key={r.join('/')}>{page}</main>
     </div>
     <nav className="tabbar" aria-label="Trang chính">{NAV.slice(0, 5).map(([h, l, I]) => <a key={h} href={`#/${h}`} className={on === h ? 'on' : ''} aria-current={on === h ? 'page' : undefined}><I size={25} weight={on === h ? 'fill' : 'duotone'} />{l === 'Luyện tập' ? 'Luyện' : l}</a>)}</nav>
-    {more && <Sheet label="Trang khác" onClose={() => setMore(false)}><nav className="menu" aria-label="Trang khác">{NAV.slice(5).map(([h, l, I]) => <a key={h} href={`#/${h}`} onClick={() => setMore(false)}><I size={26} weight="duotone" className="jade" />{l}</a>)}</nav></Sheet>}
+    {more && <Sheet label="Trang khác" onClose={() => setMore(false)}><nav className="menu" aria-label="Trang khác">{NAV.slice(5).map(([h, l, I]) => <a key={h} href={`#/${h}`} onClick={() => setMore(false)}><I size={26} weight="duotone" className="pri" />{l}</a>)}</nav></Sheet>}
   </div>;
 }
