@@ -33,8 +33,10 @@ npm run build
 
 ## Đưa lên GitHub Pages
 
-1. Vào **Settings → Pages** của kho mã, mục **Source** chọn **GitHub Actions**.
-2. Mỗi lần đẩy code lên nhánh `main`, web tự kiểm tra nội dung rồi tự cập nhật.
+1. Tài khoản GitHub miễn phí chỉ mở được Pages cho kho **Public**. Kho đang để Private thì vào **Settings → General**, kéo xuống cuối trang, chọn **Change visibility**.
+2. Vào **Settings → Pages**, mục **Source** chọn **GitHub Actions**.
+3. Vào tab **Actions**, mở lần chạy gần nhất rồi bấm **Re-run all jobs**.
+4. Từ đó mỗi lần đẩy code lên nhánh `main`, web tự kiểm tra nội dung rồi tự cập nhật.
 
 Micro chỉ hoạt động trên địa chỉ `https://` (GitHub Pages có sẵn) hoặc `localhost`.
 
