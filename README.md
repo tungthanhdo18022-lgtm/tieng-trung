@@ -1,5 +1,7 @@
 # Hán Mỗi Ngày
 
+**Mở web: https://tungthanhdo18022-lgtm.github.io/tieng-trung/**
+
 Web học tiếng Trung cho người Việt bắt đầu từ con số 0, theo chuẩn HSK 3.0 (đề cương 11/2025, thi từ 7/2026). Toàn bộ hướng dẫn bằng tiếng Việt. Không cần tài khoản, không có máy chủ: tiến độ và giọng nói nằm trên máy người học.
 
 ## Có gì bên trong
@@ -34,7 +36,7 @@ npm run build
 ## Đưa lên GitHub Pages
 
 1. Tài khoản GitHub miễn phí chỉ mở được Pages cho kho **Public**. Kho đang để Private thì vào **Settings → General**, kéo xuống cuối trang, chọn **Change visibility**.
-2. Vào **Settings → Pages**, mục **Source** chọn **GitHub Actions**.
+2. Vào **Settings → Pages**, mục **Source** chọn **GitHub Actions**. Để ở "Deploy from a branch" thì trang sẽ trắng.
 3. Vào tab **Actions**, mở lần chạy gần nhất rồi bấm **Re-run all jobs**.
 4. Từ đó mỗi lần đẩy code lên nhánh `main`, web tự kiểm tra nội dung rồi tự cập nhật.
 

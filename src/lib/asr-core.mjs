@@ -91,7 +91,7 @@ export function align(m, y) {
 }
 const ph = (s) => (s.i ? [PI[s.i], PI['F' + s.f]] : [PI['F' + s.f]]);
 // Tham số hiệu chỉnh, đo trên giọng người thật không dùng khi huấn luyện (xem tests/asr.test.mjs)
-export const CAL = { i: { m: 5.12, k: 0.334 }, f: { m: 4.74, k: 0.317 }, n: { m: 4.47, k: 0.228 }, t: { m: 3.47, k: 0.401 } };
+export const CAL = { i: { m: 5.54, k: 0.283 }, f: { m: 4.74, k: 0.354 }, n: { m: 5.16, k: 0.684 }, t: { m: 2.99, k: 0.353 } };
 /** hai vần chỉ khác nhau đuôi n / ng: tai máy còn yếu nên có mức hiệu chỉnh riêng */
 export const twin = (a, b) => a !== b && (a + 'g' === b || b + 'g' === a);
 const conf = (d, c) => Math.round(100 / (1 + Math.exp(-(d + c.m) * c.k * 1.6)));
