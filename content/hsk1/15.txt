@@ -1,0 +1,66 @@
+# Thế giới quanh ta | 我们的世界 | Tổng hợp HSK 1
+goal: Chỉ định đồ vật với cái nào, những cái này
+goal: Nói thứ tự với 第
+goal: Ghép mọi mẫu câu đã học thành đoạn giới thiệu bản thân
+[words]
+第 | thứ (số thứ tự) | 今天 我们 学习 第 十五 课 。 | Hôm nay chúng ta học bài thứ mười lăm.
+大学生 | sinh viên đại học | 我 哥哥 是 大学生 。 | Anh trai tôi là sinh viên.
+中学生 | học sinh trung học | 她 是 中学生 。 | Cô ấy là học sinh trung học.
+小学生 | học sinh tiểu học | 小学生 四 点 下课 。 | Học sinh tiểu học bốn giờ tan học.
+小朋友 | em nhỏ, bạn nhỏ | 小朋友 ， 你 几 岁 ？ | Bé ơi, cháu mấy tuổi?
+它 | nó (vật, con vật) | 它 是 我 的 狗 。 | Nó là chó của tôi.
+它们 | chúng nó (vật, con vật) | 它们 都 在 睡觉 。 | Chúng nó đều đang ngủ.
+哪个 | cái nào | 你 喜欢 哪个 ？ | Bạn thích cái nào?
+哪些 | những cái nào | 哪些 是 你 的 书 ？ | Những quyển nào là sách của bạn?
+这些 | những cái này | 这些 水果 很 便宜 。 | Những hoa quả này rất rẻ.
+那些 | những cái kia | 那些 人 是 谁 ？ | Những người kia là ai?
+有的 | có cái, có người | 有的 人 喜欢 猫 ， 有的 人 喜欢 狗 。 | Có người thích mèo, có người thích chó.
+有些 | có một số | 有些 字 我 不 认识 。 | Có một số chữ tôi không biết.
+一半 | một nửa | 一半 学生 是 女 的 。 | Một nửa học sinh là nữ.
+新 | mới | 这 是 我 的 新 手机 。 | Đây là điện thoại mới của tôi.
+店 | cửa hàng, tiệm | 这 家 店 的 东西 很 贵 。 | Đồ ở tiệm này rất đắt.
+少 | ít | 今天 人 很 少 。 | Hôm nay ít người.
+一下 | một chút, một lát | 请 你 看 一下 。 | Mời bạn xem một chút.
+不要 | đừng, không nên | 你 不要 说 了 。 | Bạn đừng nói nữa.
+女士 | bà, cô (lịch sự) | 王 女士 ， 您 好 ！ | Chào cô Vương ạ!
+[dialogue] Minh tự giới thiệu trước lớp
+W | 今天 是 第 十五 课 。 阿明 ， 请 你 说 一下 你 的 家 。 | Hôm nay là bài 15. Minh, mời em kể một chút về gia đình.
+M | 大家 好 ！ 我 叫 阿明 ， 是 越南 人 ， 今年 二十二 岁 。 | Chào mọi người! Mình tên là Minh, người Việt Nam, năm nay hai mươi hai tuổi.
+M | 我 家 有 五 口 人 。 爸爸 是 医生 ， 妈妈 在 公司 工作 。 | Nhà mình có năm người. Bố là bác sĩ, mẹ làm ở công ty.
+M | 我 有 两 个 妹妹 ， 她们 都 是 中学生 。 | Mình có hai em gái, đều là học sinh trung học.
+W | 你 喜欢 做 什么 ？ | Em thích làm gì?
+M | 我 喜欢 看 电影 、 唱 歌 。 我 还 想 去 上海 玩 。 | Em thích xem phim, hát. Em còn muốn đi Thượng Hải chơi.
+W | 你 的 中文 真 好 ！ | Tiếng Trung của em tốt thật!
+M | 谢谢 老师 ！ | Em cảm ơn cô!
+[questions]
+Bố Minh làm nghề gì? | Bác sĩ | Giáo viên | Nhân viên công ty
+Minh còn muốn làm gì? | Đi Thượng Hải chơi | Đi Bắc Kinh học | Mua điện thoại mới
+[grammar]
+## Cái này, cái kia, cái nào | 这 / 那 / 哪 + (số) + lượng từ
+Đi với danh từ thì cần lượng từ: 这个人, 那本书. Số nhiều thay lượng từ bằng 些: 这些书.
++ 这些 书 是 谁 的 ？ | Những quyển sách này của ai?
++ 你 要 哪 本 ？ | Bạn muốn quyển nào?
+! 这些 本 书 > 这些 书 > Đã có 些 thì bỏ lượng từ.
+## Số thứ tự | 第 + số + lượng từ
+第 biến số đếm thành số thứ tự, giống "thứ" trong tiếng Việt.
++ 第 一 本 是 我 的 。 | Quyển thứ nhất là của tôi.
++ 我 是 第 二 个 到 的 。 | Tôi là người đến thứ hai.
+! 第 两 个 > 第 二 个 > Sau 第 dùng 二, không dùng 两.
+## Có người..., có người... | 有的…，有的…
+Chia một nhóm thành nhiều phần để so sánh.
++ 有的 学生 说 中文 ， 有的 说 越南语 。 | Có học sinh nói tiếng Trung, có người nói tiếng Việt.
++ 有的 人 喜欢 喝 茶 ， 有的 人 喜欢 喝 牛奶 。 | Có người thích uống trà, có người thích uống sữa.
+[quiz]
+今天 学习 ___ 十 课 。 | 第 ; 些 ; 个 | Hôm nay học bài thứ mười. | Số thứ tự dùng 第.
+___ 水果 多少 钱 ？ | 这些 ; 这个 些 ; 哪儿 | Những hoa quả này bao nhiêu tiền? | Số nhiều dùng 这些.
+___ 人 喜欢 茶 ， 有的 人 喜欢 水 。 | 有的 ; 哪些 ; 一半儿 | Có người thích trà, có người thích nước. | 有的…，有的….
+你 喜欢 ___ 手机 ？ | 哪个 ; 谁 ; 几 | Bạn thích điện thoại nào? | Chọn trong nhiều thứ dùng 哪个.
+我 的 狗 两 岁 ， ___ 很 好玩儿 。 | 它 ; 他 ; 她 | Chó của tôi hai tuổi, nó vui lắm. | Con vật dùng 它.
+[chars]
+中 | Nét sổ xuyên qua chính giữa ô vuông: ở giữa.
+半 | Một nét sổ chia đôi hai bên bằng nhau: một nửa.
+爱 | Bàn tay 爫 che chở bạn bè 友 dưới mái nhà 冖: yêu thương.
+八 | Hai nét tách ra hai phía, như chia đồ làm hai phần: tám (vốn nghĩa là chia).
+她 | 女 (nữ) + 也: cô ấy.
+百 | 一 (một) + 白: một trăm.
+[note] Xong bài này là bạn đã học đủ 300 từ HSK 1. Hãy thử đứng trước gương nói đoạn giới thiệu của Minh, thay bằng thông tin của chính bạn.

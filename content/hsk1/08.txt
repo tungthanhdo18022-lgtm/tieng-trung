@@ -1,0 +1,66 @@
+# Ăn gì, uống gì? | 吃什么？喝什么？ | Đồ ăn, thức uống
+goal: Gọi tên món ăn, đồ uống quen thuộc
+goal: Nói muốn gì với 想 và 要
+goal: Dùng đúng 杯, 个, 一些
+[words]
+喝 | uống | 你 想 喝 什么 ？ | Bạn muốn uống gì?
+水 | nước | 我 想 喝 水 。 | Tôi muốn uống nước.
+茶 | trà | 爸爸 爱 喝 茶 。 | Bố thích uống trà. | 艹 (cỏ) trên đầu: trà là lá cây.
+牛奶 | sữa bò | 孩子 早上 喝 牛奶 。 | Buổi sáng con uống sữa.
+米饭 | cơm trắng | 我 要 一 个 米饭 。 | Cho tôi một phần cơm.
+饭 | cơm, bữa ăn | 你 吃 饭 了 吗 ？ | Bạn ăn cơm chưa?
+菜 | món ăn, rau | 这 个 菜 很 好吃 。 | Món này rất ngon.
+面包 | bánh mì | 早饭 我 吃 面包 。 | Bữa sáng tôi ăn bánh mì.
+面条儿 | mì sợi | 我 不 想 吃 面条儿 。 | Tôi không muốn ăn mì.
+包子 | bánh bao | 我 买 了 两 个 包子 。 | Tôi đã mua hai cái bánh bao.
+饺子 | sủi cảo | 妈妈 做 的 饺子 真 好吃 。 | Sủi cảo mẹ làm ngon thật.
+鸡蛋 | trứng gà | 我 吃 了 一 个 鸡蛋 。 | Tôi đã ăn một quả trứng.
+苹果 | táo | 这些 苹果 很 大 。 | Những quả táo này rất to.
+水果 | hoa quả | 我 想 买 一些 水果 。 | Tôi muốn mua ít hoa quả.
+杯子 | cái cốc | 这 是 谁 的 杯子 ？ | Đây là cốc của ai?
+好吃 | ngon (đồ ăn) | 妈妈 做 的 菜 很 好吃 。 | Món mẹ nấu rất ngon. | 好 + động từ = "dễ/đáng": 好吃 ngon, 好看 đẹp, 好听 hay.
+想 | muốn; nhớ; nghĩ | 我 想 吃 饺子 。 | Tôi muốn ăn sủi cảo.
+要 | cần, muốn (dứt khoát) | 我 要 一 杯{bēi} 茶 。 | Cho tôi một cốc trà.
+一些 | một ít, một số | 桌子 上 有 一些 水果 。 | Trên bàn có ít hoa quả.
+些 | vài, những | 这 些 是 什么 ？ | Những thứ này là gì?
+[dialogue] Ở quán ăn nhỏ
+S | 你们 好 ！ 你们 吃 什么 ？ | Chào hai bạn! Hai bạn ăn gì ạ?
+M | 你 想 吃 什么 ？ | Bạn muốn ăn gì?
+L | 我 想 吃 饺子 。 这 家 的 饺子 很 好吃 。 | Mình muốn ăn sủi cảo. Sủi cảo quán này ngon lắm.
+M | 好 ， 我们 要 三十 个 饺子 。 我 还 要 一 个 鸡蛋 。 | Được, cho bọn em ba mươi cái sủi cảo. Em thêm một quả trứng nữa.
+S | 喝 什么 ？ | Uống gì ạ?
+L | 我 喝 水 ， 他 喝 茶 。 谢谢 ！ | Em uống nước, bạn ấy uống trà. Cảm ơn ạ!
+S | 不客气 ！ | Không có gì ạ!
+[questions]
+Họ gọi bao nhiêu cái sủi cảo? | 30 | 3 | 13
+Minh uống gì? | Trà | Nước | Sữa
+[grammar]
+## Muốn: 想 nhẹ nhàng, 要 dứt khoát | 想 / 要 + động từ
+想 là mong muốn, nghe mềm mại. 要 là quyết rồi hoặc yêu cầu, hay dùng khi gọi món. Phủ định của cả hai thường là 不想.
++ 我 想 喝 茶 。 | Tôi muốn uống trà.
++ 我 要 两 个 包子 。 | Cho tôi hai cái bánh bao.
+! 我 不 要 吃 面条儿 (nghe hơi gắt) > 我 不 想 吃 面条儿 。 > Từ chối nhẹ nhàng nên dùng 不想.
+## Lượng từ 杯 và 个 | số + lượng từ + đồ ăn
+Đồ uống tính theo cốc: 一杯茶. Bánh, trứng, quả tính theo cái: 一个包子.
++ 三 杯{bēi} 水 | ba cốc nước
++ 两 个 苹果 | hai quả táo
+## Nhiều nhưng không đếm: 一些 | 一些 + danh từ
+一些 là "một ít, một vài", không đi thêm lượng từ nào khác.
++ 我 买 一些 水果 。 | Tôi mua ít hoa quả.
++ 桌子 上 有 一些 面包 。 | Trên bàn có một ít bánh mì.
++ 我 还 想 买 一些 鸡蛋 。 | Tôi còn muốn mua ít trứng nữa.
+! 一些 个 苹果 > 一些 苹果 > Sau 一些 không thêm 个.
+[quiz]
+我 想 ___ 水 。 | 喝 ; 吃 ; 写 | Tôi muốn uống nước. | Nước thì uống: 喝.
+我 要 一 ___ 茶 。 | 杯 ; 口 ; 岁 | Cho tôi một cốc trà. | Trà đếm bằng cốc 杯.
+妈妈 做 的 菜 真 ___ ！ | 好吃 ; 高兴 ; 忙 | Món mẹ nấu ngon thật! | Khen đồ ăn dùng 好吃.
+我 不 ___ 吃 面包 。 | 想 ; 的 ; 是 | Tôi không muốn ăn bánh mì. | Từ chối nhẹ nhàng: 不想 + động từ.
+我 买 了 ___ 苹果 。 | 一些 ; 几 ; 多 | Tôi đã mua ít táo. | 一些 + danh từ, không cần lượng từ.
+[chars]
+水 | Dòng nước ở giữa, hai bên là những tia nước bắn ra.
+茶 | 艹 (cỏ) + 人 (người) + 木 (cây): người đứng giữa cỏ cây hái trà.
+饭 | 饣(đồ ăn) + 反 (fǎn, gợi âm): thứ để ăn, đọc gần giống "phản".
+大 | Người dang rộng hai tay hai chân: to lớn.
+小 | Một nét sổ và hai chấm nhỏ hai bên: bé tí.
+口 | Hình cái miệng đang mở.
+[note] Vào quán ăn, người Trung thường gọi món bằng câu 我要… rất tự nhiên, không bị coi là thiếu lịch sự. Thêm 谢谢 ở cuối là đủ.

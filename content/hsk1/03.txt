@@ -1,0 +1,66 @@
+# Gia đình tôi | 我的家 | Nói về các thành viên trong nhà
+goal: Giới thiệu người thân trong gia đình
+goal: Nói có và không có với 有 / 没有
+goal: Dùng 的 để nói "của"
+[words]
+家 | nhà, gia đình | 我 爱 我 的 家 。 | Tôi yêu gia đình tôi.
+家人 | người nhà | 他们 是 我 的 家人 。 | Họ là người nhà của tôi.
+有 | có | 我 有 一 个 哥哥 。 | Tôi có một anh trai.
+没有 | không có, chưa | 我 没有 妹妹 。 | Tôi không có em gái. | Phủ định của 有 luôn là 没有, không bao giờ là 不有.
+爸爸 | bố | 我 爸爸 是 老师 。 | Bố tôi là giáo viên.
+妈妈 | mẹ | 我 爱 妈妈 。 | Con yêu mẹ.
+哥哥 | anh trai | 你 哥哥 叫 什么 名字 ？ | Anh trai bạn tên là gì?
+姐姐 | chị gái | 她 是 我 姐姐 。 | Chị ấy là chị gái tôi.
+弟弟 | em trai | 我 弟弟 是 小学生 。 | Em trai tôi là học sinh tiểu học.
+妹妹 | em gái | 你 有 妹妹 吗 ？ | Bạn có em gái không?
+儿子 | con trai | 王 老师 有 一 个 儿子 。 | Cô Vương có một con trai.
+女儿 | con gái | 他 女儿 很 漂亮 。 | Con gái anh ấy rất xinh.
+孩子 | con, trẻ con | 他们 有 两 个 孩子 。 | Họ có hai người con.
+谁 | ai | 她 是 谁 ？ | Cô ấy là ai?
+的 | của; (nối từ bổ nghĩa) | 这 是 我 的 书 。 | Đây là sách của tôi.
+和 | và, với | 我 和 哥哥 都 是 学生 。 | Tôi và anh trai đều là học sinh.
+这 | đây, này | 这 是 我 妈妈 。 | Đây là mẹ tôi.
+那 | kia, đó | 那 是 谁 的 家 ？ | Kia là nhà của ai?
+爱 | yêu | 爸爸 妈妈 爱 我们 。 | Bố mẹ yêu chúng tôi.
+两 | hai (dùng khi đếm) | 我 有 两 个 姐姐 。 | Tôi có hai chị gái.
+[dialogue] Xem ảnh gia đình của Minh
+L | 这 是 你 的 家人 吗 ？ | Đây là gia đình bạn à?
+M | 对 。 这 是 我 爸爸 ， 那 是 我 妈妈 。 | Đúng rồi. Đây là bố mình, kia là mẹ mình.
+L | 她 是 谁 ？ 她 很 漂亮 ！ | Cô ấy là ai vậy? Xinh quá!
+M | 她 是 我 姐姐 。 | Chị ấy là chị gái mình.
+L | 你 有 哥哥 吗 ？ | Bạn có anh trai không?
+M | 我 没有 哥哥 ， 我 有 两 个 妹妹 。 你 呢 ？ | Mình không có anh trai, mình có hai em gái. Còn bạn?
+L | 我 有 一 个 弟弟 。 | Mình có một em trai.
+[questions]
+Minh có mấy em gái? | Hai | Một | Không có
+Ai có một em trai? | Lý Nguyệt | Minh | Chị của Minh
+[grammar]
+## Nói "của" bằng 的 | Người sở hữu + 的 + vật
+Thứ tự ngược tiếng Việt: "sách của tôi" nói là "tôi 的 sách". Với người thân và nơi mình gắn bó, thường bỏ 的: 我妈妈, 我家.
++ 这 是 老师 的 书 。 | Đây là sách của thầy/cô.
++ 她 是 我 姐姐 。 | Chị ấy là chị gái tôi.
+! 书 的 我 > 我 的 书 > Người sở hữu luôn đứng trước 的.
+## Có và không có | 有 ↔ 没有
+有 là "có". Phủ định dùng 没 chứ không dùng 不.
++ 我 有 一 个 弟弟 。 | Tôi có một em trai.
++ 他 没有 孩子 。 | Anh ấy không có con.
+! 我 不 有 哥哥 。 > 我 没有 哥哥 。 > 有 chỉ phủ định bằng 没.
+## 二 hay 两? | 两 + lượng từ
+Đếm số 1, 2, 3 thì đọc 二. Đếm người hoặc vật (có lượng từ theo sau) thì dùng 两.
++ 两 个 人 | hai người
++ 两 个 孩子 | hai đứa con
+! 二 个 人 > 两 个 人 > Trước lượng từ 个 phải dùng 两.
+[quiz]
+我 ___ 有 妹妹 。 | 没 ; 不 ; 很 | Tôi không có em gái. | 有 phủ định bằng 没.
+这 是 我 ___ 书 。 | 的 ; 和 ; 有 | Đây là sách của tôi. | 的 nối người sở hữu với đồ vật.
+他 有 ___ 个 孩子 。 | 两 ; 二 ; 谁 | Anh ấy có hai người con. | Trước lượng từ dùng 两.
+她 是 ___ ？ | 谁 ; 哪 ; 吗 | Cô ấy là ai? | 谁 dùng để hỏi người.
+我 ___ 姐姐 都 是 老师 。 | 和 ; 的 ; 有 | Tôi và chị gái đều là giáo viên. | 和 nối hai danh từ.
+[chars]
+家 | 宀 (mái nhà) + 豕 (con lợn): thời xưa dưới mái nhà có nuôi lợn là một gia đình.
+有 | Bàn tay cầm miếng thịt 月: trong tay có đồ, nghĩa là có.
+爸 | 父 (bố) + 巴 (ba, gợi âm): gọi bố là "bà".
+妈 | 女 (phụ nữ) + 马 (mǎ, gợi âm): người phụ nữ đọc gần giống "ma".
+那 | Phần bên phải 阝là vùng đất: chỉ ra chỗ kia.
+的 | 白 (trắng) + 勺 (cái muỗng): chữ xuất hiện nhiều nhất trong tiếng Trung.
+[note] Gọi anh chị em phải phân biệt trai gái và trên dưới giống tiếng Việt: 哥哥, 姐姐, 弟弟, 妹妹. Âm thứ hai đọc nhẹ và ngắn (thanh nhẹ).

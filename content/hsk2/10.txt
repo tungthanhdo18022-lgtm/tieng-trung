@@ -1,0 +1,66 @@
+# Sắp Tết rồi! | 快要过年了！ | Lễ tết, kế hoạch và ước mong
+goal: Nói việc sắp xảy ra với 快要…了
+goal: Chúc mừng sinh nhật, năm mới
+goal: Nói hai việc xảy ra liền nhau với 一…就…
+[words]
+生日 | sinh nhật | 今天 是 我 妹妹 的 生日 。 | Hôm nay là sinh nhật em gái tôi.
+快乐 | vui vẻ | 生日 快乐 ！ | Chúc mừng sinh nhật!
+过年 | ăn Tết | 我们 一起 过年 吧 。 | Mình cùng ăn Tết đi.
+送 | tặng; tiễn | 我 送 给 妈妈 一些 花 。 | Tôi tặng mẹ ít hoa.
+希望 | hy vọng | 我 希望 你 天 天 快乐 。 | Mong bạn ngày nào cũng vui.
+就 | thì, là, ngay | 我 一会儿 就 来 。 | Lát nữa tôi đến ngay.
+正 | đang, đúng lúc | 我 正 想 给 你 打电话 呢 。 | Tôi đang định gọi cho bạn đây.
+时 | khi, lúc (văn viết) | 上课 时 不要 看 手机 。 | Khi học đừng xem điện thoại.
+周 | tuần | 下 周 我们 考试 。 | Tuần sau chúng tôi thi.
+快要 | sắp | 快要 下雨 了 。 | Sắp mưa rồi.
+记得 | nhớ (ra, giữ trong đầu) | 你 还 记得 我 吗 ？ | Bạn còn nhớ tôi không?
+可能 | có thể, có lẽ | 他 可能 不 来 了 。 | Có lẽ anh ấy không đến nữa.
+事情 | sự việc, chuyện | 这 件 事情 我 知道 。 | Chuyện này tôi biết.
+小时候 | hồi nhỏ | 我 小时候 住 在 河内 。 | Hồi nhỏ tôi sống ở Hà Nội.
+从小 | từ nhỏ | 她 从小 就 喜欢 画 画 。 | Cô ấy thích vẽ từ nhỏ.
+上网 | lên mạng | 别 上网 了 ， 去 睡觉 吧 。 | Đừng lên mạng nữa, đi ngủ đi.
+万 | mười nghìn, vạn | 这个 车 二十万 块 。 | Cái xe này hai trăm nghìn tệ. | Người Trung đếm theo "vạn": 20 vạn = 200.000.
+名 | (lượng từ) người (nghề nghiệp) | 他 是 一 名 医生 。 | Anh ấy là một bác sĩ.
+拿 | cầm, lấy | 请 帮 我 拿 一下 书包 。 | Cầm giúp tôi cái cặp.
+地{de} | (nối trạng ngữ với động từ) một cách | 孩子 们 高兴 地 唱 着 歌 。 | Bọn trẻ vui vẻ hát.
+[dialogue] Trước thềm năm mới
+L | 快要 过年 了 ， 你 准备 做 什么 ？ | Sắp Tết rồi, bạn định làm gì?
+M | 我 想 回 越南 ， 跟 家人 一起 过年 。 | Mình muốn về Việt Nam ăn Tết với gia đình.
+L | 越南 也 过年 吗 ？ | Việt Nam cũng ăn Tết à?
+M | 对 ！ 小时候 ， 一 过年 奶奶 就 给 我 红包{hóngbāo} 。 | Đúng rồi! Hồi nhỏ, cứ Tết là bà cho mình lì xì.
+L | 真 有意思 ， 跟 中国 一样{yíyàng} ！ 你 什么 时候 走 ？ | Thú vị thật, giống Trung Quốc! Khi nào bạn đi?
+M | 下 周 就 走 。 我 可能 二 月 十 号 回来 。 | Tuần sau mình đi. Có lẽ mùng 10 tháng 2 mình quay lại.
+L | 记得 给 我 打电话 ！ 新 年 快乐 ！ | Nhớ gọi cho mình nhé! Chúc mừng năm mới!
+M | 新 年 快乐 ！ 希望 你 天 天 高兴 ！ | Chúc mừng năm mới! Mong bạn ngày nào cũng vui!
+[questions]
+Minh định ăn Tết ở đâu? | Việt Nam | Trung Quốc | Thượng Hải
+Khi nào Minh đi? | Tuần sau | Ngày mai | Tháng sau
+[grammar]
+## Sắp... rồi | 快要 / 要 / 就要 + động từ + 了
+Việc sắp xảy ra trong thời gian ngắn. Nếu có thời gian cụ thể thì dùng 就要…了, không dùng 快要.
++ 火车 快要 到 了 。 | Tàu sắp đến rồi.
++ 我们 下 周 就 要 考试 了 。 | Tuần sau chúng tôi thi rồi.
+! 明天 快要 考试 了 。 > 明天 就 要 考试 了 。 > Có mốc thời gian thì dùng 就要.
+## Hễ... là... | 一 + việc 1 + 就 + việc 2
+Việc hai xảy ra ngay sau việc một.
++ 我 一 下课 就 回 家 。 | Tôi vừa tan học là về nhà.
++ 他 一 看 书 就 想 睡觉 。 | Anh ấy cứ đọc sách là buồn ngủ.
+## Ba chữ "de" | 的 + danh từ · động từ + 得 · 地 + động từ
+Đọc giống nhau, viết khác nhau: 的 đứng trước danh từ (我的书), 得 đứng sau động từ (跑得快), 地 đứng trước động từ (高兴地说).
++ 他 高兴 地 说 ：“ 谢谢 ！” | Anh ấy vui vẻ nói: "Cảm ơn!"
++ 妈妈 慢慢 地 走 。 | Mẹ đi chậm rãi.
+! 他 高兴 的 说 。 > 他 高兴 地 说 。 > Trước động từ dùng 地.
+[quiz]
+火车 ___ 到 了 。 | 快要 ; 已经 要 ; 正 | Tàu sắp đến rồi. | Mẫu 快要…了.
+我 一 到 家 ___ 睡觉 了 。 | 就 ; 还 ; 也 | Tôi vừa về đến nhà là ngủ luôn. | Mẫu 一…就….
+他 高兴 ___ 笑 了 。 | 地 ; 的 ; 得 | Anh ấy vui vẻ cười. | Trước động từ dùng 地.
+生日 ___ ！ | 快乐 ; 希望 ; 过年 | Chúc mừng sinh nhật! | Lời chúc: 生日快乐.
+他 ___ 不 来 了 ， 外面 下雨 呢 。 | 可能 ; 记得 ; 从小 | Có lẽ anh ấy không đến nữa, ngoài trời đang mưa. | Phỏng đoán dùng 可能.
+[chars]
+快 | 忄(tim) + 夬: tim đập nhanh.
+乐 | Hình cây đàn: âm nhạc làm người ta vui.
+送 | 辶 (bước đi) + 关: đi tiễn tận nơi.
+新 | 立 + 木 + 斤 (rìu): đốn cây lấy gỗ mới.
+万 | Con số lớn: một vạn.
+正 | 一 + 止 (dừng): dừng đúng vạch, ngay ngắn.
+[note] Chúc Tết: 新年快乐 (năm mới vui vẻ), 恭喜发财 (cung hỷ phát tài). Lì xì là 红包. Xong bài này, bạn đã có đủ 500 từ để thi HSK 2.

@@ -1,0 +1,67 @@
+# Hôm nay là ngày mấy? | 今天几号？ | Ngày tháng và giờ giấc
+goal: Đọc ngày, tháng, năm và thứ trong tuần
+goal: Hỏi và nói giờ
+goal: Đặt thời gian đúng vị trí trong câu
+[words]
+今天 | hôm nay | 今天 星期一 。 | Hôm nay thứ Hai.
+明天 | ngày mai | 明天 你们 有 课 吗 ？ | Ngày mai các bạn có tiết học không?
+昨天 | hôm qua | 昨天 我 没有 课 。 | Hôm qua tôi không có tiết học.
+年 | năm | 一 年 有 十二 个 月 。 | Một năm có mười hai tháng.
+月 | tháng; mặt trăng | 现在 是 九 月 。 | Bây giờ là tháng Chín. | Hình vầng trăng khuyết; mỗi lần trăng tròn là một tháng.
+日 | ngày (văn viết); mặt trời | 十 月 一 日 | ngày 1 tháng 10
+号 | ngày (khi nói); số | 今天 几 号 ？ | Hôm nay ngày mấy?
+星期 | tuần, thứ | 今天 星期几 ？ | Hôm nay thứ mấy?
+星期日 | Chủ nhật | 星期日 我 在 家 。 | Chủ nhật tôi ở nhà.
+星期天 | Chủ nhật (khẩu ngữ) | 星期天 我们 去 玩 吧 。 | Chủ nhật mình đi chơi đi.
+今年 | năm nay | 今年 我 二十 岁 。 | Năm nay tôi hai mươi tuổi.
+去年 | năm ngoái | 去年 他 在 中国 。 | Năm ngoái anh ấy ở Trung Quốc.
+明年 | năm sau | 明年 我 想 去 北京 。 | Năm sau tôi muốn đi Bắc Kinh.
+现在 | bây giờ | 现在 几 点 ？ | Bây giờ mấy giờ?
+点1 | giờ | 现在 八 点 。 | Bây giờ tám giờ.
+分 | phút | 现在 三 点 十 分 。 | Bây giờ ba giờ mười phút.
+半 | rưỡi, một nửa | 我 七 点 半 上班 。 | Tôi bảy giờ rưỡi đi làm.
+上午 | buổi sáng (8-12 giờ) | 上午 我 有 课 。 | Buổi sáng tôi có tiết học.
+下午 | buổi chiều | 下午 三 点 见 ！ | Gặp nhau lúc ba giờ chiều!
+中午 | buổi trưa | 中午 我 在 学校 吃饭 。 | Buổi trưa tôi ăn cơm ở trường.
+[dialogue] Hẹn đi xem phim
+M | 今天 几 号 ？ | Hôm nay ngày mấy nhỉ?
+L | 今天 九 月 二十 号 。 | Hôm nay 20 tháng 9.
+M | 星期几 ？ | Thứ mấy?
+L | 星期五 。 明天 星期六 ， 我们 没有 课 。 | Thứ Sáu. Mai thứ Bảy, bọn mình không có tiết.
+M | 明天 下午 我们 去 看 电影 ， 好 吗 ？ | Chiều mai bọn mình đi xem phim nhé?
+L | 好 ！ 几 点 ？ | Được! Mấy giờ?
+M | 两 点 半 ， 怎么样 ？ | Hai giờ rưỡi, thế nào?
+L | 好 ， 明天 见 ！ | Được, mai gặp!
+[questions]
+Họ đi xem phim vào thứ mấy? | Thứ Bảy | Thứ Sáu | Chủ nhật
+Họ hẹn lúc mấy giờ? | 2 giờ 30 chiều | 2 giờ chiều | 12 giờ 30
+[grammar]
+## Ngày tháng nói từ lớn đến nhỏ | năm → tháng → ngày → thứ
+Ngược với tiếng Việt: năm trước, rồi tháng, ngày, thứ. Năm đọc từng số: 2026 là 二零二六年. Khi nói dùng 号, khi viết dùng 日.
++ 二零二六 年 九 月 二十 号 ， 星期五 | thứ Sáu, ngày 20 tháng 9 năm 2026
++ 今天 五 月 一 号 。 | Hôm nay mùng 1 tháng 5.
+! 二十 号 九 月 > 九 月 二十 号 > Tháng đứng trước ngày.
+## Thứ trong tuần | 星期 + số
+Thứ Hai là 星期一, thứ Ba là 星期二... thứ Bảy là 星期六, tức là *lệch một số so với tiếng Việt*. Chủ nhật là 星期日 hoặc 星期天.
++ 今天 星期二 。 | Hôm nay thứ Ba.
++ 星期六 我 不 上班 。 | Thứ Bảy tôi không đi làm.
+! 星期二 = thứ Hai > 星期一 = thứ Hai > Tuần của người Trung bắt đầu đếm từ thứ Hai là số 1.
+## Thời gian đứng trước động từ | Chủ ngữ + thời gian + động từ
+Thời gian đặt trước hoặc ngay sau chủ ngữ, không bao giờ đặt cuối câu như tiếng Việt.
++ 我 八 点 上课 。 | Tôi vào học lúc tám giờ.
++ 明天 我 去 学校 。 | Ngày mai tôi đến trường.
+! 我 去 学校 明天 。 > 我 明天 去 学校 。 > Không đặt 明天 ở cuối câu.
+[quiz]
+今天 九 ___ 二十 号 。 | 月 ; 点 ; 分 | Hôm nay ngày 20 tháng 9. | 月 là tháng.
+现在 几 ___ ？ | 点 ; 号 ; 年 | Bây giờ mấy giờ? | Hỏi giờ dùng 几点.
+现在 两 点 ___ 。 | 半 ; 号 ; 月 | Bây giờ hai giờ rưỡi. | 半 là rưỡi, đứng sau 点.
+今天 星期五 ， 明天 ___ 。 | 星期六 ; 星期四 ; 星期五 | Hôm nay thứ Sáu, mai thứ Bảy. | Sau 五 là 六.
+我 ___ 八 点 上课 。 | 上午 ; 去年 ; 星期 | Tôi học lúc tám giờ sáng. | Buổi đứng trước giờ.
+[chars]
+今 | Mái nhà che một nét: ngay lúc này, hiện nay.
+天 | 大 (người dang tay) có một nét phía trên đầu: bầu trời.
+年 | Một năm trôi qua với vụ lúa: hình người gánh lúa.
+月 | Hình trăng lưỡi liềm có hai vệt mây.
+日 | Hình mặt trời, chấm giữa kéo thành nét ngang.
+上 | Nét đứng nhô lên trên mặt đất: phía trên.
+[note] Người Trung Quốc rất hay dùng 24 giờ trên vé tàu, nhưng khi nói thì dùng 上午 / 下午 / 晚上 + giờ: 晚上八点 là 8 giờ tối.

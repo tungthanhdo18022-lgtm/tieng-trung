@@ -1,0 +1,64 @@
+# Kỳ thi khó không? | 考试难不难？ | Lớp học, thi cử và lý do
+goal: Nói về lớp học, kỳ thi
+goal: Hỏi và trả lời lý do với 为什么, 因为…所以…
+goal: Nói nghe hiểu, viết sai, chuẩn bị xong
+[words]
+教 | dạy | 王 老师 教 我们 汉语 。 | Cô Vương dạy chúng tôi tiếng Hán.
+教室 | lớp học (phòng) | 教室 里 有 二十 个 学生 。 | Trong lớp có hai mươi học sinh.
+班 | lớp | 我们 班 有 十五 个 人 。 | Lớp tôi có mười lăm người.
+考 | thi | 明天 考 什么 ？ | Mai thi gì?
+考试 | kỳ thi; thi | 我们 下 个 星期 考试 。 | Tuần sau chúng tôi thi.
+题 | câu hỏi, đề | 这个 题 我 不 会 做 。 | Câu này tôi không biết làm.
+懂 | hiểu | 你 听 懂 了 吗 ？ | Bạn nghe hiểu chưa?
+错 | sai | 这个 字 你 写 错 了 。 | Chữ này bạn viết sai rồi.
+词 | từ | 今天 我们 学 二十 个 词 。 | Hôm nay chúng ta học hai mươi từ.
+笔 | bút | 我 可以 用{yòng} 你 的 笔 吗 ？ | Tôi dùng bút của bạn được không? | ⺮ (tre) + 毛 (lông): bút lông cán tre.
+本子 | quyển vở | 请 把{bǎ} 本子 给 我 。 | Đưa quyển vở cho tôi.
+开学 | khai giảng | 我们 九 月 一 号 开学 。 | Chúng tôi khai giảng ngày 1 tháng 9.
+高中 | cấp ba | 他 妹妹 在 上 高中 。 | Em gái anh ấy đang học cấp ba.
+开始 | bắt đầu | 电影 几 点 开始 ？ | Mấy giờ phim bắt đầu?
+准备 | chuẩn bị | 我 在 准备 考试 。 | Tôi đang ôn thi.
+告诉 | nói cho biết | 请 告诉 我 你 的 名字 。 | Hãy cho tôi biết tên bạn.
+意思 | ý nghĩa | 这个 词 是 什么 意思 ？ | Từ này nghĩa là gì?
+为什么 | tại sao | 你 为什么 学 汉语 ？ | Tại sao bạn học tiếng Hán?
+因为 | bởi vì | 因为 下雨 ， 我 没 去 。 | Vì trời mưa nên tôi không đi.
+所以 | cho nên | 我 病 了 ， 所以 没 来 上课 。 | Tôi ốm nên không đến lớp.
+[dialogue] Sau giờ thi thử
+W | 阿明 ， 考试 准备 得 怎么样 了 ？ | Minh, em ôn thi thế nào rồi?
+M | 老师 ， 有 一 个 题 我 没 看 懂 。 | Cô ơi, có một câu em đọc không hiểu.
+W | 哪个 ？ 啊 ， 这个 词 的 意思 你 知道 吗 ？ | Câu nào? À, nghĩa của từ này em biết không?
+M | 不 知道 。 您 可以 告诉 我 吗 ？ | Em không biết ạ. Cô nói cho em được không?
+W | 这 是 “ 开学 ” 的 意思 。 你 为什么 没 学 过 ？ | Nghĩa là "khai giảng". Sao em chưa học từ này?
+M | 因为 昨天 我 生病 了 ， 所以 没 来 上课 。 | Vì hôm qua em bị ốm nên không đến lớp ạ.
+W | 没关系 ， 下课 我 教 你 。 | Không sao, tan học cô dạy em.
+[questions]
+Vì sao Minh không biết từ đó? | Vì hôm qua ốm nên nghỉ học | Vì quên mất | Vì cô chưa dạy
+Khi nào cô sẽ dạy Minh? | Sau giờ học | Ngày mai | Trước kỳ thi
+[grammar]
+## Vì... nên... | 因为…，所以…
+Khác tiếng Việt ở chỗ người Trung hay dùng *đủ cả cặp*. Có thể chỉ dùng một trong hai.
++ 因为 我 很 忙 ， 所以 不 能 去 。 | Vì tôi bận nên không đi được.
++ 我 很 累 ， 所以 想 休息 。 | Tôi mệt nên muốn nghỉ.
+## Hỏi tại sao | Chủ ngữ + 为什么 + ... ？
+为什么 đứng sau chủ ngữ hoặc đầu câu. Trả lời bắt đầu bằng 因为.
++ 你 为什么 没 来 ？ | Sao bạn không đến?
++ 你 为什么 喜欢 她 ？ | Vì sao bạn thích cô ấy?
+## Hiểu, sai, xong sau động từ | 听懂 · 看懂 · 写错 · 做完
+Chữ thứ hai nói kết quả. Hỏi thì thêm 了吗, phủ định thì dùng 没.
++ 老师 说 的 话 你 听 懂 了 吗 ？ | Lời thầy nói bạn nghe hiểu chưa?
++ 我 写 错 了 两 个 字 。 | Tôi viết sai hai chữ.
+! 我 听 不 懂 了 昨天 的 课 。 > 昨天 的 课 我 没 听 懂 。 > Việc đã qua dùng 没 + động từ + 懂.
+[quiz]
+___ 我 病 了 ， 所以 没 去 上课 。 | 因为 ; 但是 ; 为什么 | Vì tôi ốm nên không đi học. | Cặp 因为…所以….
+你 ___ 学 中文 ？ | 为什么 ; 因为 ; 所以 | Tại sao bạn học tiếng Trung? | Hỏi lý do dùng 为什么.
+对不起 ， 我 没 听 ___ 。 | 懂 ; 错 ; 开始 | Xin lỗi, tôi nghe không hiểu. | 听懂 là nghe hiểu.
+这个 词 是 什么 ___ ？ | 意思 ; 题 ; 告诉 | Từ này nghĩa là gì? | Hỏi nghĩa: 是什么意思？
+电影 八 点 ___ 。 | 开始 ; 开学 ; 准备 | Phim bắt đầu lúc tám giờ. | 开始 là bắt đầu.
+[chars]
+考 | 耂 (người già) dò dẫm tìm đáp án: kiểm tra, thi.
+因 | Người 大 nằm trên tấm chiếu 囗: dựa vào đó, nguyên nhân.
+所 | 户 (cửa) + 斤 (rìu): nơi chốn; cho nên.
+错 | 钅(kim loại) + 昔: khắc lệch thì thành sai.
+笔 | ⺮ (tre) + 毛 (lông): bút lông cán tre.
+题 | 是 + 页 (trang giấy): câu hỏi trên trang giấy.
+[note] Khi nghe không kịp, ba câu cứu nguy: 我没听懂 (tôi chưa hiểu), 请再说一次 (xin nói lại), 请说慢一点儿 (xin nói chậm lại).

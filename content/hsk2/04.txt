@@ -1,0 +1,67 @@
+# Trong quán ăn | 在饭馆 | Gọi món và nhờ giúp đỡ
+goal: Gọi món, gọi đồ uống trong quán
+goal: Nhờ vả và nói "đợi một lát"
+goal: Khuyên đừng làm gì với 别
+[words]
+饭馆 | quán ăn | 这 家 饭馆 的 鱼 很 有名{yǒumíng} 。 | Món cá quán này rất nổi tiếng.
+咖啡 | cà phê | 越南 的 咖啡 非常 好喝{hǎohē} 。 | Cà phê Việt Nam rất ngon.
+红茶 | trà đen | 我 要 一 杯{bēi} 红茶 。 | Cho tôi một cốc trà đen. | Chữ là "hồng trà" nhưng tiếng Việt gọi là trà đen.
+绿茶 | trà xanh | 爷爷 每 天 喝 绿茶 。 | Ngày nào ông cũng uống trà xanh.
+奶茶 | trà sữa | 别 喝 那么 多 奶茶 。 | Đừng uống nhiều trà sữa thế.
+肉 | thịt | 我 不 吃 肉 。 | Tôi không ăn thịt.
+鱼 | cá | 妈妈 做 的 鱼 真 好吃 。 | Món cá mẹ làm ngon thật.
+点2 | gọi (món) | 你们 点 菜 了 吗 ？ | Các bạn gọi món chưa?
+洗 | rửa, giặt | 快 去 洗 手 ， 吃 饭 了 ！ | Mau đi rửa tay, ăn cơm thôi!
+洗手间 | nhà vệ sinh | 请问 ， 洗手间 在 哪儿 ？ | Xin hỏi, nhà vệ sinh ở đâu?
+帮 | giúp | 请 帮 我 点 一 个 菜 。 | Gọi giúp tôi một món nhé.
+帮忙 | giúp đỡ | 你 能 帮 我 一 个 忙 吗 ？ | Bạn giúp tôi một việc được không? | 帮忙 không đi với tân ngữ: nói 帮我, hoặc 帮我一个忙.
+完 | xong, hết | 我 吃 完 了 。 | Tôi ăn xong rồi.
+啊 | (từ cảm thán) à, nhỉ | 这个 菜 真 好吃 啊 ！ | Món này ngon thật đấy!
+不好意思 | xin lỗi, ngại quá | 不好意思 ， 我 来 晚 了 。 | Ngại quá, tôi đến muộn. | Nhẹ hơn 对不起, dùng khi làm phiền ai đó.
+别1 | đừng | 别 说话 ， 孩子 在 睡觉 。 | Đừng nói chuyện, con đang ngủ.
+一会儿 | một lát | 请 等 一会儿 。 | Xin đợi một lát.
+等1 | đợi | 我 在 门口 等 你 。 | Tôi đợi bạn ở cửa.
+快 | nhanh | 车 来 了 ， 快 跑 ！ | Xe đến rồi, chạy nhanh lên!
+慢 | chậm | 请 说 慢 一点儿 。 | Xin nói chậm một chút.
+[dialogue] Gọi món
+S | 两 位 好 ！ 你们 想 吃 点儿 什么 ？ | Chào hai bạn! Hai bạn muốn ăn gì?
+M | 我 不 知道 点 什么 ， 你 帮 我 点 吧 。 | Mình không biết gọi gì, bạn gọi giúp mình đi.
+L | 好 。 要 一 个 鱼 、 一 个 肉菜 ， 两 个 米饭 。 | Được. Cho một món cá, một món thịt, hai cơm.
+S | 喝 什么 ？ 绿茶 还是 咖啡 ？ | Uống gì ạ? Trà xanh hay cà phê?
+L | 绿茶 吧 。 请 快 一点儿 ， 我们 两 点 要 上课 。 | Trà xanh đi ạ. Nhanh giúp em chút, hai giờ bọn em phải vào học.
+S | 好 的 ， 请 等 一会儿 。 | Vâng, xin đợi một lát.
+M | 不好意思 ， 洗手间 在 哪儿 ？ | Xin lỗi, nhà vệ sinh ở đâu ạ?
+S | 从 这儿 往 前 走 ， 在 左边 。 | Từ đây đi thẳng, ở bên trái.
+[questions]
+Họ gọi những món gì? | Một món cá và một món thịt | Hai món cá | Một món thịt
+Vì sao họ cần nhanh? | Vì hai giờ phải vào học | Vì đói quá | Vì quán sắp đóng cửa
+[grammar]
+## Kết quả của hành động | động từ + 完 / 好 / 懂 / 错
+Chữ đứng sau cho biết kết quả: 吃完 ăn xong, 做好 làm xong xuôi, 听懂 nghe hiểu, 写错 viết sai. Phủ định dùng 没 và bỏ 了.
++ 作业{zuòyè} 我 做 完 了 。 | Bài tập tôi làm xong rồi.
++ 老师 的 话 我 没 听 懂 。 | Lời thầy nói tôi nghe không hiểu.
+! 我 不 吃 完 。 > 我 没 吃 完 。 > Kết quả chưa đạt thì dùng 没.
+## Đừng... | 别 + động từ (+ 了)
+Ngắn gọn hơn 不要. Thêm 了 khi muốn người ta dừng việc đang làm.
++ 别 忘 了 ！ | Đừng quên nhé!
++ 别 看 电视 了 ， 去 睡觉 吧 。 | Đừng xem ti vi nữa, đi ngủ đi.
+## Hai kiểu nhờ giúp | 帮 + người + động từ · 帮 + người + 一个忙
+帮忙 đã có sẵn tân ngữ 忙 bên trong nên không nói 帮忙我.
++ 你 帮 我 看 一下 。 | Bạn xem giúp tôi chút.
++ 我 帮 妈妈 做 饭 。 | Tôi giúp mẹ nấu cơm.
++ 你 能 帮 我 一 个 忙 吗 ？ | Bạn giúp tôi một việc được không?
+! 请 帮忙 我 。 > 请 帮 我 。 > Người được giúp đứng ngay sau 帮.
+[quiz]
+我 吃 ___ 了 ， 走 吧 。 | 完 ; 等 ; 帮 | Tôi ăn xong rồi, đi thôi. | 吃完 là ăn xong.
+___ 说话 ， 大家 在 上课 。 | 别 ; 没 ; 快 | Đừng nói chuyện, mọi người đang học. | Khuyên đừng dùng 别.
+请 等 ___ 。 | 一会儿 ; 一点儿 ; 一起 | Xin đợi một lát. | Thời gian ngắn dùng 一会儿.
+你 能 ___ 我 买 一 杯 咖啡 吗 ？ | 帮 ; 帮忙 ; 让 | Bạn mua giúp tôi cốc cà phê được không? | 帮 + người + việc.
+他 说 得 太 快 了 ， 请 ___ 一点儿 。 | 慢 ; 晚 ; 长 | Anh ấy nói nhanh quá, xin chậm lại chút. | Trái nghĩa của 快 là 慢.
+[chars]
+鱼 | Đầu cá ở trên, thân có vảy 田 ở giữa, nét ngang là đuôi.
+过 | 辶 (bước đi) + 寸: bước qua từng tấc.
+肉 | Miếng thịt treo trong khung, hai chữ 人 là vân thịt.
+和 | 禾 (lúa) + 口 (miệng): có cơm ăn thì hòa thuận.
+汉 | 氵(nước) + 又: tên con sông Hán, người Hán.
+什 | 亻(người) + 十 (mười): mười người hỏi "cái gì?".
+[note] Ở Trung Quốc, gọi nhân viên phục vụ bằng 服务员 (fúwùyuán) là bình thường và lịch sự.

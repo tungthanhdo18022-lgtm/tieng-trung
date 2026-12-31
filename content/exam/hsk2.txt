@@ -1,0 +1,76 @@
+[qa]
+你 的 爱好 是 什么 ？ | 我 喜欢 踢 足球 。 | 我 去 过{guo} 北京 。 | 我 累 了 。 | Sở thích của bạn là gì? | Tôi thích đá bóng.
+地铁 站 离 这儿 远 吗 ？ | 不 远 ， 走路 五 分钟 。 | 坐 地铁 去 。 | 我 在 地铁 上 。 | Ga tàu điện ngầm cách đây có xa không? | Không xa, đi bộ năm phút.
+你 为什么 没 来 上课 ？ | 因为 我 病 了 。 | 所以 我 来 了 。 | 我 喜欢 上课 。 | Sao bạn không đến lớp? | Vì tôi ốm.
+你 去 过{guo} 中国 吗 ？ | 去 过{guo} 两 次 。 | 我 明天 去 。 | 中国 很 大 。 | Bạn từng đến Trung Quốc chưa? | Đến hai lần rồi.
+你 喝 红茶 还是 绿茶 ？ | 绿茶 ， 谢谢 。 | 茶 很 好喝 。 | 我 喝 过{guo} 。 | Bạn uống hồng trà hay trà xanh? | Trà xanh, cảm ơn.
+你 是 怎么 来 的 ？ | 我 是 打车 来 的 。 | 我 是 昨天 来 的 。 | 我 是 学生 。 | Bạn đến bằng gì? | Tôi bắt taxi đến.
+考试 准备 得 怎么样 了 ？ | 我 还 没 准备 好 。 | 考试 是 星期五 。 | 我 考 过{guo} 。 | Ôn thi thế nào rồi? | Tôi vẫn chưa chuẩn bị xong.
+你 能 帮 我 一 个 忙 吗 ？ | 没 问题 ， 什么 事 ？ | 我 很 忙 吗 ？ | 谢谢 你 帮忙 。 | Bạn giúp tôi một việc được không? | Không vấn đề gì, việc gì thế?
+生日 快乐 ！ 这 是 送 你 的 。 | 谢谢 ！ 我 很 喜欢 。 | 不客气 ！ | 我 明天 过 生日 。 | Chúc mừng sinh nhật! Cái này tặng bạn. | Cảm ơn! Mình rất thích.
+你 哪儿 不 舒服 ？ | 我 头 有点儿 疼 。 | 我 在 医院 。 | 这儿 很 舒服 。 | Bạn khó chịu ở đâu? | Đầu tôi hơi đau.
+这 条 裤子 怎么样 ？ | 不错 ， 就 是 有点儿 贵 。 | 我 穿 裤子 。 | 裤子 在 床 上 。 | Cái quần này thế nào? | Khá được, chỉ hơi đắt.
+你 哥哥 比 你 大 几 岁 ？ | 他 比 我 大 三 岁 。 | 他 三 岁 。 | 他 没有 我 高 。 | Anh trai bạn lớn hơn bạn mấy tuổi? | Anh ấy hơn tôi ba tuổi.
+飞机票 买 好 了 吗 ？ | 已经 买 好 了 。 | 飞机 很 快 。 | 我 在 机场 。 | Vé máy bay mua xong chưa? | Mua xong rồi.
+星期天 你 做 什么 ？ | 有时 在 家 休息 ， 有时 去 游泳 。 | 生日 快乐 ！ | 今天 是 星期天 。 | Chủ nhật bạn làm gì? | Lúc thì nghỉ ở nhà, lúc thì đi bơi.
+老师 说 的 你 听 懂 了 吗 ？ | 没 听 懂 ， 他 说 得 太 快 了 。 | 我 听 见 了 歌 。 | 老师 来 了 。 | Thầy nói bạn nghe hiểu không? | Không hiểu, thầy nói nhanh quá.
+你 什么 时候 开始 学 中文 的 ？ | 去年 开始 学 的 。 | 中文 很 有意思 。 | 我 会 说 中文 。 | Bạn bắt đầu học tiếng Trung khi nào? | Bắt đầu học từ năm ngoái.
+洗手间 在 哪儿 ？ | 往 前 走 ， 在 左边 。 | 我 去 洗 手 。 | 一 个 小时 。 | Nhà vệ sinh ở đâu? | Đi thẳng, ở bên trái.
+你 比 你 妹妹 高 吗 ？ | 没有 ， 她 比 我 高 。 | 她 是 我 妹妹 。 | 我 有 妹妹 。 | Bạn cao hơn em gái không? | Không, em ấy cao hơn tôi.
+我们 坐 地铁 还是 打车 ？ | 坐 地铁 吧 ， 快 一点儿 。 | 地铁 站 很 大 。 | 我 是 坐 车 来 的 。 | Mình đi tàu điện hay bắt taxi? | Đi tàu điện đi, nhanh hơn một chút.
+这个 字 是 什么 意思 ？ | 我 也 不 知道 ， 问 老师 吧 。 | 这个 字 很 好看 。 | 我 写 了 三 个 字 。 | Chữ này nghĩa là gì? | Tôi cũng không biết, hỏi thầy đi.
+[pic]
+L | 你 每天 都 跑步 吗 ？ / M | 对 ， 我 最 喜欢 跑步 。 = 跑步 | Ngày nào bạn cũng chạy bộ à? Ừ, mình thích chạy bộ nhất.
+M | 你 想 喝 点儿 什么 ？ / L | 我 要 一 杯{bēi} 咖啡 。 = 咖啡 | Bạn muốn uống gì? Cho mình một cốc cà phê.
+L | 外面 天气 怎么样 ？ / M | 晴 天 ， 我们 出去 吧 。 = 晴 | Ngoài trời thế nào? Trời nắng, mình ra ngoài đi.
+M | 你 会 游泳 吗 ？ / L | 会 ， 我 游 得 很 快 。 = 游泳 | Bạn biết bơi không? Biết, mình bơi rất nhanh.
+L | 你 怎么 去 公司 ？ / M | 坐 公交车 。 = 公交车 | Bạn đi làm bằng gì? Đi xe buýt.
+M | 这个 菜 是 什么 ？ / L | 是 鱼 ， 很 好吃 。 = 鱼 | Món này là gì? Là cá, ngon lắm.
+L | 你 送 她 什么 ？ / M | 我 送 她 红色 的 花 。 = 花2 | Bạn tặng cô ấy gì? Mình tặng hoa đỏ.
+M | 你 怎么 了 ？ / L | 我 头 疼 ， 要 吃 药 。 = 药 | Bạn sao thế? Mình đau đầu, phải uống thuốc.
+L | 你们 星期天 做 什么 了 ？ / M | 我们 去 打 篮球 了 。 = 篮球 | Cuối tuần các bạn làm gì? Bọn mình đi chơi bóng rổ.
+M | 你 的 手表 真 好看 ！ / L | 是 我 妈妈 送 的 。 = 手表 | Đồng hồ của bạn đẹp thật! Mẹ mình tặng đấy.
+L | 树{shù} 上 有 什么 ？ / M | 有 两 只 小 鸟 。 = 鸟 | Trên cây có gì? Có hai con chim nhỏ.
+M | 你 妻子 在 做 什么 ？ / L | 她 在 房间 里 跳舞 。 = 跳舞 | Vợ bạn đang làm gì? Cô ấy đang nhảy trong phòng.
+L | 你 的 裤子 很 好看 ！ / M | 谢谢 ， 昨天 买 的 。 = 裤子 | Quần của bạn đẹp quá! Cảm ơn, mới mua hôm qua.
+M | 你 看 见 我 的 书包 了 吗 ？ / L | 书包 在 门 旁边 。 = 书包 | Bạn thấy cặp của mình không? Cặp ở cạnh cửa.
+L | 你们 是 怎么 来 的 ？ / M | 坐 地铁 来 的 ， 很 快 。 = 地铁 | Các bạn đến bằng gì? Đi tàu điện ngầm, nhanh lắm.
+M | 晚上 吃 什么 菜 ？ / L | 吃 肉 吧 ， 我 会 做 。 = 肉 | Tối ăn món gì? Ăn thịt đi, mình biết nấu.
+L | 你 眼睛 怎么 红 了 ？ / M | 昨天 看 书 看 得 太 晚 了 。 = 眼睛 | Mắt bạn sao đỏ thế? Hôm qua đọc sách muộn quá.
+M | 电影 几 点 开始 ？ 票 呢 ？ / L | 七 点 ， 票 在 我 这儿 。 = 票 | Phim mấy giờ bắt đầu? Vé đâu? Bảy giờ, vé ở chỗ mình.
+L | 明天 是 你 的 生日 吧 ？ / M | 对 ， 晚上 来 我 家 吃 饭 吧 。 = 生日 | Mai sinh nhật bạn phải không? Ừ, tối đến nhà mình ăn cơm nhé.
+M | 奶奶 在 哪儿 ？ / L | 奶奶 在 外面 走路 呢 。 = 奶奶 | Bà đâu rồi? Bà đang đi bộ ở ngoài.
+[read]
+小兰 昨天 考试 ， 题 很 多 ， 她 没 做 完 ， 所以 有点儿 不 高兴 。 | 小兰 为什么 不 高兴 ？ | 题 没 做 完 | 没 去 考试 | 生病 了 | Hôm qua Lan đi thi, nhiều câu quá, chưa làm xong nên hơi buồn.
+我 家 离 公司 很 远 ， 坐 地铁 要 一 个 小时 。 所以 我 每天 六 点 就 起床 。 | 他 每天 为什么 早 起床 ？ | 家 离 公司 远 | 喜欢 早上 跑步 | 要 送 孩子 | Nhà tôi cách công ty rất xa, đi tàu điện mất một tiếng. Vì thế ngày nào tôi cũng dậy lúc sáu giờ.
+这 家 饭馆 虽然 不 大 ， 但是 菜 很 好吃 ， 也 不 贵 ， 所以 来 吃 饭 的 人 很 多 。 | 这 家 饭馆 怎么样 ？ | 好吃 不 贵 | 很 大 | 人 很 少 | Quán này tuy không lớn nhưng món ngon, không đắt, nên nhiều người đến ăn.
+我 弟弟 比 我 小 两 岁 ， 但是 他 比 我 高 。 他 最 喜欢 打 篮球 。 | 弟弟 ： | 比 我 高 | 比 我 大 | 不 喜欢 运动 | Em trai tôi kém tôi hai tuổi nhưng cao hơn tôi. Em thích chơi bóng rổ nhất.
+我 去 过{guo} 三 次 北京 ， 第 一 次 是 小时候 跟 爸爸 妈妈 一起 去 的 。 | 他 第 一 次 去 北京 是 ： | 小时候 | 去年 | 跟 朋友 | Tôi từng đến Bắc Kinh ba lần, lần đầu là hồi nhỏ đi cùng bố mẹ.
+快要 过年 了 ， 火车 票 很 难 买 ， 我 准备 坐 飞机 回 家 。 | 他 准备 怎么 回 家 ？ | 坐 飞机 | 坐 火车 | 开车 | Sắp Tết rồi, vé tàu rất khó mua, tôi định đi máy bay về nhà.
+医生 让 我 多 休息 、 多 喝 水 ， 一 天 吃 三 次 药 。 | 医生 让 他 ： | 多 休息 | 多 运动 | 少 喝 水 | Bác sĩ bảo tôi nghỉ nhiều, uống nhiều nước, một ngày uống thuốc ba lần.
+从 学校 门口 往 右 走 ， 走 五 分钟 就 到 了 。 药店 在 书店 的 旁边 。 | 药店 在 哪儿 ？ | 书店 旁边 | 学校 里面 | 地铁 站 旁边 | Từ cổng trường đi về bên phải, đi năm phút là đến. Hiệu thuốc ở cạnh hiệu sách.
+奶奶 的 身体 很 好 ， 她 每天 早上 跟 朋友 一起 跳舞 ， 晚上 走路 半 个 小时 。 | 奶奶 早上 做 什么 ？ | 跳舞 | 走路 | 游泳 | Bà khỏe lắm, sáng nào cũng nhảy cùng bạn, tối đi bộ nửa tiếng.
+我 想 买 一 个 新 的 书包 。 黑色 的 太 大 ， 红色 的 太 贵 ， 我 买 了 绿色 的 。 | 他 买 了 什么 颜色 的 ？ | 绿色 | 黑色 | 红色 | Tôi muốn mua cặp mới. Cái đen to quá, cái đỏ đắt quá, tôi mua cái xanh lá.
+王 老师 教 我们 中文 。 她 说 得 不 快 ， 所以 我们 都 能 听 懂 。 | 王 老师 ： | 说 得 不 快 | 教 游泳 | 听 不 懂 中文 | Cô Vương dạy chúng tôi tiếng Trung. Cô nói không nhanh nên chúng tôi đều nghe hiểu.
+我 到 机场 的 时候 ， 飞机 已经 飞 了 。 因为 路上 车 太 多 了 。 | 他 为什么 来 晚 了 ？ | 路上 车 多 | 起床 太 晚 | 忘 了 时间 | Lúc tôi đến sân bay thì máy bay đã bay rồi. Vì trên đường nhiều xe quá.
+[dq]
+M | 你 今天 怎么 这么 累 ？ / L | 昨天 准备 考试 ， 睡 得 太 晚 了 。 | 她 为什么 累 ？ | 睡 得 晚 | 跑步 了 | 生病 了 | Sao hôm nay bạn mệt thế? Hôm qua ôn thi, ngủ muộn quá.
+L | 我们 几 点 去 机场 ？ / M | 飞机 十 点 飞 ， 我们 七 点 走 吧 。 | 他们 几 点 去 机场 ？ | 七 点 | 十 点 | 八 点 | Mấy giờ mình ra sân bay? Máy bay mười giờ bay, bảy giờ mình đi nhé.
+M | 红色 的 手表 好看 还是 黑色 的 好看 ？ / L | 红色 的 好看 ， 但是 有点儿 贵 。 | 红色 的 手表 怎么样 ？ | 有点儿 贵 | 不 好看 | 很 便宜 | Đồng hồ đỏ đẹp hay đen đẹp? Cái đỏ đẹp nhưng hơi đắt.
+L | 你 爱好 是 什么 ？ 也 是 游泳 吗 ？ / M | 不 是 ， 我 最 喜欢 踢 足球 。 | 他 最 喜欢 什么 ？ | 踢 足球 | 游泳 | 打 篮球 | Sở thích của bạn là gì? Cũng là bơi à? Không, mình thích đá bóng nhất.
+M | 请问 ， 药店 离 这儿 远 吗 ？ / L | 不 远 ， 往 右 走 ， 五 分钟 就 到 。 | 药店 怎么 走 ？ | 往 右 走 | 往 左 走 | 坐 地铁 | Cho hỏi hiệu thuốc cách đây xa không? Không xa, đi về bên phải, năm phút là tới.
+L | 你 丈夫 呢 ？ / M | 他 去 公司 了 ， 一会儿 就 回来 。 | 丈夫 在 哪儿 ？ | 公司 | 家 里 | 商场 | Chồng bạn đâu? Anh ấy đến công ty rồi, lát nữa về.
+M | 这 是 你 画 的 吗 ？ 画 得 真 好 ！ / L | 不 是 我 画 的 ， 是 我 女儿 画 的 。 | 是 谁 画 的 ？ | 她 女儿 | 她 | 老师 | Cái này bạn vẽ à? Đẹp thật! Không phải mình, con gái mình vẽ.
+L | 外面 下雨 了 ， 你 别 走路 了 。 / M | 没事 ， 我 打车 回去 。 | 他 怎么 回去 ？ | 打车 | 走路 | 坐 公交车 | Ngoài kia mưa rồi, bạn đừng đi bộ. Không sao, mình bắt taxi về.
+M | 你 的 汉字 写 得 真 漂亮 ！ / L | 谢谢 ， 我 从小 就 喜欢 写 字 。 | 她 什么 时候 开始 喜欢 写 字 ？ | 从小 | 去年 | 高中 | Chữ Hán của bạn đẹp quá! Cảm ơn, mình thích viết chữ từ nhỏ.
+L | 你 吃 完 了 吗 ？ 还 要 点 菜 吗 ？ / M | 不 要 了 ， 我 想 喝 一 杯{bēi} 绿茶 。 | 他 还 要 什么 ？ | 绿茶 | 一 个 菜 | 咖啡 | Bạn ăn xong chưa? Gọi thêm món không? Thôi, mình muốn một cốc trà xanh.
+M | 你 去 过{guo} 几 次 上海 ？ / L | 一 次 也 没 去 过{guo} ， 我 希望 今年 能 去 。 | 她 去 过{guo} 上海 吗 ？ | 没 去 过{guo} | 去 过{guo} 一 次 | 去 过{guo} 两 次 | Bạn đến Thượng Hải mấy lần rồi? Chưa lần nào, hy vọng năm nay đi được.
+L | 我 的 手机 呢 ？ 你 看 见 了 吗 ？ / M | 在 床 上 ， 书 的 下面 。 | 手机 在 哪儿 ？ | 书 下面 | 桌子 上 | 书包 里 | Điện thoại của mình đâu? Bạn thấy không? Trên giường, dưới quyển sách.
+M | 王 老师 今天 怎么 没 来 ？ / L | 他 身体 不 舒服 ， 去 医院 了 。 | 王 老师 怎么 了 ？ | 不 舒服 | 去 旅游 了 | 忘 了 时间 | Sao hôm nay thầy Vương không đến? Thầy không khỏe, đi viện rồi.
+L | 这 条 裤子 有点儿 长 ， 有 没有 小 一点儿 的 ？ / M | 有 ， 您 等 一会儿 ， 我 去 拿 。 | 这 条 裤子 怎么样 ？ | 有点儿 长 | 太 贵 了 | 不 好看 | Quần này hơi dài, có cái nhỏ hơn không? Có, chị đợi chút, tôi đi lấy.
+M | 你 弟弟 今年 上 高中 了 吧 ？ / L | 没有 ， 他 明年 上 高中 。 | 弟弟 什么 时候 上 高中 ？ | 明年 | 今年 | 去年 | Em trai bạn năm nay lên cấp ba rồi nhỉ? Chưa, sang năm mới lên.
+L | 这 次 考试 你 考 得 好 吗 ？ / M | 不 太 好 ， 错 了 五 个 题 。 | 他 错 了 几 个 题 ？ | 五 个 | 三 个 | 十 个 | Lần thi này bạn làm tốt không? Không tốt lắm, sai năm câu.
+M | 星期天 我们 一起 去 看 电影 吧 ？ / L | 不好意思 ， 星期天 我 要 跟 爷爷 奶奶 去 旅游 。 | 她 星期天 做 什么 ？ | 去 旅游 | 看 电影 | 在 家 休息 | Cuối tuần mình đi xem phim nhé? Xin lỗi, cuối tuần mình đi du lịch với ông bà.
+L | 你 为什么 学 中文 ？ / M | 因为 我 准备 去 中国 工作 。 | 他 为什么 学 中文 ？ | 要 去 中国 工作 | 妻子 是 中国 人 | 喜欢 看 中国 电影 | Sao bạn học tiếng Trung? Vì tôi định sang Trung Quốc làm việc.
+M | 门 怎么 打 不 开 ？ / L | 你 等等 ， 我 从 里面 打开 。 | 她 在 哪儿 ？ | 里面 | 外面 | 楼 下 | Sao cửa không mở được? Bạn đợi chút, mình mở từ bên trong.
+L | 你 说 得 太 快 了 ， 我 没 听 懂 。 / M | 对不起 ， 我 慢 一点儿 说 。 | 她 为什么 没 听 懂 ？ | 他 说 得 太 快 | 她 在 听 歌 | 她 不 会 中文 | Bạn nói nhanh quá, mình không hiểu. Xin lỗi, mình nói chậm lại.

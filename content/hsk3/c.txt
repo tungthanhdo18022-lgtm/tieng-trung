@@ -1,0 +1,155 @@
+# Giải trí và lễ hội
+音乐 | âm nhạc | 我 喜欢 一边 听 音乐 一边 跑步 。 | Tôi thích vừa nghe nhạc vừa chạy bộ.
+节目 | chương trình, tiết mục | 今天 晚上 的 节目 很 好看 。 | Chương trình tối nay rất hay.
+表演 | biểu diễn | 她 在 晚会 上 表演 跳舞 。 | Cô ấy biểu diễn múa ở đêm liên hoan.
+比赛 | thi đấu; trận đấu | 昨天 的 足球 比赛 你 看 了 吗 ？ | Bạn xem trận bóng hôm qua chưa?
+参加 | tham gia | 你 想 参加 比赛 吗 ？ | Bạn muốn tham gia thi đấu không?
+运动会 | đại hội thể thao | 我们 学校 下 周 有 运动会 。 | Tuần sau trường tôi có hội thao.
+体育馆 | nhà thi đấu | 他们 在 体育馆 打 篮球 。 | Họ chơi bóng rổ ở nhà thi đấu.
+球场 | sân bóng | 球场 上 有 很 多 学生 。 | Trên sân bóng có nhiều học sinh.
+网球 | quần vợt | 我 哥哥 会 打 网球 。 | Anh trai tôi biết chơi tennis.
+羽毛球 | cầu lông | 周末 一起 打 羽毛球 吧 。 | Cuối tuần cùng đánh cầu lông đi.
+得分 | ghi điểm; điểm số | 他 这 次 得分 最 高 。 | Lần này anh ấy điểm cao nhất.
+跳 | nhảy | 那 只 猫 跳 到 桌子 上 了 。 | Con mèo kia nhảy lên bàn rồi.
+爬 | leo, bò | 爬 山 对 身体 很 好 。 | Leo núi tốt cho sức khỏe.
+游戏 | trò chơi | 弟弟 喜欢 玩 游戏 。 | Em trai thích chơi trò chơi.
+晚会 | dạ hội, đêm liên hoan | 新年 晚会 几 点 开始 ？ | Mấy giờ đêm liên hoan năm mới bắt đầu?
+节日 | ngày lễ | 这 是 中国 最 重要 的 节日 。 | Đây là ngày lễ quan trọng nhất của Trung Quốc.
+节 | tết, lễ; tiết (học) | 上午 有 四 节 课 。 | Buổi sáng có bốn tiết học.
+过节 | đón lễ | 你们 怎么 过节 ？ | Các bạn đón lễ thế nào?
+新年 | năm mới | 新年 快乐 ！ | Chúc mừng năm mới!
+欢迎 | hoan nghênh, chào mừng | 欢迎 你 来 越南 ！ | Chào mừng bạn đến Việt Nam!
+生活 | cuộc sống; sinh sống | 我 喜欢 这里 的 生活 。 | Tôi thích cuộc sống ở đây.
+文化 | văn hóa | 每 个 国家 都 有 自己 的 文化 。 | Mỗi nước đều có văn hóa riêng.
+世界 | thế giới | 我 想 去 世界 各地{gèdì} 旅游 。 | Tôi muốn đi du lịch khắp thế giới.
+有名 | nổi tiếng | 这个 地方 很 有名 。 | Nơi này rất nổi tiếng.
+声音 | âm thanh, giọng | 她 的 声音 很 好听 。 | Giọng cô ấy rất hay.
+# Thay đổi và hành động
+变 | thay đổi, biến đổi | 天气 变 冷 了 。 | Trời trở lạnh rồi.
+变成 | biến thành | 水 变成 了 冰 。 | Nước biến thành băng.
+变化 | sự thay đổi | 这个 城市 的 变化 很 大 。 | Thành phố này thay đổi nhiều.
+发生 | xảy ra | 发生 了 什么 事 ？ | Có chuyện gì xảy ra vậy?
+发现 | phát hiện | 我 发现 他 很 聪明 。 | Tôi phát hiện anh ấy rất thông minh.
+发展 | phát triển | 这个 城市 发展 得 很 快 。 | Thành phố này phát triển rất nhanh.
+出生 | sinh ra | 我 出生 在 河内 。 | Tôi sinh ra ở Hà Nội.
+长{zhǎng} | lớn lên, mọc | 孩子 长 高 了 。 | Đứa bé cao lên rồi.
+养 | nuôi | 我 家 养 了 一 只 猫 。 | Nhà tôi nuôi một con mèo.
+加 | thêm, cộng | 二 加 三 是 五 。 | Hai cộng ba là năm.
+放 | đặt, để | 书 放 在 桌子 上 吧 。 | Để sách lên bàn đi.
+放学 | tan trường | 弟弟 四 点 放学 。 | Em trai tan trường lúc bốn giờ.
+分开 | tách ra, chia ra | 这些 东西 要 分开 放 。 | Những thứ này phải để riêng ra.
+打扫 | quét dọn | 周末 我 要 打扫 房间 。 | Cuối tuần tôi phải dọn phòng.
+扫 | quét | 你 扫 一下 这个 码{mǎ} 。 | Bạn quét mã này nhé.
+关 | đóng, tắt | 请 把 门 关 上 。 | Xin đóng cửa lại.
+丢 | mất, làm rơi | 我 的 手机 丢 了 。 | Tôi mất điện thoại rồi.
+带 | mang theo; dẫn | 我 带 你 去 吧 。 | Tôi dẫn bạn đi.
+记 | ghi, nhớ | 我 记 不 住{zhù} 他 的 名字 。 | Tôi không nhớ nổi tên anh ấy.
+忘记 | quên | 别 忘记 吃 药 。 | Đừng quên uống thuốc.
+遇到 | gặp phải | 我 遇到 了 一 个 问题 。 | Tôi gặp một vấn đề.
+遇见 | tình cờ gặp | 我 在 超市 遇见 了 老师 。 | Tôi tình cờ gặp cô giáo ở siêu thị.
+结束 | kết thúc | 比赛 结束 了 。 | Trận đấu kết thúc rồi.
+坚持 | kiên trì | 学习 语言 要 坚持 。 | Học ngôn ngữ phải kiên trì.
+试 | thử | 我 可以 试 一下 这 件 衣服 吗 ？ | Tôi thử cái áo này được không?
+起 | dậy; nổi lên | 他 每 天 都 起 得 很 早 。 | Ngày nào anh ấy cũng dậy sớm.
+# So sánh và mức độ
+一样 | giống nhau, như nhau | 我 和 他 一样 高 。 | Tôi và anh ấy cao như nhau.
+不同 | khác nhau | 这 两 个 词 的 意思 不同 。 | Nghĩa hai từ này khác nhau.
+比较 | khá, tương đối; so sánh | 今天 比较 冷 。 | Hôm nay khá lạnh.
+更 | càng, hơn nữa | 我 更 喜欢 喝 茶 。 | Tôi thích uống trà hơn.
+极 | cực kỳ | 这个 菜 好吃 极 了 ！ | Món này ngon cực kỳ!
+特别 | đặc biệt | 这个 地方 特别 安静 。 | Chỗ này đặc biệt yên tĩnh.
+一般 | thông thường; bình thường | 我 一般 七 点 起床 。 | Thường thì tôi dậy lúc bảy giờ.
+差 | kém; thiếu | 他 的 成绩 不 差 。 | Điểm của anh ấy không tệ.
+差不多 | gần như, xấp xỉ | 我们 两 个 差不多 高 。 | Hai chúng tôi cao gần bằng nhau.
+几乎 | hầu như | 他 几乎 每 天 都 迟到 。 | Hầu như ngày nào anh ấy cũng đến muộn.
+最好 | tốt nhất là | 你 最好 早 点儿 睡觉 。 | Tốt nhất là bạn nên ngủ sớm.
+合适 | phù hợp | 这 双 鞋 很 合适 。 | Đôi giày này rất vừa.
+难看 | xấu | 这个 颜色 真 难看 。 | Màu này xấu thật.
+难听 | khó nghe | 这 首{shǒu} 歌 很 难听 。 | Bài hát này khó nghe quá.
+大小 | kích cỡ | 这 件 衣服 大小 正 合适 。 | Cái áo này cỡ vừa đẹp.
+常见 | thường gặp | 这 是 一 个 常见 的 问题 。 | Đây là vấn đề thường gặp.
+常用 | thường dùng | 这些 是 常用 的 汉字 。 | Đây là những chữ Hán thường dùng.
+有用 | có ích | 这 本 书 对 我 很 有用 。 | Quyển sách này rất có ích với tôi.
+好多 | rất nhiều | 街 上 有 好多 人 。 | Trên phố có rất nhiều người.
+一共 | tổng cộng | 一共 多少 钱 ？ | Tổng cộng bao nhiêu tiền?
+突然 | đột nhiên | 天 突然 下雨 了 。 | Trời đột nhiên mưa.
+其实 | thực ra | 其实 我 不 喜欢 喝 酒 。 | Thực ra tôi không thích uống rượu.
+大概 | khoảng, đại khái | 从 这儿 到 机场 大概 一 个 小时 。 | Từ đây đến sân bay khoảng một tiếng.
+才1 | mới (muộn, ít) | 他 十 点 才 起床 。 | Mười giờ anh ấy mới dậy.
+又 | lại (đã xảy ra) | 他 今天 又 迟到 了 。 | Hôm nay anh ấy lại đến muộn. | 又 là lại (đã rồi), 再 là lại (sắp tới).
+# Từ nối câu
+如果 | nếu | 如果 下雨 ， 我 就 不 去 了 。 | Nếu mưa thì tôi không đi nữa.
+的话 | nếu như (cuối vế) | 有 时间 的话 ， 来 我 家 玩 吧 。 | Nếu có thời gian thì đến nhà tôi chơi nhé.
+不但 | không những | 他 不但 聪明 ， 而且 很 努力 。 | Anh ấy không những thông minh mà còn chăm chỉ.
+而且 | mà còn, hơn nữa | 这个 房子 很 大 ， 而且 不 贵 。 | Căn nhà này rộng, hơn nữa không đắt.
+或 | hoặc (văn viết) | 你 可以 打电话 或 发 邮件 。 | Bạn có thể gọi điện hoặc gửi email.
+或者 | hoặc là (câu kể) | 坐 地铁 或者 打车 都 可以 。 | Đi tàu điện hoặc taxi đều được. | Câu hỏi dùng 还是, câu kể dùng 或者.
+可是 | nhưng mà | 我 很 想 去 ， 可是 没有 时间 。 | Tôi rất muốn đi nhưng không có thời gian.
+可 | nhưng; thật là | 他 想 睡觉 ， 可 作业 还 没 做 完 。 | Cậu ấy muốn ngủ nhưng bài tập chưa xong.
+只要 | chỉ cần | 只要 努力 ， 就 能 学 好 。 | Chỉ cần cố gắng là học tốt được.
+只有 | chỉ có | 只有 多 练习 ， 才 能 提高 。 | Chỉ có luyện nhiều mới tiến bộ được.
+只{zhǐ} | chỉ | 我 只 有 十 块 钱 。 | Tôi chỉ có mười tệ.
+只是 | chỉ là | 我 只是 想 看看 。 | Tôi chỉ muốn xem thôi.
+只能 | chỉ có thể | 没有 车 ， 只能 走路 去 。 | Không có xe, chỉ có thể đi bộ.
+除了 | ngoài... ra | 除了 他 ， 大家 都 来 了 。 | Trừ anh ấy ra, mọi người đều đến.
+以外 | ngoài ra | 除了 汉语 以外 ， 他 还 会 说 英语{Yīngyǔ} 。 | Ngoài tiếng Trung, anh ấy còn biết tiếng Anh.
+为 | cho, vì | 妈妈 为 我们 做 了 很 多 事 。 | Mẹ làm rất nhiều việc cho chúng tôi.
+为了 | để, vì (mục đích) | 为了 健康 ， 他 每 天 跑步 。 | Để khỏe mạnh, ngày nào anh ấy cũng chạy bộ.
+关于 | về (chủ đề) | 这 是 一 本 关于 历史 的 书 。 | Đây là quyển sách về lịch sử.
+有关 | liên quan đến | 这 件 事 和 你 有关 吗 ？ | Chuyện này có liên quan đến bạn không?
+根据 | dựa theo | 根据 天气 选择 衣服 。 | Chọn quần áo theo thời tiết.
+比如 | ví dụ như | 我 喜欢 水果 ， 比如 苹果 、 香蕉 。 | Tôi thích hoa quả, ví dụ táo, chuối.
+直到 | mãi đến | 他 直到 十二 点 才 回来 。 | Mãi đến mười hai giờ anh ấy mới về.
+当然 | đương nhiên | 当然 可以 ！ | Đương nhiên là được!
+终于 | cuối cùng cũng | 我 终于 学 会 游泳 了 。 | Cuối cùng tôi cũng biết bơi.
+越 | càng | 雨 越 下 越 大 。 | Mưa càng lúc càng to. | Mẫu 越…越…: càng... càng...
+一边 | vừa (làm hai việc) | 别 一边 吃 饭 一边 看 手机 。 | Đừng vừa ăn vừa xem điện thoại.
+# Lượng từ và chữ chức năng
+把 | (đưa tân ngữ lên trước) | 请 把 书 给 我 。 | Đưa quyển sách cho tôi. | Mẫu: chủ ngữ + 把 + vật + động từ + kết quả.
+被 | bị, được | 我 的 蛋糕 被 弟弟 吃 了 。 | Bánh của tôi bị em trai ăn mất rồi.
+向 | về phía, hướng tới | 请 向 前 走 。 | Xin đi về phía trước.
+斤 | nửa cân (500 g) | 我 要 两 斤 苹果 。 | Cho tôi một cân táo. | 1 斤 = 500 g, nên 两斤 là 1 kg.
+公斤 | ki-lô-gam | 我 六十 公斤 。 | Tôi nặng sáu mươi cân.
+米 | mét | 他 身高 一 米 八 。 | Anh ấy cao một mét tám.
+角 | hào (0,1 tệ); góc | 一 元 是 十 角 。 | Một tệ là mười hào.
+刻 | khắc, 15 phút | 现在 三 点 一 刻 。 | Bây giờ ba giờ mười lăm.
+封 | (lượng từ) bức (thư) | 我 写 了 一 封 信 。 | Tôi đã viết một bức thư.
+种 | loại, kiểu | 这 种 水果 我 没 吃 过 。 | Loại quả này tôi chưa ăn bao giờ.
+园 | vườn, khu | 我们 去 植物{zhíwù} 园 玩 。 | Chúng tôi đi chơi vườn bách thảo.
+室 | phòng | 医生 在 三 号 室 。 | Bác sĩ ở phòng số ba.
+声 | tiếng, âm | 请 小 声 说话 。 | Xin nói khẽ.
+子 | (hậu tố danh từ) | 桌子 、 椅子 都 有 “ 子 ” 字 。 | 桌子, 椅子 đều có chữ 子.
+得{dé} | được, đạt được | 他 得 了 第 一 名 。 | Anh ấy đạt giải nhất.
+得{děi} | phải | 太 晚 了 ， 我 得{děi} 走 了 。 | Muộn quá, tôi phải đi rồi.
+地{dì} | đất, sàn nhà | 地{dì} 上 有 水 ， 小心 ！ | Trên sàn có nước, cẩn thận!
+该1 | nên, đến lúc | 十二 点 了 ， 该 睡觉 了 。 | Mười hai giờ rồi, nên đi ngủ thôi.
+应该 | nên, phải | 你 应该 多 休息 。 | Bạn nên nghỉ ngơi nhiều.
+必须 | bắt buộc phải | 你 必须 告诉 我 。 | Bạn phải nói cho tôi biết.
+不用 | không cần | 不用 谢谢 ！ | Không cần cảm ơn!
+不行 | không được | 今天 不行 ， 明天 吧 。 | Hôm nay không được, để mai đi.
+行 | được, ổn | 行 ， 没 问题 ！ | Được, không vấn đề gì!
+以上 | trở lên | 六十 岁 以上 的 老人 不用 买 票 。 | Người già từ sáu mươi tuổi trở lên không cần mua vé.
+以下 | trở xuống | 六 岁 以下 的 孩子 不用 买 票 。 | Trẻ dưới sáu tuổi không cần mua vé.
+# Tổng hợp HSK 3
+过去2 | quá khứ, trước kia | 过去 的 事 就 别 想 了 。 | Chuyện quá khứ thì đừng nghĩ nữa.
+受 | chịu, nhận | 这 本 书 很 受 欢迎 。 | Quyển sách này rất được ưa chuộng.
+受到 | nhận được, chịu | 他 受到 了 很 大 的 影响 。 | Anh ấy chịu ảnh hưởng rất lớn.
+像 | giống | 你 真 像 你 妈妈 。 | Bạn giống mẹ thật.
+好像 | hình như | 他 好像 不 高兴 。 | Hình như anh ấy không vui.
+看来 | xem ra | 看来 他 今天 不 来 了 。 | Xem ra hôm nay anh ấy không đến.
+认得 | nhận ra, biết mặt | 你 还 认得 我 吗 ？ | Bạn còn nhận ra tôi không?
+听说 | nghe nói | 听说 你 要 结婚 了 ？ | Nghe nói bạn sắp cưới à?
+来自 | đến từ | 我 来自 越南 。 | Tôi đến từ Việt Nam.
+干 | làm | 你 在 干 什么 ？ | Bạn đang làm gì thế?
+怎么办 | làm sao bây giờ | 我 忘 了 带 护照 ， 怎么办 ？ | Tôi quên mang hộ chiếu, làm sao bây giờ?
+怎样 | như thế nào | 你 觉得 怎样 ？ | Bạn thấy thế nào?
+别的 | cái khác | 你 还 要 别的 吗 ？ | Bạn còn cần gì khác không?
+不见 | không thấy, biến mất | 我 的 猫 不见 了 。 | Con mèo của tôi biến mất rồi.
+不久 | không lâu | 他 不久 以后 就 回国{huíguó} 了 。 | Không lâu sau anh ấy về nước.
+一定 | nhất định | 我 明天 一定 来 。 | Mai tôi nhất định đến.
+一块儿 | cùng nhau | 我们 一块儿 去 吧 。 | Mình đi cùng nhau đi.
+挺 | khá, rất (khẩu ngữ) | 这个 电影 挺 有意思 的 。 | Phim này khá thú vị đấy.
+名单 | danh sách | 名单 上 没有 你 的 名字 。 | Trong danh sách không có tên bạn.
+方法 | phương pháp | 这个 学习 方法 很 好 。 | Phương pháp học này rất tốt.
+报纸 | báo giấy | 爷爷 喜欢 看 报纸 。 | Ông thích đọc báo.
+卫生间 | nhà vệ sinh | 卫生间 在 那边 。 | Nhà vệ sinh ở đằng kia.

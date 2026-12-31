@@ -1,0 +1,53 @@
+# Góc Việt–Trung: @ nhóm | tên lỗi | dấu hiệu | cách sửa | tự thử | liên kết luyện
+# + câu đúng | nghĩa
+@ Nghĩa Hán Việt | 医生 mới là bác sĩ | Bạn dùng 博士 để nói nghề bác sĩ vì đọc lên nghe giống. | 博士 là học vị tiến sĩ. Bác sĩ khám bệnh là 医生 (y sinh). | Giới thiệu một người làm ở bệnh viện bằng một câu có 是. | bai/h1-13
++ 她 是 医生 ， 在 医院 工作 。 | Chị ấy là bác sĩ, làm ở bệnh viện.
+@ Nghĩa Hán Việt | 大家 không phải "đại gia" | Thấy 大家 đọc Hán Việt là "đại gia" nên hiểu thành người giàu. | 大家 nghĩa là "mọi người". Âm Hán Việt giúp nhớ cách đọc, không phải lúc nào cũng cho nghĩa. | Chào cả lớp bằng một câu có 大家. | bai/h1-01
++ 大家 好 ！ | Chào mọi người!
+@ Nghĩa Hán Việt | 东西 không chỉ là đông và tây | Bạn dịch 买东西 thành "mua đông tây". | 东西 (dōngxi, âm sau nhẹ) là "đồ, món đồ". 买东西 là đi mua đồ. | Nói hôm qua bạn đi mua đồ. | bai/h1-09
++ 我 去 商店 买 东西 。 | Tôi đi cửa hàng mua đồ.
+@ Nghĩa Hán Việt | 先生 là "ông, anh", không phải thầy bói | "Tiên sinh" nghe rất cổ trong tiếng Việt. | Trong tiếng Trung ngày nay, 先生 là cách gọi đàn ông lịch sự: họ + 先生. Nó cũng có nghĩa "chồng". | Gọi lịch sự một người đàn ông họ Vương. | bai/h1-02
++ 王 先生 ， 您好 ！ | Chào ông Vương!
+@ Nghĩa Hán Việt | 认识 là "quen biết" | "Nhận thức" trong tiếng Việt là hiểu ra điều gì đó. | 认识 dùng cho quen người, nhận ra chữ. Biết một thông tin thì dùng 知道. | Nói bạn quen cô giáo ấy và biết tên cô ấy. | bai/h1-02
++ 我 认识 她 ， 也 知道 她 的 名字 。 | Tôi quen cô ấy, cũng biết tên cô ấy.
+@ Nghĩa Hán Việt | 告诉 là "bảo, nói cho biết" | "Cáo tố" dễ làm bạn nghĩ tới kiện cáo. | 告诉 + người + điều muốn nói. Không cần giới từ ở giữa. | Nói "Anh ấy bảo tôi ngày mai không có tiết". | bai/h2-07
++ 他 告诉 我 明天 没有 课 。 | Anh ấy bảo tôi ngày mai không có tiết.
+@ Trật tự câu | "Sách của tôi" phải nói ngược | Bạn dịch từng chữ: sách – của – tôi. | Người sở hữu đứng trước 的, đồ vật đứng sau: 我的书. Với người thân có thể bỏ 的: 我妈妈. | Đổi "sách của tôi" thành "cốc của bạn". | hoc/h1-03:g
++ 这 是 我 的 书 。 | Đây là sách của tôi.
++ 那 是 你 的 杯子 。 | Kia là cốc của bạn.
+@ Trật tự câu | Nơi chốn đứng trước việc làm | Bạn đặt "ở nhà" sau động từ như tiếng Việt. | Ai + khi nào + ở đâu + làm gì. Thời gian cũng có thể lên đầu câu, cả hai cách đều đúng. | Đổi buổi chiều thành buổi sáng, đổi nhà thành trường. | hoc/h1-07:g
++ 我 下午 在 家 读书 。 | Buổi chiều tôi đọc sách ở nhà.
++ 下午 我 在 家 读书 。 | Buổi chiều tôi đọc sách ở nhà. (cách đặt thứ hai)
+@ Trật tự câu | "Trên bàn" nói là "bàn trên" | Bạn nói 上桌子. | Vật làm mốc đứng trước, chữ chỉ vị trí đứng sau: 桌子上, 椅子下. | Nói "quyển sách ở dưới ghế". | hoc/h1-10:g
++ 书 在 桌子 上 。 | Sách ở trên bàn.
+@ Trật tự câu | Tính từ đứng trước danh từ | Bạn nói "áo đỏ" thành 衣服红色. | Từ miêu tả luôn đứng trước vật: 红色的衣服. | Nói "cửa hàng mới". | hoc/h1-15:x
++ 我 喜欢 红色 的 衣服 。 | Tôi thích quần áo màu đỏ.
+@ Lượng từ | Không dùng 个 cho mọi thứ | Bạn nói số liền với danh từ, hoặc cái gì cũng 个. | Học cả cụm: 两本书, 两杯茶, 两件衣服, 两只猫. Khi đếm hai cái dùng 两, đọc số thì dùng 二. | Đổi hai thành ba, đổi sách thành trà. | hoc/h1-04:g
++ 我 有 两 本 书 。 | Tôi có hai quyển sách.
++ 请 给 我 两 杯 茶 。 | Cho tôi hai cốc trà.
+@ Ngữ pháp | Không chèn 是 trước tính từ | Bạn nói 她是忙 vì nghĩ "là". | Giới thiệu nghề, tên: dùng 是. Miêu tả: dùng 很 + tính từ. 很 ở đây chỉ để nối, không hẳn là "rất". | Nói một câu giới thiệu và một câu miêu tả cùng một người. | hoc/h1-02:g
++ 她 是 老师 。 | Cô ấy là giáo viên.
++ 她 很 忙 。 | Cô ấy bận.
+@ Ngữ pháp | Câu đã có từ hỏi thì bỏ 吗 | Bạn thêm 吗 vào 你叫什么名字 hoặc 你去不去. | Mỗi câu chỉ một cách hỏi: có 什么, 哪儿, 几 hoặc dạng lặp thì thôi 吗. | Hỏi "bạn có đi không" theo hai cách. | hoc/h1-14:g
++ 你 去 吗 ？ | Bạn đi không?
++ 你 去 不 去 ？ | Bạn có đi không?
+@ Ngữ pháp | 了 không phải dấu quá khứ | Cứ thấy "hôm qua" là bạn thêm 了. | 了 sau động từ: việc đã xong. 了 cuối câu: tình hình mới. Kể thói quen hay miêu tả trong quá khứ thì không cần 了. | Nói "trời nóng lên rồi" và "tôi mua hai quyển sách rồi". | hoc/h1-13:g
++ 我 买 了 两 本 书 。 | Tôi đã mua hai quyển sách.
++ 天气 冷 了 。 | Trời trở lạnh rồi.
+@ Ngữ pháp | "Không có" là 没有, không phải 不有 | Bạn dùng 不 cho mọi câu phủ định. | 有 chỉ đi với 没. Việc chưa xảy ra cũng dùng 没有. Còn lại (thói quen, ý muốn, tính chất) dùng 不. | Nói "tôi không có em trai" và "tôi không uống trà". | hoc/h1-03:g
++ 我 没有 弟弟 。 | Tôi không có em trai.
++ 我 不 喝 茶 。 | Tôi không uống trà.
+@ Phát âm | Đọc pinyin như chữ Việt | Nhìn q, x, zh rồi tự đoán âm theo tiếng Việt. | Chữ cái giống nhưng âm khác. Nghe mẫu trước, tập theo cặp như zā – zhā. Đừng ghi phiên âm bồi. | Nghe bốn lượt xáo trộn khi không nhìn chữ, rồi mới đọc theo. | phat-am/cap
+@ Phát âm | Quên bật hơi | Bạn đọc bā và pā giống nhau. | Đặt tay trước miệng: p, t, k, q, ch, c phải có luồng hơi mạnh. Vần và thanh giữ nguyên. | Thử cặp mới dā và tā, nghe lại giọng mình. | phat-am/cap
+@ Phát âm | Lấy dấu tiếng Việt thay thanh tiếng Trung | Thanh 1 đọc như không dấu (hơi thấp), thanh 4 đọc như dấu nặng. | Thanh 1 cao và giữ ngang đến hết. Thanh 4 rơi dài từ cao xuống thấp, không ngắt cụt như dấu nặng. Nghe 买 mǎi (mua) và 卖 mài (bán) để thấy sai thanh là sai nghĩa. | Nghe một câu mua hoặc bán, đoán xem người nói mua hay bán. | phat-am/thanh
+@ Phát âm | Thanh 3 lúc nào cũng uốn đủ | Bạn đọc 你好 thành hai nhịp trũng sâu. | Viết là nǐ hǎo nhưng đọc liền thành ní hǎo. Trước các thanh khác, thanh 3 chỉ xuống thấp, không cần nhấc lên. | Thử cụm 很好 hěn hǎo. | phat-am/doi
++ 你好 ！ | Chào bạn!
+@ Phát âm | Bỏ quên thanh nhẹ và biến điệu | Bạn nhấn cả hai âm trong 谢谢, hoặc 不 lúc nào cũng thanh 4. | Âm nhẹ thì ngắn và khẽ. 不 trước thanh 4 thành bú; 一 trước thanh 4 thành yí, trước thanh khác thành yì. | So sánh 不好 với 不是, 一杯 với 一个. | phat-am/doi
++ 我 不 是 老师 。 | Tôi không phải giáo viên.
+@ Cách học | Chỉ nhận ra từ khi có pinyin | Bạn đọc được phiên âm nhưng che đi thì không nhận ra chữ. | Vào Cài đặt, chọn "Ẩn pinyin của từ đã học". Quên thì chạm vào từ để mở riêng từ đó. | Tìm chữ 茶 trong thực đơn ở Thư viện đọc. | doc
+@ Cách học | Học nghĩa từng chữ rời | Bạn tách 看病 thành "nhìn" và "bệnh" rồi không hiểu. | Học cả cụm trong câu. 看病 là đi khám bệnh. | Tìm 看病 trong một câu khác và nói ai làm gì. | bai/h1-13
++ 我 下午 去 医院 看病 。 | Chiều nay tôi đi bệnh viện khám.
+@ Cách học | Chép nhiều nhưng không tự nhớ | Bạn chép rất nhanh nhưng hôm sau không nhận ra chữ. | Xem mẫu, che mẫu, tự viết, rồi mới so. Mỗi lần chỉ sửa một nét sai. | Hôm sau viết lại chữ đó khi không nhìn mẫu. | luyen
+@ Cách học | Ôn dồn và chỉ chọn đáp án | Làm đúng ngay sau khi xem mẫu nhưng hôm sau quên. | Ôn rải ra nhiều ngày và tự trả lời trước khi nhìn đáp án. Lịch ôn của web làm sẵn việc này. | Làm phần Tự nói, tự viết cuối mỗi bài. | luyen
+@ Cách học | Tin tuyệt đối vào điểm máy | Bạn buồn vì máy chấm thấp dù nghe giống mẫu. | Nghe nối tiếp mẫu và giọng mình, thu lại ở chỗ yên tĩnh. Máy có thể nhầm, tai người vẫn là chuẩn. | Bấm "Nghe mẫu rồi nghe mình" sau mỗi lần thu. | phat-am/noi
+@ Cách học | Trộn các bản HSK với nhau | Bạn gặp danh sách 150, 300 hoặc 500 từ, chỗ nào cũng ghi cấp 1. | Bản thi hiện hành (HSK 3.0, áp dụng từ 07/2026) có 300 từ ở cấp 1. Web này bám bản đó. | Xem mục Chuẩn HSK 3.0 để đối chiếu. | cach-hoc/chuan

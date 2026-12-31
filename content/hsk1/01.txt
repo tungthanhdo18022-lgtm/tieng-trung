@@ -1,0 +1,66 @@
+# Xin chào! | 你好！ | Chào hỏi, cảm ơn và xin lỗi
+goal: Chào bạn bè, thầy cô và người lớn tuổi đúng phép
+goal: Nói cảm ơn, xin lỗi và đáp lại cho lịch sự
+goal: Dùng được các đại từ tôi, bạn, anh ấy, cô ấy
+[words]
+你 | bạn, anh, chị (ngang hàng) | 你 好 吗 ？ | Bạn khỏe không?
+您 | ông, bà, ngài (kính trọng) | 您 好 ！ | Chào ông/bà ạ! | Có chữ 心 (trái tim) ở dưới: đặt người ta trong tim nên là cách gọi kính trọng.
+你好 | xin chào | 你好 ！ 我 是 小兰 。 | Xin chào! Tôi là Lan. | Hai thanh 3 đứng cạnh nhau nên đọc thành ní hǎo.
+好 | tốt, khỏe, được | 我 很 好 。 | Tôi rất khỏe.
+我 | tôi, mình | 我 是 学生 。 | Tôi là học sinh.
+他 | anh ấy, cậu ấy | 他 是 老师 。 | Anh ấy là giáo viên.
+她 | cô ấy, chị ấy | 她 很 好 。 | Cô ấy rất tốt. | Đọc y hệt 他, chỉ khác bộ 女 (nữ) bên trái.
+们 | (thêm sau từ chỉ người) các, những | 老师 们 好 ！ | Chào các thầy cô!
+你们 | các bạn | 你们 好 ！ | Chào các bạn!
+我们 | chúng tôi, chúng ta | 我们 是 同学 。 | Chúng tôi là bạn học.
+他们 | họ, các anh ấy | 他们 是 学生 。 | Họ là học sinh.
+她们 | họ, các cô ấy | 她们 是 老师 。 | Các cô ấy là giáo viên.
+老师 | thầy giáo, cô giáo | 老师 ， 您 好 ！ | Em chào thầy/cô ạ!
+同学 | bạn học | 他 是 我 同学 。 | Cậu ấy là bạn học của tôi.
+大家 | mọi người | 大家 好 ！ | Chào mọi người!
+再见 | tạm biệt | 老师 ， 再见 ！ | Em chào thầy/cô, tạm biệt ạ! | 再 là lại, 见 là gặp: hẹn gặp lại.
+谢谢 | cảm ơn | 谢谢 你 ！ | Cảm ơn bạn!
+不客气 | đừng khách sáo, không có gì | 不客气 ！ | Không có gì đâu!
+对不起 | xin lỗi | 对不起 ， 老师 。 | Em xin lỗi thầy/cô.
+没关系 | không sao | 没关系 ！ | Không sao đâu!
+[dialogue] Sáng đầu tiên ở lớp tiếng Trung
+M | 你好 ！ | Xin chào!
+L | 你好 ！ 你 是 我们 的 同学 吗 ？ | Chào bạn! Bạn là bạn học của lớp mình à?
+M | 是 。 我 是 阿明 。 | Đúng rồi. Mình là Minh.
+L | 我 是 李月 。 | Mình là Lý Nguyệt.
+W | 大家 好 ！ | Chào các em!
+M | 老师 好 ！ 对不起 ！ | Em chào cô! Em xin lỗi ạ!
+W | 没关系 。 | Không sao đâu.
+M | 谢谢 老师 ！ | Em cảm ơn cô!
+[questions]
+Minh gặp Lý Nguyệt ở đâu? | Ở lớp học | Ở nhà hàng | Ở bệnh viện
+Cô giáo trả lời thế nào khi Minh xin lỗi? | 没关系 | 不客气 | 再见
+[grammar]
+## Chào ai thì gọi người đó trước rồi thêm 好 | Người + 好
+Tiếng Trung ghép người được chào với 好: 你好, 老师好, 大家好. Với người lớn tuổi hoặc khách, dùng 您 thay cho 你.
++ 老师 好 ！ | Em chào thầy/cô ạ!
++ 大家 好 ！ | Chào mọi người!
+! 你 好 老师 ！ > 老师 好 ！ > Tiếng Trung không nói "chào + thầy" như tiếng Việt, mà đặt "thầy" lên trước.
+## Thêm 们 để nói số nhiều | Từ chỉ người + 们
+们 chỉ đi sau từ chỉ người: 我们, 你们, 老师们. Đồ vật không thêm 们. Khi đã có con số cụ thể thì bỏ 们.
++ 我们 是 同学 。 | Chúng tôi là bạn học.
++ 同学 们 好 ！ | Chào các bạn!
+! 三 个 老师 们 > 三 个 老师 > Đã có số 3 thì không thêm 们 nữa.
+## Cặp câu lịch sự đi đôi | 谢谢 → 不客气 · 对不起 → 没关系
+Đừng lẫn: 不客气 để đáp lại lời cảm ơn, còn 没关系 để đáp lại lời xin lỗi.
++ 谢谢 你 ！ 不客气 ！ | Cảm ơn bạn! Không có gì!
++ 对不起 ！ 没关系 ！ | Xin lỗi! Không sao!
+[quiz]
+老师 ， ___ 好 ！ | 您 ; 他 ; 们 | Em chào thầy/cô ạ! | Với thầy cô, dùng 您 để tỏ ý kính trọng.
+谢谢 你 ！ ___ ！ | 不客气 ; 对不起 ; 再见 | Cảm ơn bạn! Không có gì! | Đáp lại 谢谢 là 不客气.
+对不起 ！ ___ ！ | 没关系 ; 谢谢 ; 大家 | Xin lỗi! Không sao! | Đáp lại 对不起 là 没关系.
+同学 ___ 好 ！ | 们 ; 您 ; 我 | Chào các bạn! | 们 đứng sau từ chỉ người để nói số nhiều.
+___ 是 同学 。 | 我们 ; 你好 ; 好 | Chúng tôi là bạn học. | Chủ ngữ phải là đại từ chỉ người.
+[chars]
+你 | 亻(người) + 尔: có bộ người đứng vì "bạn" là một người.
+好 | 女 (phụ nữ) + 子 (con): mẹ có con bên cạnh là điều tốt đẹp.
+我 | 手 (tay) cầm 戈 (giáo): tay cầm vũ khí để bảo vệ chính mình.
+他 | 亻(người) + 也: một người khác nữa, tức là anh ấy.
+们 | 亻(người) + 门 (cửa): nhiều người đứng trước cửa.
+不 | Một nét ngang chặn trên cao: chặn lại, không cho lên.
+[note] Người Trung Quốc ít khi hỏi 你好吗 với người quen hằng ngày. Gặp nhau họ thường nói 你好 hoặc gọi tên. Bạn cứ dùng 你好 là an toàn nhất.

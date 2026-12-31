@@ -1,0 +1,17 @@
+# Tên riêng và từ ghép dùng trong câu nhưng không nằm trong danh sách HSK: từ | pinyin | nghĩa
+阿明 | Ā Míng | Minh (tên người)
+李月 | Lǐ Yuè | Lý Nguyệt (tên người)
+小兰 | Xiǎo Lán | Lan (tên người)
+王 | Wáng | họ Vương
+李 | Lǐ | họ Lý
+小白 | Xiǎo Bái | Tiểu Bạch (tên mèo)
+越南 | Yuènán | Việt Nam
+越南语 | Yuènányǔ | tiếng Việt
+河内 | Hénèi | Hà Nội
+北京 | Běijīng | Bắc Kinh
+上海 | Shànghǎi | Thượng Hải
+星期几 | xīngqījǐ | thứ mấy
+肉菜 | ròucài | món mặn, món thịt
+点儿 | diǎnr | một chút
+玩儿 | wánr | chơi
+话 | huà | lời nói

@@ -1,0 +1,66 @@
+# Đi thẳng rồi rẽ trái | 怎么走？ | Hỏi đường
+goal: Hỏi đường và hiểu câu chỉ đường
+goal: Nói từ đâu đến đâu, cách bao xa
+goal: Đi tàu điện, xe buýt
+[words]
+路 | đường | 这 条 路 很 长 。 | Con đường này rất dài.
+路上 | trên đường | 我 在 路上 ， 一会儿 就 到 。 | Tôi đang trên đường, lát nữa là đến.
+走 | đi bộ, đi | 从 这儿 往 前 走 。 | Từ đây đi thẳng về phía trước.
+走路 | đi bộ | 我 每 天 走路 去 学校 。 | Ngày nào tôi cũng đi bộ đến trường.
+地铁 | tàu điện ngầm | 坐 地铁 比 坐 公交车 快 。 | Đi tàu điện nhanh hơn xe buýt.
+公交车 | xe buýt | 公交车 站 在 学校 门口 。 | Bến xe buýt ở cổng trường.
+车站 | bến xe, nhà ga | 车站 离 我 家 很 近 。 | Bến xe rất gần nhà tôi.
+站1 | trạm, bến | 坐 三 站 就 到 了 。 | Đi ba trạm là đến.
+打车 | bắt taxi | 太 晚 了 ， 我们 打车 吧 。 | Muộn quá rồi, mình bắt taxi đi.
+从 | từ | 我 从 河内 来 。 | Tôi đến từ Hà Nội.
+离 | cách | 学校 离 这儿 不 远 。 | Trường cách đây không xa.
+往 | về phía | 往 右 走 五 分钟 。 | Đi về bên phải năm phút.
+远 | xa | 机场 离 这儿 很 远 。 | Sân bay cách đây rất xa.
+近 | gần | 医院 很 近 ， 走路 去 吧 。 | Bệnh viện gần lắm, đi bộ đi.
+左 | trái | 往 左 走 。 | Đi về bên trái.
+右 | phải | 到 了 车站 往 右 走 。 | Đến bến xe thì rẽ phải.
+左边 | bên trái | 书店 在 银行{yínháng} 的 左边 。 | Hiệu sách ở bên trái ngân hàng.
+右边 | bên phải | 你 右边 的 人 是 谁 ？ | Người bên phải bạn là ai?
+旁边 | bên cạnh | 我 家 旁边 有 一 个 超市 。 | Cạnh nhà tôi có một siêu thị.
+楼 | tòa nhà; tầng | 我 住 在 五 楼 。 | Tôi sống ở tầng năm.
+[dialogue] Hỏi đường đến ga tàu điện
+M | 您 好 ， 请问 地铁 站 怎么 走 ？ | Chào chú, cho cháu hỏi ga tàu điện đi thế nào ạ?
+T | 从 这儿 往 前 走 ， 到 了 那 个 商场 往 左 走 。 | Từ đây đi thẳng, đến chỗ trung tâm thương mại kia thì rẽ trái.
+M | 离 这儿 远 吗 ？ | Cách đây xa không ạ?
+T | 不 远 ， 走路 十 分钟 就 到 。 | Không xa, đi bộ mười phút là đến.
+M | 我 要 去 北京 大学 ， 坐 地铁 还是 坐 公交车 ？ | Cháu muốn đến Đại học Bắc Kinh, đi tàu điện hay xe buýt ạ?
+T | 坐 地铁 吧 ， 地铁 比 公交车 快 。 坐 五 站 就 到 了 。 | Đi tàu điện đi, nhanh hơn xe buýt. Đi năm trạm là đến.
+M | 谢谢 您 ！ | Cháu cảm ơn chú!
+[questions]
+Từ chỗ Minh đến ga đi bộ mất bao lâu? | 10 phút | 5 phút | 15 phút
+Người chỉ đường khuyên đi gì? | Tàu điện | Xe buýt | Taxi
+[grammar]
+## Từ... đến... | 从 + điểm đầu + 到 + điểm cuối
+Dùng cho cả nơi chốn lẫn thời gian. Cụm này đứng trước động từ.
++ 我 从 八 点 到 十 点 上课 。 | Tôi học từ tám giờ đến mười giờ.
++ 从 我 家 到 学校 要 二十 分钟 。 | Từ nhà tôi đến trường mất hai mươi phút.
+## Cách bao xa | A + 离 + B + 远/近
+离 đứng giữa hai địa điểm. Không dùng 从 trong mẫu này.
++ 我 家 离 公司 很 近 。 | Nhà tôi gần công ty.
++ 学校 离 这儿 远 吗 ？ | Trường có xa đây không?
++ 车站 离 我 家 不 远 。 | Bến xe không xa nhà tôi.
+! 我 家 从 公司 很 近 。 > 我 家 离 公司 很 近 。 > Nói khoảng cách dùng 离.
+## Chỉ hướng đi | 往 + hướng + 走
+Hướng gồm 前, 后, 左, 右. Rẽ trái cũng có thể nói 往左走.
++ 往 前 走 ， 再 往 右 走 。 | Đi thẳng, rồi rẽ phải.
++ 你 往 左 走 就 到 了 。 | Bạn đi sang trái là tới.
+! 走 往 左 。 > 往 左 走 。 > Hướng đứng trước động từ 走.
+[quiz]
+我 家 ___ 学校 很 近 。 | 离 ; 从 ; 往 | Nhà tôi gần trường. | Khoảng cách giữa hai nơi dùng 离.
+___ 这儿 到 车站 要 五 分钟 。 | 从 ; 离 ; 比 | Từ đây đến bến xe mất năm phút. | 从…到….
+请 ___ 前 走 。 | 往 ; 离 ; 站 | Xin đi thẳng. | 往 + hướng + 走.
+我 每 天 坐 ___ 上班 。 | 地铁 ; 走路 ; 路上 | Ngày nào tôi cũng đi tàu điện đi làm. | 坐 + phương tiện.
+超市 在 我 家 ___ 。 | 旁边 ; 远 ; 近 | Siêu thị ở cạnh nhà tôi. | Bên cạnh là 旁边.
+[chars]
+走 | 土 (đất) ở trên, bàn chân ở dưới: bước đi trên đất.
+分 | 八 (chia) + 刀 (dao): dùng dao chia ra, phút là phần chia nhỏ của giờ.
+七 | Một nét ngang bị nét cong cắt qua: số bảy.
+十 | Một ngang một sổ: đủ mọi hướng, tròn mười.
+九 | Cánh tay gập lại vươn hết cỡ: số chín, gần hết hàng đơn vị.
+吗 | 口 (miệng) + 马 (mǎ, gợi âm): miệng hỏi "à?".
+[note] Hỏi "đi đường nào" là 怎么走, còn hỏi "đi bằng phương tiện gì" là 怎么去. Hai câu này rất hay bị nhầm.

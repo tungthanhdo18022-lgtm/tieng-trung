@@ -1,0 +1,66 @@
+# Cuối tuần chơi gì? | 周末做什么？ | Thể thao và sở thích
+goal: Nói về sở thích và tần suất
+goal: Khen ai làm gì giỏi với 得
+goal: Lặp động từ cho câu nói nhẹ nhàng: 看看, 说一说
+[words]
+爱好 | sở thích | 我 的 爱好 是 画 画 。 | Sở thích của tôi là vẽ tranh.
+运动 | thể thao; vận động | 你 喜欢 什么 运动 ？ | Bạn thích môn thể thao nào?
+球 | bóng | 孩子 们 在 玩 球 。 | Bọn trẻ đang chơi bóng.
+篮球 | bóng rổ | 他 篮球 打 得 很 好 。 | Anh ấy chơi bóng rổ rất giỏi.
+足球 | bóng đá | 越南 人 都 喜欢 足球 。 | Người Việt ai cũng thích bóng đá.
+踢 | đá | 我 不 会 踢 足球 。 | Tôi không biết đá bóng. | 足 (chân) bên trái: dùng chân đá.
+打1 | đánh, chơi (bóng bằng tay) | 下午 我们 去 打 篮球 吧 。 | Chiều nay mình đi chơi bóng rổ đi.
+跑 | chạy | 弟弟 跑 得 很 快 。 | Em trai chạy rất nhanh.
+跑步 | chạy bộ | 我 每 天 早上 跑步 。 | Sáng nào tôi cũng chạy bộ.
+游 | bơi | 鱼 在 水 里 游 。 | Cá bơi trong nước.
+游泳 | bơi lội | 你 会 游泳 吗 ？ | Bạn biết bơi không?
+跳舞 | nhảy múa | 妹妹 跳舞 跳{tiào} 得 真 好看 。 | Em gái múa đẹp thật.
+有时 | có lúc, đôi khi | 我 有时 在 家 做饭 。 | Đôi khi tôi nấu ăn ở nhà.
+经常 | thường xuyên | 他 经常 去 游泳 。 | Anh ấy thường xuyên đi bơi.
+最 | nhất | 我 最 喜欢 看 书 。 | Tôi thích đọc sách nhất.
+一起 | cùng nhau | 我们 一起 去 吧 ！ | Mình cùng đi đi!
+得 | (nối động từ với lời nhận xét) | 你 说 得 很 对 。 | Bạn nói rất đúng.
+每 | mỗi | 每 个 星期 我 都 去 学校 。 | Tuần nào tôi cũng đến trường.
+画 | vẽ; bức tranh | 她 画 了 一 只 猫 。 | Cô ấy vẽ một con mèo.
+有意思 | thú vị | 这 本 书 很 有意思 。 | Quyển sách này rất thú vị.
+[dialogue] Rủ nhau đi bơi
+M | 李月 ， 你 有 什么 爱好 ？ | Nguyệt, bạn có sở thích gì?
+L | 我 喜欢 运动 ， 最 喜欢 游泳 。 你 呢 ？ | Mình thích thể thao, thích nhất là bơi. Còn bạn?
+M | 我 喜欢 踢 足球 ， 有时 也 打 篮球 。 | Mình thích đá bóng, đôi khi cũng chơi bóng rổ.
+L | 你 足球 踢 得 怎么样 ？ | Bạn đá bóng thế nào?
+M | 踢 得 不 太 好 ， 但是 很 有意思 。 | Đá không giỏi lắm, nhưng vui.
+L | 我 每 个 星期六 都 去 游泳 ， 一起 去 ， 怎么样 ？ | Thứ Bảy nào mình cũng đi bơi, đi cùng nhé?
+M | 我 不 会 游泳 ， 你 可以 教{jiāo} 教{jiāo} 我 吗 ？ | Mình không biết bơi, bạn dạy mình được không?
+L | 没 问题 ！ | Không vấn đề gì!
+[questions]
+Lý Nguyệt thích môn gì nhất? | Bơi | Bóng đá | Bóng rổ
+Minh nhờ Lý Nguyệt việc gì? | Dạy bơi | Dạy đá bóng | Mua bóng
+[grammar]
+## Khen làm giỏi, chê làm dở | động từ + 得 + (很) + tính từ
+得 nối hành động với lời nhận xét. Nếu có tân ngữ thì đưa tân ngữ lên trước: 他 + 篮球 + 打得很好.
++ 她 唱 得 很 好听 。 | Cô ấy hát rất hay.
++ 他 汉语 说 得 不 错{cuò} 。 | Anh ấy nói tiếng Trung khá tốt.
+! 他 说 汉语 得 很 好 。 > 他 汉语 说 得 很 好 。 > 得 phải đứng sát ngay sau động từ.
+## Mỗi... đều... | 每 + lượng từ + danh từ + 都
+每 thường đi với 都. 天 và 年 không cần lượng từ: 每天, 每年.
++ 我 每 天 都 学习 汉语 。 | Ngày nào tôi cũng học tiếng Trung.
++ 每 个 人 都 有 爱好 。 | Ai cũng có sở thích.
+! 每 个 天 > 每 天 > 天 không cần lượng từ.
+## Lặp động từ | AA · A一A · ABAB
+Lặp động từ làm câu nhẹ nhàng, nghĩa "thử một chút". Động từ hai âm tiết lặp cả cụm: 休息休息.
++ 我 可以 看看 吗 ？ | Tôi xem thử được không?
++ 你 说{shuō} 一{yi} 说{shuō} 你 的 爱好 。 | Bạn nói thử về sở thích của mình đi.
+[quiz]
+他 跑 ___ 很 快 。 | 得 ; 的 ; 地 | Anh ấy chạy rất nhanh. | Nhận xét hành động dùng 得.
+我 ___ 天 都 跑步 。 | 每 ; 最 ; 有时 | Ngày nào tôi cũng chạy bộ. | 每天 là mỗi ngày.
+你 喜欢 ___ 足球 吗 ？ | 踢 ; 打 ; 跑 | Bạn thích đá bóng không? | Bóng đá chơi bằng chân: 踢.
+我们 ___ 去 看 电影 吧 。 | 一起 ; 经常 ; 最 | Mình cùng đi xem phim đi. | 一起 là cùng nhau.
+我 ___ 喜欢 喝 茶 。 | 最 ; 得 ; 每 | Tôi thích uống trà nhất. | 最 đứng trước động từ tâm lý.
+[chars]
+习 | Một chiếc cánh chim: chim non tập bay, luyện tập.
+地 | 土 (đất) + 也: mặt đất.
+球 | 王 (ngọc) + 求 (qiú, gợi âm): viên ngọc tròn, quả bóng.
+要 | 西 (phía trên) + 女 (phụ nữ): điều mình cần, mình muốn.
+语 | 讠(lời) + 五 + 口: nhiều cái miệng cùng nói một ngôn ngữ.
+为 | Làm gì cũng đổ mồ hôi (hai chấm): vì, làm.
+[note] Bóng dùng tay chơi thì dùng 打 (打篮球), bóng đá dùng chân thì dùng 踢 (踢足球). Tennis, cầu lông cũng dùng 打.

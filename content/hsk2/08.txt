@@ -1,0 +1,65 @@
+# Tuy mệt nhưng vui | 虽然累，但是快乐 | Cơ thể, cảm xúc và thời tiết
+goal: Nói đau ở đâu, thấy khó chịu thế nào
+goal: Nối ý trái ngược với 虽然…但是…
+goal: Nhờ, bảo, cho phép ai làm gì với 让
+[words]
+疼 | đau | 我 头 疼 。 | Tôi đau đầu.
+药 | thuốc | 你 吃 药 了 吗 ？ | Bạn uống thuốc chưa? | "Uống thuốc" trong tiếng Trung là 吃药 (ăn thuốc).
+药店 | hiệu thuốc | 楼 下 有 一 家 药店 。 | Dưới nhà có một hiệu thuốc.
+累 | mệt | 今天 工作 太 累 了 。 | Hôm nay làm việc mệt quá.
+舒服 | dễ chịu, thoải mái | 我 身体 不 舒服 。 | Tôi thấy không khỏe.
+坏 | hỏng, xấu | 我 的 电脑 坏 了 。 | Máy tính tôi hỏng rồi.
+晴 | trời nắng, quang | 今天 是 晴 天 。 | Hôm nay trời nắng.
+阴 | âm u | 天 阴 了 ， 要 下雨 了 。 | Trời âm u rồi, sắp mưa.
+鸟 | con chim | 鸟 在 天 上 飞 。 | Chim bay trên trời.
+花2 | bông hoa | 妈妈 喜欢 红色 的 花 。 | Mẹ thích hoa màu đỏ.
+让 | bảo, để cho | 妈妈 让 我 去 买 药 。 | Mẹ bảo tôi đi mua thuốc.
+虽然 | tuy, mặc dù | 虽然 很 累 ， 但是 我 很 高兴 。 | Tuy mệt nhưng tôi rất vui.
+但是 | nhưng | 我 想 去 ， 但是 没有 时间 。 | Tôi muốn đi nhưng không có thời gian.
+但 | nhưng (ngắn gọn) | 这 件 衣服 好看 ， 但 太 贵 了 。 | Cái áo này đẹp nhưng đắt quá.
+着 | (đang giữ trạng thái) | 他 穿 着 黑色 的 衣服 。 | Anh ấy đang mặc đồ đen.
+动 | cử động, động | 别 动 ！ 有 一 只 鸟 。 | Đừng động đậy! Có con chim.
+起来 | dậy, đứng lên | 快 起来 ， 八 点 了 ！ | Dậy mau, tám giờ rồi!
+没意思 | chán, không thú vị | 这个 电影 真 没意思 。 | Phim này chán thật.
+笑 | cười | 她 笑 起来 很 好看 。 | Cô ấy cười lên rất đẹp.
+飞 | bay | 飞机 飞 得 很 高 。 | Máy bay bay rất cao.
+[dialogue] Lan không khỏe
+L | 小兰 ， 快 起来 ！ 今天 天气 真 好 。 | Lan ơi, dậy mau! Hôm nay trời đẹp lắm.
+N | 我 不 舒服 ， 头 疼 。 | Mình không khỏe, đau đầu.
+L | 是 不 是 太 累 了 ？ 吃 药 了 吗 ？ | Có phải mệt quá không? Uống thuốc chưa?
+N | 没有 。 虽然 不 舒服 ， 但是 我 不 想 去 医院 。 | Chưa. Tuy không khỏe nhưng mình không muốn đi bệnh viện.
+L | 楼 下 有 药店 ， 我 让 弟弟 去 帮 你 买 药 。 | Dưới nhà có hiệu thuốc, mình bảo em trai đi mua thuốc cho bạn.
+N | 谢谢 你 ！ 你 真 好 。 | Cảm ơn bạn! Bạn tốt quá.
+L | 没事 。 你 喝 点儿 水 ， 睡 一会儿 吧 。 | Không có gì. Bạn uống chút nước, ngủ một lát đi.
+[questions]
+Lan bị sao? | Đau đầu | Đau tay | Chỉ buồn ngủ
+Ai đi mua thuốc? | Em trai Lý Nguyệt | Lý Nguyệt | Lan tự đi
+[grammar]
+## Tuy... nhưng... | 虽然…，但是…
+Hai vế đi cùng nhau, 但是 hầu như không bỏ được. Có thể thay 但是 bằng 但.
++ 虽然 很 贵 ， 但是 很 好吃 。 | Tuy đắt nhưng rất ngon.
++ 汉字 虽然 难{nán} ， 但是 很 有意思 。 | Chữ Hán tuy khó nhưng rất thú vị.
+! 虽然 下雨 ， 我 去 。 > 虽然 下雨 ， 但是 我 去 。 > Vế sau cần 但是.
+## Bảo ai, để ai làm gì | A + 让 + B + động từ
+让 vừa là "bảo, yêu cầu", vừa là "để cho, cho phép". Phủ định đặt trước 让.
++ 老师 让 我们 写 汉字 。 | Thầy bảo chúng tôi viết chữ Hán.
++ 妈妈 不 让 我 喝 奶茶 。 | Mẹ không cho tôi uống trà sữa.
+! 妈妈 让 我 不 喝 奶茶 。 > 妈妈 不 让 我 喝 奶茶 。 > Muốn nói "không cho" thì 不 đứng trước 让.
+## Đau ở đâu | Bộ phận + 疼 · 身体不舒服
+Nói thẳng "đầu tôi đau": 我头疼. Mệt mỏi chung chung thì nói 我不舒服.
++ 我 手 疼 。 | Tôi đau tay.
++ 你 哪儿 不 舒服 ？ | Bạn khó chịu ở đâu?
+[quiz]
+虽然 很 累 ， ___ 我 很 高兴 。 | 但是 ; 所以 ; 因为 | Tuy mệt nhưng tôi rất vui. | Cặp 虽然…但是….
+妈妈 ___ 我 去 买 东西 。 | 让 ; 被{bèi} ; 着 | Mẹ bảo tôi đi mua đồ. | Bảo ai làm gì dùng 让.
+我 不 ___ ， 想 休息 一会儿 。 | 舒服 ; 有意思 ; 晴 | Tôi không khỏe, muốn nghỉ một lát. | Khó ở trong người là 不舒服.
+我 头 ___ ， 要 吃 药 。 | 疼 ; 坏 ; 阴 | Tôi đau đầu, phải uống thuốc. | Đau là 疼.
+她 穿 ___ 一 条 红色 的 裤子 。 | 着 ; 得 ; 过{guo} | Cô ấy đang mặc quần đỏ. | Trạng thái đang giữ dùng 着.
+[chars]
+头 | Hai chấm trên 大: cái đầu của người.
+药 | 艹 (cỏ) + 约: thuốc làm từ cây cỏ.
+累 | 田 (ruộng) + 糸 (sợi tơ): vừa cày ruộng vừa dệt vải nên mệt.
+笑 | ⺮ (tre) + 夭: cười nghiêng ngả như tre trước gió.
+飞 | Hình đôi cánh đang vỗ.
+花 | 艹 (cỏ) + 化 (biến hóa): cỏ biến thành hoa.
+[note] Hỏi thăm người ốm: 你好点儿了吗？ (Bạn đỡ hơn chưa?) và chúc 早点儿休息 (nghỉ sớm nhé).

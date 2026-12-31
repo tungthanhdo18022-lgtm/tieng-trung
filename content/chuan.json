@@ -1,0 +1,1312 @@
+{
+ "tasks": [
+  {
+   "id": "NV01",
+   "t": "Thông tin cá nhân",
+   "ev": "Chọn đúng thẻ, hỏi lại một dữ kiện rồi giới thiệu bạn ấy.",
+   "l": [
+    "h1-02",
+    "h1-03",
+    "h1-04",
+    "h1-15"
+   ]
+  },
+  {
+   "id": "NV02",
+   "t": "Thông tin sự kiện",
+   "ev": "Chỉ ra lịch mới, nói được lúc nào, ở đâu và với ai.",
+   "l": [
+    "h1-05",
+    "h1-06",
+    "h1-11"
+   ]
+  },
+  {
+   "id": "NV03",
+   "t": "Đồ vật",
+   "ev": "Hỏi món đồ của ai và sửa nhầm lẫn bằng một cụm có 的.",
+   "l": [
+    "h1-03",
+    "h1-09",
+    "h1-10",
+    "h1-15"
+   ]
+  },
+  {
+   "id": "NV04",
+   "t": "Thời tiết",
+   "ev": "Nêu đúng ngày, thời tiết và cảm nhận riêng.",
+   "l": [
+    "h1-13"
+   ]
+  },
+  {
+   "id": "NV05",
+   "t": "Mô tả môi trường",
+   "ev": "Hỏi vị trí, mô tả nơi đó và chọn đúng mốc trên bản đồ khác.",
+   "l": [
+    "h1-10"
+   ]
+  },
+  {
+   "id": "NV06",
+   "t": "Giao tiếp hằng ngày",
+   "ev": "Tự đáp đúng tình huống và vai, kể cả khi đối phương nói trước.",
+   "l": [
+    "h1-01",
+    "h1-02",
+    "h1-12"
+   ]
+  },
+  {
+   "id": "NV07",
+   "t": "Thói quen ăn uống",
+   "ev": "Hỏi sở thích, hiểu lựa chọn và giới thiệu một bữa ăn.",
+   "l": [
+    "h1-06",
+    "h1-08"
+   ]
+  },
+  {
+   "id": "NV08",
+   "t": "Đi lại",
+   "ev": "Xác nhận phương tiện và điểm đến, hỏi lại giờ hoặc đường đi.",
+   "l": [
+    "h1-11"
+   ]
+  },
+  {
+   "id": "NV09",
+   "t": "Hàng hóa và giá",
+   "ev": "Hỏi giá, chọn đúng món và nói rõ số lượng muốn mua.",
+   "l": [
+    "h1-09"
+   ]
+  },
+  {
+   "id": "NV10",
+   "t": "Thông báo bị ốm và hỏi thăm",
+   "ev": "Nói được mình bị ốm hoặc muốn đi khám, đáp lời hỏi thăm. Không yêu cầu chẩn đoán.",
+   "l": [
+    "h1-13"
+   ]
+  },
+  {
+   "id": "NV11",
+   "t": "Giải trí",
+   "ev": "Nói sở thích, hỏi ý bạn và tìm đúng giờ trên lịch.",
+   "l": [
+    "h1-05",
+    "h1-12",
+    "h1-14"
+   ]
+  },
+  {
+   "id": "NV12",
+   "t": "Việc học",
+   "ev": "Nêu đúng môn và giờ học rồi hỏi lại về ngày khác.",
+   "l": [
+    "h1-07"
+   ]
+  },
+  {
+   "id": "NV13",
+   "t": "Trường lớp và sau giờ học",
+   "ev": "Mô tả trường hoặc lớp và chốt một việc làm sau giờ học.",
+   "l": [
+    "h1-06",
+    "h1-07",
+    "h1-11"
+   ]
+  },
+  {
+   "id": "NV14",
+   "t": "Công việc",
+   "ev": "Khớp mô tả với đúng nhân vật, hỏi tiếp về nơi làm hoặc giờ nghỉ.",
+   "l": [
+    "h1-06",
+    "h1-13"
+   ]
+  },
+  {
+   "id": "NV15",
+   "t": "Ẩm thực truyền thống Trung Quốc",
+   "ev": "Nhận ra món, hỏi và trả lời về sở thích, gọi đúng món trong thực đơn đã đổi chỗ.",
+   "l": [
+    "h1-08"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "g": "Thông tin cơ bản",
+   "t": "Cá nhân",
+   "nv": [
+    "NV01"
+   ],
+   "parts": [
+    "Hồ sơ và sở thích",
+    "Quan hệ, vai trò và kỹ năng"
+   ]
+  },
+  {
+   "g": "Thông tin cơ bản",
+   "t": "Sự kiện",
+   "nv": [
+    "NV02"
+   ],
+   "parts": [
+    "Ngày giờ, địa điểm, người dự và số liên lạc"
+   ]
+  },
+  {
+   "g": "Thông tin cơ bản",
+   "t": "Đồ vật",
+   "nv": [
+    "NV03"
+   ],
+   "parts": [
+    "Tên vật",
+    "Đặc điểm vật"
+   ]
+  },
+  {
+   "g": "Thông tin cơ bản",
+   "t": "Môi trường",
+   "nv": [
+    "NV04",
+    "NV05"
+   ],
+   "parts": [
+    "Thời tiết",
+    "Đặc điểm nơi chốn"
+   ]
+  },
+  {
+   "g": "Đời sống",
+   "t": "Tương tác",
+   "nv": [
+    "NV06"
+   ],
+   "parts": [
+    "Phép lịch sự",
+    "Đối đáp đơn giản",
+    "Mong muốn và cảm xúc"
+   ]
+  },
+  {
+   "g": "Đời sống",
+   "t": "Ăn uống",
+   "nv": [
+    "NV07"
+   ],
+   "parts": [
+    "Đồ ăn và thức uống",
+    "Bữa ăn"
+   ]
+  },
+  {
+   "g": "Đời sống",
+   "t": "Đi lại",
+   "nv": [
+    "NV08"
+   ],
+   "parts": [
+    "Hỏi đường",
+    "Phương tiện",
+    "Kế hoạch đi lại"
+   ]
+  },
+  {
+   "g": "Đời sống",
+   "t": "Mua hàng",
+   "nv": [
+    "NV09"
+   ],
+   "parts": [
+    "Tên hàng",
+    "Giá",
+    "Chọn mua"
+   ]
+  },
+  {
+   "g": "Đời sống",
+   "t": "Sức khỏe",
+   "nv": [
+    "NV10"
+   ],
+   "parts": [
+    "Báo ốm, đi khám và thăm hỏi"
+   ]
+  },
+  {
+   "g": "Đời sống",
+   "t": "Thời gian rảnh",
+   "nv": [
+    "NV11"
+   ],
+   "parts": [
+    "Hoạt động giải trí"
+   ]
+  },
+  {
+   "g": "Giáo dục",
+   "t": "Học tập",
+   "nv": [
+    "NV12"
+   ],
+   "parts": [
+    "Thông tin về lớp học",
+    "Nội dung học",
+    "Bậc học"
+   ]
+  },
+  {
+   "g": "Giáo dục",
+   "t": "Trường lớp",
+   "nv": [
+    "NV13"
+   ],
+   "parts": [
+    "Môi trường học đường",
+    "Hoạt động sau giờ học"
+   ]
+  },
+  {
+   "g": "Công việc",
+   "t": "Đi làm",
+   "nv": [
+    "NV14"
+   ],
+   "parts": [
+    "Thông tin việc làm",
+    "Nhận xét về việc làm"
+   ]
+  },
+  {
+   "g": "Công việc",
+   "t": "Nghề nghiệp",
+   "nv": [
+    "NV14"
+   ],
+   "parts": [
+    "Các loại nghề"
+   ]
+  },
+  {
+   "g": "Văn hóa và truyền thống",
+   "t": "Văn hóa ẩm thực",
+   "nv": [
+    "NV15"
+   ],
+   "parts": [
+    "Món ăn Trung Quốc",
+    "Đồ uống truyền thống"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "G01",
+   "t": "Trật tự câu đơn",
+   "zh": "我学中文。",
+   "vi": "Tôi học tiếng Trung.",
+   "l": "h1-02"
+  },
+  {
+   "id": "G02",
+   "t": "Câu xác nhận với 是",
+   "zh": "她是老师。",
+   "vi": "Cô ấy là giáo viên.",
+   "l": "h1-02"
+  },
+  {
+   "id": "G03",
+   "t": "Nêu quan hệ sở hữu với 的",
+   "zh": "这是我的书。",
+   "vi": "Đây là sách của tôi.",
+   "l": "h1-03"
+  },
+  {
+   "id": "G04",
+   "t": "Câu hỏi có 吗",
+   "zh": "你是学生吗？",
+   "vi": "Bạn là học sinh à?",
+   "l": "h1-02"
+  },
+  {
+   "id": "G05",
+   "t": "Diễn đạt có với 有",
+   "zh": "我有一个弟弟。",
+   "vi": "Tôi có một em trai.",
+   "l": "h1-03"
+  },
+  {
+   "id": "G06",
+   "t": "Số đếm",
+   "zh": "十二，二十。",
+   "vi": "Mười hai, hai mươi.",
+   "l": "h1-04"
+  },
+  {
+   "id": "G07",
+   "t": "Hỏi lại với 呢",
+   "zh": "我有两个姐姐，你呢？",
+   "vi": "Tôi có hai chị gái, còn bạn?",
+   "l": "h1-02"
+  },
+  {
+   "id": "G08",
+   "t": "Số, lượng từ và danh từ",
+   "zh": "我有两本书。",
+   "vi": "Tôi có hai quyển sách.",
+   "l": "h1-04"
+  },
+  {
+   "id": "G09",
+   "t": "Thứ và ngày",
+   "zh": "今天星期几？",
+   "vi": "Hôm nay thứ mấy?",
+   "l": "h1-05"
+  },
+  {
+   "id": "G10",
+   "t": "Danh từ làm vị ngữ",
+   "zh": "今天星期三。",
+   "vi": "Hôm nay là thứ Tư.",
+   "l": "h1-05"
+  },
+  {
+   "id": "G11",
+   "t": "Khả năng đã học với 会",
+   "zh": "我会写汉字。",
+   "vi": "Tôi biết viết chữ Hán.",
+   "l": "h1-07"
+  },
+  {
+   "id": "G12",
+   "t": "Mong muốn với 想",
+   "zh": "我想回家。",
+   "vi": "Tôi muốn về nhà.",
+   "l": "h1-08"
+  },
+  {
+   "id": "G13",
+   "t": "Hai hành động nối tiếp",
+   "zh": "我去书店买书。",
+   "vi": "Tôi đến hiệu sách mua sách.",
+   "l": "h1-11"
+  },
+  {
+   "id": "G14",
+   "t": "Hỏi cách thức với 怎么",
+   "zh": "你怎么去学校？",
+   "vi": "Bạn đến trường bằng cách nào?",
+   "l": "h1-11"
+  },
+  {
+   "id": "G15",
+   "t": "Giờ và phút",
+   "zh": "现在七点半。",
+   "vi": "Bây giờ là bảy giờ rưỡi.",
+   "l": "h1-06"
+  },
+  {
+   "id": "G16",
+   "t": "Đề nghị với 吧",
+   "zh": "我们明天见吧。",
+   "vi": "Ngày mai mình gặp nhau nhé.",
+   "l": "h1-11"
+  },
+  {
+   "id": "G17",
+   "t": "Vị trí từ chỉ thời gian và phó từ",
+   "zh": "我明天也上课。",
+   "vi": "Ngày mai tôi cũng có tiết học.",
+   "l": "h1-05"
+  },
+  {
+   "id": "G18",
+   "t": "Nhấn vào thực tế với 呢",
+   "zh": "我下午有课呢。",
+   "vi": "Chiều tôi còn có tiết học đấy.",
+   "l": "h1-12"
+  },
+  {
+   "id": "G19",
+   "t": "Từ chỉ vị trí",
+   "zh": "书在桌子上。",
+   "vi": "Sách ở trên bàn.",
+   "l": "h1-10"
+  },
+  {
+   "id": "G20",
+   "t": "Nơi diễn ra hành động với 在",
+   "zh": "她在学校工作。",
+   "vi": "Cô ấy làm việc ở trường.",
+   "l": "h1-07"
+  },
+  {
+   "id": "G21",
+   "t": "Khả năng theo điều kiện với 能",
+   "zh": "你今天能来吗？",
+   "vi": "Hôm nay bạn đến được không?",
+   "l": "h1-12"
+  },
+  {
+   "id": "G22",
+   "t": "Nói một nơi có gì",
+   "zh": "桌子上有一本书。",
+   "vi": "Trên bàn có một quyển sách.",
+   "l": "h1-10"
+  },
+  {
+   "id": "G23",
+   "t": "Thời gian và nơi diễn ra hành động",
+   "zh": "我下午在家读书。",
+   "vi": "Buổi chiều tôi đọc sách ở nhà.",
+   "l": "h1-07"
+  },
+  {
+   "id": "G24",
+   "t": "Số thứ tự với 第",
+   "zh": "这是第一课。",
+   "vi": "Đây là bài thứ nhất.",
+   "l": "h1-15"
+  },
+  {
+   "id": "G25",
+   "t": "Giá tiền",
+   "zh": "这个杯子十块钱。",
+   "vi": "Cái cốc này giá mười tệ.",
+   "l": "h1-09"
+  },
+  {
+   "id": "G26",
+   "t": "Tính từ làm vị ngữ",
+   "zh": "这个苹果很大。",
+   "vi": "Quả táo này to.",
+   "l": "h1-02"
+  },
+  {
+   "id": "G27",
+   "t": "Hỏi nhận xét với 怎么样",
+   "zh": "这件衣服怎么样？",
+   "vi": "Bạn thấy chiếc áo này thế nào?",
+   "l": "h1-09"
+  },
+  {
+   "id": "G28",
+   "t": "Câu hỏi khẳng định và phủ định",
+   "zh": "你去不去？",
+   "vi": "Bạn có đi không?",
+   "l": "h1-14"
+  },
+  {
+   "id": "G29",
+   "t": "Hành động đang diễn ra",
+   "zh": "他正在看书。",
+   "vi": "Bạn ấy đang đọc sách.",
+   "l": "h1-12"
+  },
+  {
+   "id": "G30",
+   "t": "Ý định với 要",
+   "zh": "我要去学校。",
+   "vi": "Tôi định đến trường.",
+   "l": "h1-08"
+  },
+  {
+   "id": "G31",
+   "t": "Câu ngắn không nêu chủ ngữ",
+   "zh": "下雨了！",
+   "vi": "Mưa rồi!",
+   "l": "h1-13"
+  },
+  {
+   "id": "G32",
+   "t": "了 cuối câu báo thay đổi",
+   "zh": "天气冷了。",
+   "vi": "Trời trở lạnh rồi.",
+   "l": "h1-13"
+  },
+  {
+   "id": "G33",
+   "t": "Nhấn mạnh mức độ",
+   "zh": "太热了！",
+   "vi": "Nóng quá!",
+   "l": "h1-09"
+  },
+  {
+   "id": "G34",
+   "t": "Xin phép với 可以",
+   "zh": "我可以坐这儿吗？",
+   "vi": "Tôi ngồi đây được không?",
+   "l": "h1-12"
+  },
+  {
+   "id": "G35",
+   "t": "Động từ kèm 一下",
+   "zh": "请看一下。",
+   "vi": "Mời bạn xem qua.",
+   "l": "h1-12"
+  },
+  {
+   "id": "G36",
+   "t": "Người nhận và đồ vật",
+   "zh": "请给我一杯水。",
+   "vi": "Cho tôi một cốc nước với.",
+   "l": "h1-09"
+  },
+  {
+   "id": "G37",
+   "t": "了 sau động từ",
+   "zh": "我买了两本书。",
+   "vi": "Tôi đã mua hai quyển sách.",
+   "l": "h1-09"
+  },
+  {
+   "id": "G38",
+   "t": "Tách động từ ly hợp",
+   "zh": "我睡了八个小时的觉。",
+   "vi": "Tôi đã ngủ tám tiếng.",
+   "l": "h1-06"
+  },
+  {
+   "id": "G39",
+   "t": "Chỉ toàn bộ với 都",
+   "zh": "我们都喜欢看电影。",
+   "vi": "Chúng tôi đều thích xem phim.",
+   "l": "h1-13"
+  },
+  {
+   "id": "G40",
+   "t": "Nối hai ý bằng 也 hoặc 还",
+   "zh": "我喜欢喝茶，也喜欢喝水。",
+   "vi": "Tôi thích uống trà, cũng thích uống nước.",
+   "l": "h1-13"
+  }
+ ],
+ "levels": [
+  {
+   "lv": "1",
+   "words": 300,
+   "chars": 246,
+   "listen": 20,
+   "read": 20,
+   "write": 0,
+   "mins": 35,
+   "note": "Chào hỏi, hỏi đáp ngắn về sinh hoạt."
+  },
+  {
+   "lv": "2",
+   "words": 500,
+   "chars": 371,
+   "listen": 25,
+   "read": 25,
+   "write": 10,
+   "mins": 55,
+   "note": "Thêm viết. Mở rộng sang việc học và công việc quen thuộc."
+  },
+  {
+   "lv": "3",
+   "words": 1000,
+   "chars": 655,
+   "listen": 30,
+   "read": 30,
+   "write": 10,
+   "mins": 78,
+   "note": "Xử lý trao đổi quen thuộc. Luyện bài nói cấp 3."
+  },
+  {
+   "lv": "4",
+   "words": 2000,
+   "chars": 1096,
+   "listen": 32,
+   "read": 32,
+   "write": 6,
+   "mins": 80,
+   "note": "Nối ý mạch lạc và trình bày tương đối đầy đủ. Luyện nói cấp 4."
+  },
+  {
+   "lv": "5",
+   "words": 3600,
+   "chars": 1527,
+   "listen": 35,
+   "read": 35,
+   "write": 2,
+   "mins": 105,
+   "note": "Dùng từ chính xác hơn trong học tập và công việc. Luyện nói cấp 5."
+  },
+  {
+   "lv": "6",
+   "words": 5400,
+   "chars": 1940,
+   "listen": 40,
+   "read": 40,
+   "write": 2,
+   "mins": 120,
+   "note": "Diễn đạt trôi chảy trong tình huống chuyên môn quen thuộc. Luyện nói cấp 6."
+  },
+  {
+   "lv": "7–9",
+   "words": 11000,
+   "chars": 3088,
+   "listen": 40,
+   "read": 40,
+   "write": 2,
+   "mins": 200,
+   "note": "Một đề chung có thêm 4 câu dịch và 5 câu nói. Đánh giá theo ba cấp."
+  }
+ ],
+ "src": [
+  {
+   "group": "Chuẩn HSK",
+   "lang": "Trung",
+   "access": "Mở",
+   "by": "CLEC",
+   "name": "Đề cương kỳ thi HSK 3.0",
+   "desc": "Theo số trang in, xem tr. 2–5, 56–57, 77–84 (mục 1–300), 353–354, 374 và 383–385. Bìa ghi phát hành 11/2025, áp dụng 07/2026.",
+   "url": "https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B21219.pdf#page=1"
+  },
+  {
+   "group": "Chuẩn HSK",
+   "lang": "Trung / Anh",
+   "access": "Mở",
+   "by": "CTI",
+   "name": "Cổng tra cứu và bộ đề mẫu",
+   "desc": "Chọn Test Syllabus để tải đề cương, Sample Questions để tải bộ mẫu. Dùng bản mới nhất tại đây khi cập nhật ngân hàng câu hỏi.",
+   "url": "https://www.chinesetest.cn/syllabus"
+  },
+  {
+   "group": "Chuẩn HSK",
+   "lang": "Trung",
+   "access": "Mở",
+   "by": "FLTRP",
+   "name": "Giới thiệu New HSK Course 1",
+   "desc": "Đối chiếu đúng tên 新HSK教程1. Nhà xuất bản xác nhận 15 bài, 40 điểm ngôn ngữ và lượng từ vựng bám 300 từ, có mở rộng.",
+   "url": "https://heep.fltrp.com/contents/475469828451340288?type=1"
+  },
+  {
+   "group": "Chuẩn HSK",
+   "lang": "Trung / Anh",
+   "access": "Mở",
+   "by": "Đại học Manchester",
+   "name": "Mục lục và bài mẫu",
+   "desc": "Đọc các trang IX–XI để kiểm tra thứ tự 15 bài. Dùng phần mẫu để xem mục tiêu, hội thoại và cách thực hành của bài đầu.",
+   "url": "https://documents.manchester.ac.uk/display.aspx?DocID=81148#page=3"
+  },
+  {
+   "group": "Chuẩn HSK",
+   "lang": "Việt",
+   "access": "Mua sách",
+   "by": "CTI Books",
+   "name": "Giáo trình New HSK 1",
+   "desc": "Bản tiếng Việt dùng làm sách học chính. Xem điều kiện kích hoạt học liệu số kèm sách.",
+   "url": "https://giaotrinhnewhsk.vn/sach/giao-trinh-new-hsk-1"
+  },
+  {
+   "group": "Chuẩn HSK",
+   "lang": "Việt",
+   "access": "Mua sách",
+   "by": "CTI Books",
+   "name": "Sổ tay học và luyện tập 1",
+   "desc": "Chọn bài tương ứng sau mỗi buổi. Tự làm trước khi đối chiếu và ghi lý do sai.",
+   "url": "https://giaotrinhnewhsk.vn/sach/so-tay-hoc-va-luyen-tap-new-hsk-1"
+  },
+  {
+   "group": "Thi thử",
+   "lang": "Trung / Anh",
+   "access": "Mở",
+   "by": "CTI",
+   "name": "Cấu trúc và thang điểm HSK 1",
+   "desc": "Kiểm số câu, thời gian nghe, đọc và điền phiếu. Tách điểm luyện nói, viết khỏi điểm mô phỏng đề 1.",
+   "url": "https://www.chinesetest.cn/HSK/1"
+  },
+  {
+   "group": "Thi thử",
+   "lang": "Trung",
+   "access": "Mở",
+   "by": "Viện Khổng Tử Santo Tomás",
+   "name": "Đề mẫu HSK 1",
+   "desc": "Quan sát trình bày Pinyin và từng kiểu câu. Trang hướng dẫn tính thêm 5 phút khai thông tin. Lấy âm thanh từ bộ mẫu của CTI.",
+   "url": "https://www.confucioust.cl/web/wp-content/uploads/sites/3/2026/11/HSK%EF%BC%88%E4%B8%80%E7%BA%A7%EF%BC%89%E6%A0%B7%E5%8D%B7.pdf#page=1"
+  },
+  {
+   "group": "Thi thử",
+   "lang": "Trung",
+   "access": "Mở",
+   "by": "Viện Khổng Tử Barcelona",
+   "name": "Tài liệu chia theo cấp",
+   "desc": "Đến mục 8 để tìm đề, đáp án và âm thanh. Một số tệp đặt ở dịch vụ bên ngoài. Nếu có chênh lệch, dùng đề cương S01.",
+   "url": "https://www.confuciobarcelona.cat/index.php/zh/exams/cambios-hsk"
+  },
+  {
+   "group": "Chuẩn HSK",
+   "lang": "Trung",
+   "access": "Mở",
+   "by": "CTI",
+   "name": "Mô tả năng lực chín cấp",
+   "desc": "Chuyển mô tả từng cấp thành tình huống người học có thể làm được, rồi thiết kế bài kiểm tra tương ứng.",
+   "url": "https://hsk.cn-bj.ufileos.com/3.0/HSK3.0%E8%80%83%E8%AF%95%E8%83%BD%E5%8A%9B%E6%8F%8F%E8%BF%B0.pdf"
+  },
+  {
+   "group": "Chuẩn HSK",
+   "lang": "Trung / Anh",
+   "access": "Mở",
+   "by": "CTI",
+   "name": "Hệ thống HSK mới",
+   "desc": "Đọc mục About the New HSK để phân biệt ba bậc, chín cấp và năm phần của đề cương.",
+   "url": "https://www.chinesetest.cn/HSK?lang=en"
+  },
+  {
+   "group": "Chuẩn HSK",
+   "lang": "Trung",
+   "access": "Mở",
+   "by": "Bộ Giáo dục Trung Quốc",
+   "name": "GF0025-2021",
+   "desc": "Khung năng lực cho giảng dạy. Khi gắn nhãn đề thi và đếm mục từ, tra S01 riêng.",
+   "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/W020210329527301787356.pdf#page=8"
+  },
+  {
+   "group": "Thi thử",
+   "lang": "Trung / Anh",
+   "access": "Mở",
+   "by": "CTI",
+   "name": "Cấu trúc HSK 2",
+   "desc": "Xem phần viết gồm hai nhóm câu. Từ đây nên có mô phỏng phần viết riêng.",
+   "url": "https://www.chinesetest.cn/HSK/2"
+  },
+  {
+   "group": "Thi thử",
+   "lang": "Trung",
+   "access": "Mở",
+   "by": "CTI",
+   "name": "Các bài thi nói",
+   "desc": "Đối chiếu phần nói tương ứng cấp 3, 4, 5 và 6. Ở cấp 1 vẫn có thể tự luyện nói từ ngày đầu.",
+   "url": "https://www.chinesetest.cn/hskk?lang=cn"
+  },
+  {
+   "group": "Chuẩn HSK",
+   "lang": "Trung",
+   "access": "Mở",
+   "by": "Barcelona",
+   "name": "15 nhiệm vụ giao tiếp cấp 1",
+   "desc": "Bốn trang trích riêng theo từng nhiệm vụ. Kiểm tra vừa hiểu người khác vừa tự hỏi, đáp được trong tình huống phù hợp.",
+   "url": "https://www.confuciobarcelona.cat/sites/default/files/2026-09/cl-hsk-1.pdf"
+  },
+  {
+   "group": "Chuẩn HSK",
+   "lang": "Trung",
+   "access": "Mở",
+   "by": "Barcelona",
+   "name": "Phân cấp chủ đề HSK 1",
+   "desc": "Xem năm nhóm lớn, 15 nhóm nhỏ và 30 mục chi tiết để phát hiện chủ đề chưa có hoạt động.",
+   "url": "https://www.confuciobarcelona.cat/sites/default/files/2026-09/tema-hsk-1.pdf"
+  },
+  {
+   "group": "Chuẩn HSK",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "CTI",
+   "name": "Thông báo kỳ thi HSK 3.0",
+   "desc": "Đối chiếu mốc tổ chức thi toàn cầu 13/12/2026 riêng với ngày áp dụng đề cương.",
+   "url": "https://old.chinesetest.cn/gonewcontent.do?flag=kdnew&id=51336883"
+  },
+  {
+   "group": "Thi thử",
+   "lang": "Trung / Anh",
+   "access": "Trực tuyến",
+   "by": "CTI",
+   "name": "Thử giao diện thi",
+   "desc": "Mở bằng trình duyệt hiện đại từ mục Try HSK 3.0. Nếu trang không tải, quay lại S02 để chọn cổng còn lại.",
+   "url": "https://hsk3demo-intl.chinesetest.cn/"
+  },
+  {
+   "group": "Thi thử",
+   "lang": "Trung / Anh",
+   "access": "Mở",
+   "by": "CTI",
+   "name": "Cấu trúc HSK 3",
+   "desc": "Bài thi 70 câu nghe, đọc và viết. Theo dõi bài thi nói tương ứng trên S14.",
+   "url": "https://www.chinesetest.cn/HSK/3"
+  },
+  {
+   "group": "Thi thử",
+   "lang": "Trung / Anh",
+   "access": "Mở",
+   "by": "CTI",
+   "name": "Cấu trúc HSK 4",
+   "desc": "Bài thi 70 câu nghe, đọc và viết. Theo dõi bài thi nói tương ứng trên S14.",
+   "url": "https://www.chinesetest.cn/HSK/4"
+  },
+  {
+   "group": "Thi thử",
+   "lang": "Trung / Anh",
+   "access": "Mở",
+   "by": "CTI",
+   "name": "Cấu trúc HSK 5",
+   "desc": "Bài thi 72 câu nghe, đọc và viết. Theo dõi bài thi nói tương ứng trên S14.",
+   "url": "https://www.chinesetest.cn/HSK/5"
+  },
+  {
+   "group": "Thi thử",
+   "lang": "Trung / Anh",
+   "access": "Mở",
+   "by": "CTI",
+   "name": "Cấu trúc HSK 6",
+   "desc": "Bài thi 82 câu nghe, đọc và viết. Theo dõi bài thi nói tương ứng trên S14.",
+   "url": "https://www.chinesetest.cn/HSK/6?type=1"
+  },
+  {
+   "group": "Thi thử",
+   "lang": "Trung / Anh",
+   "access": "Mở",
+   "by": "CTI",
+   "name": "Cấu trúc HSK 7–9",
+   "desc": "Một bài thi chung phân loại ba cấp, có cả nói và dịch. Đọc phần mô tả nhiệm vụ của từng kỹ năng.",
+   "url": "https://www.chinesetest.cn/HSK/7-9?lang=en"
+  },
+  {
+   "group": "Nhập môn",
+   "lang": "Việt",
+   "access": "Mở",
+   "by": "CLI",
+   "name": "Sáu bài từ số 0",
+   "desc": "Bắt đầu bằng âm và thanh, sau đó học lời chào, chữ, câu và truyện. Một số chỉ dẫn dựa vào tiếng Anh.",
+   "url": "https://studycli.org/vi/free-chinese-course/"
+  },
+  {
+   "group": "Nhập môn",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Michigan State",
+   "name": "Elementary Chinese I",
+   "desc": "Tám chương có ghi âm. Chọn một hội thoại khớp chủ điểm đang học và đổi vai khi nghe lần hai.",
+   "url": "https://openbooks.lib.msu.edu/chs101/"
+  },
+  {
+   "group": "Nhập môn",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Michigan State",
+   "name": "Workbook",
+   "desc": "Dùng bản trực tuyến có hoạt động tương tác H5P để luyện nghe, đọc và gõ chữ.",
+   "url": "https://openbooks.lib.msu.edu/chs101wkbk/"
+  },
+  {
+   "group": "Nhập môn",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "MIT OpenCourseWare",
+   "name": "Learning Chinese I",
+   "desc": "Mở mục về phát âm và các tệp MP3 Tone Combos. Các bài chữ có bảng thứ tự nét.",
+   "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/part-i-introduction-units-1-4-character-lessons-1-3/"
+  },
+  {
+   "group": "Nhập môn",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "OpenLearn",
+   "name": "Getting started with Chinese 1",
+   "desc": "Học cách chào, cảm ơn, đáp lời và xưng hô lịch sự. Tự kiểm tra cuối mỗi tuần.",
+   "url": "https://www.open.edu/openlearn/languages/getting-started-chinese-1"
+  },
+  {
+   "group": "Nhập môn",
+   "lang": "Anh",
+   "access": "Có phí",
+   "by": "Đại học Bắc Kinh",
+   "name": "Chinese for Beginners",
+   "desc": "Khóa video 7 phần luyện nghe nói theo đời sống. Kiểm tra quyền học thử và chi phí trên Coursera.",
+   "url": "https://www.coursera.org/learn/learn-chinese/"
+  },
+  {
+   "group": "Nhập môn",
+   "lang": "Việt / Trung",
+   "access": "Mở",
+   "by": "HuayuWorld",
+   "name": "500 chữ nói tiếng Hoa",
+   "desc": "30 bài song ngữ có PDF và tệp nghe, theo hướng phồn thể Đài Loan. Học bổ sung, giữ giản thể trong luồng HSK.",
+   "url": "https://www.huayuworld.org/Ebook/ebookDetail?EID=460"
+  },
+  {
+   "group": "Nhập môn",
+   "lang": "Anh",
+   "access": "Mua sách",
+   "by": "BLCUP",
+   "name": "Chinese Unlocked 1",
+   "desc": "Giáo trình bổ sung có định hướng HSK 3.0. Giữ số bài và trang của sách này tách biệt với New HSK Course.",
+   "url": "https://www.blcup.com/EnPInfo/index/14364"
+  },
+  {
+   "group": "Phát âm",
+   "lang": "Việt",
+   "access": "Mở",
+   "by": "CLI",
+   "name": "Bảng Pinyin có âm thanh",
+   "desc": "Chạm vào một âm tiết, nghe bốn thanh rồi tự nhắc lại. Chỉ chọn một cặp âm khó trong mỗi lượt.",
+   "url": "https://studycli.org/vi/pinyin-chart/"
+  },
+  {
+   "group": "Phát âm",
+   "lang": "Việt",
+   "access": "Mở",
+   "by": "CLI",
+   "name": "Cách đọc Pinyin",
+   "desc": "Làm quen cách ghép âm, dấu thanh và quy tắc chính tả. Nghe mẫu để tránh đọc theo chính tả tiếng Việt.",
+   "url": "https://studycli.org/vi/learn-chinese/what-is-pinyin/"
+  },
+  {
+   "group": "Phát âm",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Đại học Iowa",
+   "name": "Mastering Mandarin Sounds",
+   "desc": "Chọn chương theo lỗi nghe được. Có bài về nhóm j/q/x, z/c/s, zh/ch/sh và vần mũi.",
+   "url": "https://pressbooks.uiowa.edu/zheng/"
+  },
+  {
+   "group": "Phát âm",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Đại học Iowa",
+   "name": "Khẩu hình ü và bật hơi",
+   "desc": "Giữ vị trí lưỡi của i rồi tròn môi để tập ü. So sánh luồng hơi khi phát b và p.",
+   "url": "https://pressbooks.uiowa.edu/zheng/chapter/interactive-pinyin-exercise/"
+  },
+  {
+   "group": "Phát âm",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "OpenLearn",
+   "name": "Biến điệu trong lời chào",
+   "desc": "Đối chiếu dạng ghi thanh gốc với cách nói liền hai thanh 3. Xem thêm biến điệu của 不.",
+   "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=106437&section=4"
+  },
+  {
+   "group": "Phát âm",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "MIT",
+   "name": "Thanh nhẹ và thanh 3",
+   "desc": "Chọn phần Full và Half 3rd Tone. Nghe sự thay đổi khi thanh 3 đứng trước các thanh khác nhau.",
+   "url": "https://web.mit.edu/jinzhang/www/pinyin/tones/"
+  },
+  {
+   "group": "Phát âm",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Yoyo Chinese",
+   "name": "Cặp thanh",
+   "desc": "So sánh cùng lúc hai âm tiết, kể cả âm thứ hai mang thanh nhẹ. Luyện cặp 3–3 và 4–4 trong từ quen thuộc.",
+   "url": "https://yoyochinese.com/chinese-learning-tools/tone-pairs"
+  },
+  {
+   "group": "Phát âm",
+   "lang": "Anh",
+   "access": "Một phần",
+   "by": "Arch Chinese",
+   "name": "Nghe chọn thanh",
+   "desc": "Nghe khi chưa bật Pinyin, đoán trước khi xem gợi ý. Luyện một âm rồi tăng lên nhiều âm.",
+   "url": "https://archchinese.com/mandarin_chinese_tone_drill.html"
+  },
+  {
+   "group": "Phát âm",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Sinosplice",
+   "name": "Luyện chuỗi hai thanh",
+   "desc": "Chọn bản giản thể và tập theo hàng. Tài liệu có điều kiện phi thương mại và chia sẻ tương tự.",
+   "url": "https://www.sinosplice.com/learn-chinese/tone-pair-drills"
+  },
+  {
+   "group": "Phát âm",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Michigan State",
+   "name": "Bài luyện thanh trực tuyến",
+   "desc": "Làm bài bằng trình duyệt. Ghi lại cặp thanh bị nhầm để luyện lại bằng giọng khác.",
+   "url": "https://openbooks.lib.msu.edu/chs101wkbk/chapter/tones-initials-and-finals/"
+  },
+  {
+   "group": "Mẫu câu",
+   "lang": "Việt",
+   "access": "Mở",
+   "by": "CTI HSK Việt Nam",
+   "name": "Thành phần câu",
+   "desc": "Tra từ loại và trật tự câu cơ bản. Dùng ví dụ làm gợi ý, kiểm tra cấp độ với S01.",
+   "url": "https://ctihsk.edu.vn/ngu-phap-tieng-trung-tu-loai-va-cau-truc-cau-co-ban/"
+  },
+  {
+   "group": "Mẫu câu",
+   "lang": "Việt",
+   "access": "Mở",
+   "by": "Chinese ILC",
+   "name": "Lượng từ",
+   "desc": "Chỉ lấy hai cụm liên quan đến đồ dùng và đồ uống của bài đang học. Thử thay số.",
+   "url": "https://chinese.edu.vn/luong-tu-trong-tieng-trung.html"
+  },
+  {
+   "group": "Mẫu câu",
+   "lang": "Việt",
+   "access": "Mở",
+   "by": "QTEDU",
+   "name": "Thời gian và địa điểm",
+   "desc": "Tập đặt thời gian và nơi diễn ra hành động trước động từ. Chấp nhận cả thời gian đứng ở đầu câu khi phù hợp.",
+   "url": "https://tiengtrungqteduqng.edu.vn/trat-tu-trang-ngu-thoi-gian-va-dia-diem/"
+  },
+  {
+   "group": "Mẫu câu",
+   "lang": "Anh",
+   "access": "Một phần",
+   "by": "Mandarin Bean",
+   "name": "Ngữ pháp theo điểm",
+   "desc": "Tra một cấu trúc, làm bài rồi tự tạo câu mới. Một số bài và video yêu cầu thành viên.",
+   "url": "https://mandarinbean.com/grammar-points/"
+  },
+  {
+   "group": "Mẫu câu",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Michigan State",
+   "name": "Gặp nhau lần đầu",
+   "desc": "Nghe đối thoại, để trống phần tên và tập đáp bằng tên giả. Chọn cách xưng hô phù hợp.",
+   "url": "https://openbooks.lib.msu.edu/chs101/chapter/chapter-1/"
+  },
+  {
+   "group": "Mẫu câu",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Michigan State",
+   "name": "Chọn đồ uống",
+   "desc": "Tìm các mẫu hỏi nhu cầu và gọi trà, nước. Tự thay món rồi kiểm tra xem người nghe hiểu đúng không.",
+   "url": "https://openbooks.lib.msu.edu/chs101/chapter/lesson-6a-what-would-you-like-to-drink/"
+  },
+  {
+   "group": "Nghe và đọc",
+   "lang": "Anh",
+   "access": "Một phần",
+   "by": "Mandarin Bean",
+   "name": "Bài đọc kèm nghe",
+   "desc": "Chọn Beginner, kiểm tra phiên bản HSK và nghe trước khi đọc. Phần đọc cơ bản miễn phí, dịch và tiện ích tùy gói.",
+   "url": "https://mandarinbean.com/all-lessons/"
+  },
+  {
+   "group": "Nghe và đọc",
+   "lang": "Anh",
+   "access": "Một phần",
+   "by": "Du Chinese",
+   "name": "Truyện Newbie",
+   "desc": "Chọn chương miễn phí, chạm từ cần tra và nghe lại nguyên câu. Cấp Newbie riêng của ứng dụng.",
+   "url": "https://duchinese.net/"
+  },
+  {
+   "group": "Nghe và đọc",
+   "lang": "Anh",
+   "access": "Một phần",
+   "by": "Melnyks",
+   "name": "Podcast chào hỏi",
+   "desc": "Bài đầu có phần nghe miễn phí. Dừng trước câu đáp và tự nói rồi mới nghe tiếp.",
+   "url": "https://www.melnyks.com/lesson-one-greetings-in-chinese/"
+  },
+  {
+   "group": "Nghe và đọc",
+   "lang": "Việt",
+   "access": "Một phần",
+   "by": "HelloChinese",
+   "name": "Bài học tương tác",
+   "desc": "Thử một bài ngắn trên ứng dụng. Quan sát cách phối hợp luyện phát âm, chữ và video người bản ngữ.",
+   "url": "https://www.hellochinese.cc/vi"
+  },
+  {
+   "group": "Chữ và ôn tập",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Michigan State",
+   "name": "Làm quen chữ Hán",
+   "desc": "Nhận dạng các thành phần và quy tắc viết cơ bản. Chọn chữ xuất hiện trong câu vừa nghe.",
+   "url": "https://openbooks.lib.msu.edu/chs101/chapter/chinese-characters/"
+  },
+  {
+   "group": "Chữ và ôn tập",
+   "lang": "Việt",
+   "access": "Một phần",
+   "by": "Hanzii",
+   "name": "Tra Trung Việt",
+   "desc": "Tra theo cụm, đọc ví dụ và xem nghĩa phù hợp. Liên kết dẫn tới ứng dụng trên App Store Việt Nam.",
+   "url": "https://apps.apple.com/vn/app/hanzii-learn-chinese-hsk/id1468400944"
+  },
+  {
+   "group": "Chữ và ôn tập",
+   "lang": "Anh",
+   "access": "Một phần",
+   "by": "Pleco",
+   "name": "Hướng dẫn tra từ",
+   "desc": "Xem cách tìm chữ, nghe mục từ và xem ví dụ trên iPhone. Một số tiện ích mở rộng có phí.",
+   "url": "https://iphone.pleco.com/manual/30200/basictut.html"
+  },
+  {
+   "group": "Chữ và ôn tập",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Anki",
+   "name": "Nguyên lý ôn tập",
+   "desc": "Đọc hai mục nhớ chủ động và ôn cách quãng. Thử tự trả lời trước khi lật thẻ.",
+   "url": "https://docs.ankiweb.net/background.html"
+  },
+  {
+   "group": "Chữ và ôn tập",
+   "lang": "Trung / Anh",
+   "access": "Mở",
+   "by": "Đài Loan",
+   "name": "Hướng dẫn tra thứ tự nét",
+   "desc": "Tra chữ phồn thể khi có nhu cầu so sánh. Khi luyện HSK, dùng chuẩn chữ giản thể tương ứng.",
+   "url": "https://stroke-order.learningweb.moe.edu.tw/page.jsp?ID=33&la=1"
+  },
+  {
+   "group": "Nghiên cứu",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Tu, ICPhS 2023",
+   "name": "Thanh điệu người Việt",
+   "desc": "30 người học phát âm 80 từ hai âm tiết. Đặc biệt chú ý thanh 4 và các cặp 3–3, 4–4. Dùng làm giả thuyết để kiểm tra từng người.",
+   "url": "https://www.internationalphoneticassociation.org/icphs-proceedings/ICPhS2023/full_papers/48.pdf"
+  },
+  {
+   "group": "Nghiên cứu",
+   "lang": "Trung / Anh",
+   "access": "Tóm tắt",
+   "by": "Đại học Chính trị Quốc gia Đài Loan",
+   "name": "Biến điệu",
+   "desc": "Khảo sát 45 sinh viên ở Đà Nẵng. Đọc phần tóm tắt về cách nghe và nói thanh đơn, cặp thanh, 一 và 不.",
+   "url": "https://thesis.lib.nccu.edu.tw/thesis/detail/b0c08557d03ae1ef710697fb1056f13d/?seq=6"
+  },
+  {
+   "group": "Nghiên cứu",
+   "lang": "Việt",
+   "access": "Mở",
+   "by": "ĐHQGHN",
+   "name": "Lỗi ngữ pháp khẩu ngữ",
+   "desc": "Khảo sát 208 bài thi nói. Xem các nhóm lỗi trước khi xây sổ lỗi tiếng Việt.",
+   "url": "https://jfs.ulis.vnu.edu.vn/index.php/fs/article/view/5104?lang=vi_VN"
+  },
+  {
+   "group": "Nghiên cứu",
+   "lang": "Việt",
+   "access": "Mở",
+   "by": "Đại học Thái Nguyên",
+   "name": "Trật tự định ngữ",
+   "desc": "Nghiên cứu sinh viên năm nhất. Xem phần gợi ý sắp thành phần, sửa câu và luyện 的.",
+   "url": "https://jst.tnu.edu.vn/jst/article/download/13907/pdf#page=7"
+  },
+  {
+   "group": "Nghiên cứu",
+   "lang": "Việt",
+   "access": "Mở",
+   "by": "Đại học Đà Nẵng",
+   "name": "Chuyển nghĩa Hán Việt",
+   "desc": "Xem ví dụ về học vị tiến sĩ và nghề bác sĩ. Cần phân biệt âm gợi nhớ với nghĩa hiện nay.",
+   "url": "https://jst-ud.vn/jst-ud/article/download/9282/6267/23464"
+  },
+  {
+   "group": "Nghiên cứu",
+   "lang": "Anh",
+   "access": "Tóm tắt",
+   "by": "Kim và Webb, 2022",
+   "name": "Ôn cách quãng",
+   "desc": "Tổng hợp 48 thí nghiệm học ngôn ngữ thứ hai. Có cơ sở cho ôn rải ra, không ấn định một lịch duy nhất.",
+   "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/lang.12479"
+  },
+  {
+   "group": "Nghiên cứu",
+   "lang": "Anh",
+   "access": "Tóm tắt",
+   "by": "Karpicke và Roediger, 2008",
+   "name": "Tự nhớ lại",
+   "desc": "Thí nghiệm về từ vựng ngoại ngữ giúp thiết kế lượt tự trả lời trước khi cho xem đáp án.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+  },
+  {
+   "group": "Nghiên cứu",
+   "lang": "Anh",
+   "access": "Tóm tắt",
+   "by": "Lyster và Saito, 2010",
+   "name": "Sửa lỗi khi nói",
+   "desc": "Phân tích 15 nghiên cứu trong lớp. Thử nhắc để người học tự sửa rồi cho nói lại. Hiệu quả của giao diện cần kiểm tra riêng.",
+   "url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/oral-feedback-in-classroom-sla/4999EE1C8379B2BF026B148EAF373CA1"
+  },
+  {
+   "group": "Nghiên cứu",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Wu, 2024",
+   "name": "Chấm phát âm tự động",
+   "desc": "Các hệ thống được nghiên cứu vẫn nhận xét nhầm. Cần kiểm định theo người học Việt trước khi dùng điểm cho quyết định quan trọng.",
+   "url": "https://www.isca-archive.org/speechprosody_2024/wu24_speechprosody.html"
+  },
+  {
+   "group": "Công cụ web",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Hanzi Writer",
+   "name": "Bút thuận",
+   "desc": "Thử hoạt ảnh và bài viết theo nét. Chọn đúng phiên bản giản thể cho từng chữ.",
+   "url": "https://hanziwriter.org/"
+  },
+  {
+   "group": "Công cụ web",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Hanzi Writer",
+   "name": "Giấy phép",
+   "desc": "Mã nguồn MIT. Dữ liệu chữ theo điều kiện Arphic riêng. Lưu hai thông tin này tách biệt.",
+   "url": "https://hanziwriter.org/license.html"
+  },
+  {
+   "group": "Công cụ web",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "Open Spaced Repetition",
+   "name": "ts-fsrs",
+   "desc": "Tham khảo công cụ lập lịch bằng TypeScript. Lưu lịch sử theo từng kiểu gợi nhớ thay vì gộp điểm.",
+   "url": "https://github.com/open-spaced-repetition/ts-fsrs"
+  },
+  {
+   "group": "Công cụ web",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "MDBG",
+   "name": "CC-CEDICT",
+   "desc": "Từ điển Trung–Anh theo CC BY-SA 4.0. Không có sẵn nghĩa Việt đã được biên tập cho khóa học.",
+   "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict"
+  },
+  {
+   "group": "Công cụ web",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "MDN",
+   "name": "MediaRecorder",
+   "desc": "Tham khảo cách ghi và phát lại đoạn nói của người học trên thiết bị.",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder"
+  },
+  {
+   "group": "Công cụ web",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "MDN",
+   "name": "getUserMedia",
+   "desc": "Kiểm tra quyền mic, kết nối an toàn và trường hợp người dùng từ chối quyền.",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia"
+  },
+  {
+   "group": "Công cụ web",
+   "lang": "Anh",
+   "access": "Mở",
+   "by": "W3C WAI",
+   "name": "Khả năng tiếp cận",
+   "desc": "Chuẩn bị lời thoại dạng chữ, phụ đề cho video và trình phát dùng được bằng bàn phím.",
+   "url": "https://www.w3.org/WAI/media/av/"
+  }
+ ]
+}

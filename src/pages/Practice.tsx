@@ -1,0 +1,23 @@
+import { ArrowRight, BookOpenText, ChatsCircle, Ear, Keyboard, MicrophoneStage, Notebook, PencilLine, PuzzlePiece, TextAa, UserSwitch, WaveSine, type Icon } from '@phosphor-icons/react';
+import { READS, SCENES } from '../lib/data';
+import { acc, useStore } from '../lib/store';
+import { UNITS, isDone, skillVi, weakSkills } from '../lib/plan';
+import { dueCards } from '../lib/srs';
+import { Bar } from '../ui/kit';
+import { STAGE, Stage } from '../ui/Scene';
+import { hasRun } from '../lib/run';
+
+const SETS: [string, string, string, Icon][] = [['listen', 'Nghe hiểu', 'Nghe từ và câu, chọn nghĩa', Ear], ['tone', 'Thanh điệu', 'Phân biệt bốn thanh trong từ thật', WaveSine], ['speak', 'Nói', 'Đọc to, máy chấm từng âm', MicrophoneStage], ['read', 'Nhận mặt chữ', 'Nhìn chữ, nhớ nghĩa', TextAa], ['recall', 'Nhớ ra từ', 'Nhìn nghĩa, chọn chữ Hán', BookOpenText], ['alike', 'Chữ giống nhau', 'Chọn đúng giữa các chữ na ná', PuzzlePiece], ['order', 'Ghép câu', 'Xếp từ thành câu đúng', PuzzlePiece], ['cloze', 'Điền từ', 'Chọn từ hợp với câu', PuzzlePiece], ['type', 'Gõ pinyin', 'Gõ cả thanh điệu', Keyboard], ['dict', 'Nghe chép', 'Nghe cả câu rồi gõ lại', Ear], ['write', 'Viết tay', 'Viết chữ theo trí nhớ', PencilLine], ['free', 'Tự trả lời', 'Tự nghĩ câu trong tình huống', ChatsCircle]];
+export function Practice() {
+  const s = useStore((x) => x); const quiet = s.profile.quiet; const weak = weakSkills(s)[0]; const due = dueCards(s).length; const wrong = s.wrong.filter((w) => !w.fixed).length; const sets = SETS.filter((x) => !(quiet && x[0] === 'speak')); const open = UNITS.filter((u) => hasRun(u.id) && !isDone(s, u)).slice(0, 2);
+  return <div className="stack l"><div className="stack s"><h1>Luyện tập</h1><p className="mute" style={{ maxWidth: '64ch' }}>Mỗi bộ 4–12 câu, lấy từ những gì bạn đã học. Câu bạn từng sai được ưu tiên.</p></div>
+    {(open.length > 0 || due > 0 || weak || wrong > 0) && <section className="card stack"><h2>Nên làm trước</h2><div className="list">
+      {open.map((u) => <a key={u.id} className="li h two" href={`#/hoc/${u.id}`}><span><b>Học tiếp: {u.title}</b><br /><span className="mute">{u.lessonTitle}, đang ở bước {hasRun(u.id) + 1}</span></span><ArrowRight size={20} weight="bold" className="jade" /></a>)}
+      {due > 0 && <a className="li h two" href="#/hoc/on"><span><b>Ôn {due} từ sắp quên</b><br /><span className="mute">Khoảng {Math.max(1, Math.round((due * 9) / 60))} phút</span></span><ArrowRight size={20} weight="bold" className="jade" /></a>}
+      {weak && <a className="li h two" href={`#/hoc/yeu~${weak.k}`}><span><b>Vá phần {skillVi(weak.k)}</b><br /><span className="mute">Gần đây đúng khoảng {Math.round(weak.a * 100)}%</span></span><ArrowRight size={20} weight="bold" className="jade" /></a>}
+      {wrong > 0 && <a className="li h two" href="#/so/sai"><span><b>Sửa {wrong} câu sai</b><br /><span className="mute">Mở sổ câu sai</span></span><ArrowRight size={20} weight="bold" className="jade" /></a>}</div></section>}
+    <section className="stack"><h2>Luyện theo kỹ năng</h2><div className="pairg">{sets.map(([k, t, d, I]) => { const v = s.skill[k], a = acc(v); return <a key={k} className="card stack s lift" href={`#/hoc/yeu~${k}`}><span className="row"><I size={28} weight="duotone" className="jade" /><b style={{ fontSize: 20 }}>{t}</b></span><span className="mute">{d}</span>{a != null && v[1] >= 5 ? <span className="row" style={{ gap: 8 }}><span className="grow"><Bar v={a} /></span><span className="mute num small">{Math.round(a * 100)}%</span></span> : <span className="mute small">Chưa đủ dữ liệu</span>}</a>; })}</div></section>
+    <section className="stack"><div><h2 className="row"><UserSwitch size={30} weight="duotone" className="jade" />15 tình huống HSK 1</h2><p className="mute">Đóng vai: nghe người kia nói, tự trả lời, rồi đổi vai.</p></div><div className="list">{SCENES.map((c) => { const n = s.nv[c.id]?.st || 0; return <a key={c.id} className="li h" style={{ gridTemplateColumns: 'minmax(0,1fr) 96px' }} href={`#/hoc/nv~${c.id}`}><span><b>{c.t}</b><br /><span className="mute small">{n ? STAGE[n] : `Nên học sau bài ${+c.l.slice(3)}`}</span></span><Stage n={n} /></a>; })}</div></section>
+    <div className="grid2"><a className="card row lift" href="#/doc"><BookOpenText size={38} weight="duotone" className="jade" /><span><b style={{ fontSize: 20 }}>Thư viện đọc</b><br /><span className="mute">{READS.length} bài ngắn, chỉ dùng từ đã học</span></span></a><a className="card row lift" href="#/so/sai"><Notebook size={38} weight="duotone" className="jade" /><span><b style={{ fontSize: 20 }}>Sổ tay</b><br /><span className="mute">Câu sai, câu chưa hiểu, câu đã lưu</span></span></a></div>
+  </div>;
+}

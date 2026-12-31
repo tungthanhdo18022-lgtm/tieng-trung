@@ -1,0 +1,65 @@
+# Hôm nay trời lạnh quá | 今天真冷 | Thời tiết và sức khỏe
+goal: Nói về nóng, lạnh, mưa, tuyết
+goal: Kể mình bị ốm và đi khám
+goal: Phân biệt 有点儿 và 一点儿
+[words]
+天气 | thời tiết | 今天 天气 怎么样 ？ | Hôm nay thời tiết thế nào?
+冷 | lạnh | 外边 太 冷 了 。 | Bên ngoài lạnh quá. | 冫(băng) + 令: có băng đá là lạnh.
+热 | nóng | 今天 很 热 。 | Hôm nay rất nóng. | Bốn chấm 灬 ở dưới là ngọn lửa.
+雨 | mưa | 雨 太 大 了 。 | Mưa to quá.
+下雨 | trời mưa | 明天 下雨 吗 ？ | Mai có mưa không?
+雪 | tuyết | 北京 下 雪 了 。 | Bắc Kinh có tuyết rồi.
+天 | trời; ngày | 我 去 了 三 天 。 | Tôi đi ba ngày.
+病 | bệnh; ốm | 你 的 病 好 了 吗 ？ | Bệnh của bạn đỡ chưa?
+生病 | bị ốm | 我 女儿 生病 了 。 | Con gái tôi ốm rồi.
+看病 | đi khám bệnh | 我 要 去 医院 看病 。 | Tôi cần đi bệnh viện khám.
+医院 | bệnh viện | 医院 在 前边 。 | Bệnh viện ở phía trước.
+医生 | bác sĩ | 我 妈妈 是 医生 。 | Mẹ tôi là bác sĩ.
+觉得 | cảm thấy, thấy rằng | 我 觉得 很 冷 。 | Tôi thấy rất lạnh.
+有点儿 | hơi, có chút (chê) | 今天 有点儿 冷 。 | Hôm nay hơi lạnh.
+一点儿 | một chút, một ít | 多 喝 一点儿 水 。 | Uống nhiều nước một chút.
+穿 | mặc, đi (giày) | 多 穿 一点儿 衣服 。 | Mặc thêm chút quần áo.
+非常 | vô cùng, rất | 这个 电影 非常 好看 。 | Phim này cực kỳ hay.
+都 | đều | 我们 都 很 好 。 | Chúng tôi đều khỏe.
+还 | còn, vẫn, thêm | 我 还 想 吃 。 | Tôi còn muốn ăn.
+没事 | không sao, không có gì | 没事 ， 我 很 好 。 | Không sao, tôi khỏe mà.
+[dialogue] Ở phòng khám
+Y | 你 好 ， 请 坐 。 你 怎么 了 ？ | Chào em, mời ngồi. Em bị sao vậy?
+M | 医生 ， 我 生病 了 ， 我 觉得 非常 冷 。 | Bác sĩ ơi, em bị ốm rồi, em thấy lạnh lắm.
+Y | 昨天 下雨 ， 天气 很 冷 。 你 穿 了 多少 衣服 ？ | Hôm qua mưa, trời lạnh. Em mặc nhiều áo không?
+M | 我 穿 了 一 件 。 | Em mặc một cái ạ.
+Y | 太 少 了 ！ 你 吃 饭 了 吗 ？ | Ít quá! Em ăn cơm chưa?
+M | 没有 ， 我 不 想 吃 东西 。 | Chưa ạ, em không muốn ăn gì.
+Y | 没事 。 多 喝 水 ， 多 休息 ， 三 天 就{jiù} 好 了 。 | Không sao. Uống nhiều nước, nghỉ nhiều, ba ngày là khỏi.
+M | 谢谢 医生 ！ | Em cảm ơn bác sĩ!
+[questions]
+Minh thấy thế nào? | Rất lạnh | Rất nóng | Rất vui
+Bác sĩ khuyên gì? | Uống nhiều nước và nghỉ ngơi | Ăn nhiều hơn | Mua thêm quần áo
+[grammar]
+## Hơi... (không vừa ý) | 有点儿 + tính từ
+Đứng *trước* tính từ và thường mang ý chê, không hài lòng.
++ 我 有点儿 忙 。 | Tôi hơi bận.
++ 这 件 衣服 有点儿 大 。 | Cái áo này hơi to.
+! 一点儿 贵 > 有点儿 贵 > Trước tính từ phải là 有点儿.
+## Một chút | động từ + 一点儿 + danh từ · tính từ + 一点儿
+Đứng *sau* động từ hoặc tính từ. Sau tính từ nó mang nghĩa "hơn một chút".
++ 我 想 喝 一点儿 水 。 | Tôi muốn uống chút nước.
++ 便宜 一点儿 吧 ！ | Rẻ hơn chút đi!
+## 了 báo tình hình mới | Câu + 了
+了 ở cuối câu báo có thay đổi: trước không thế, giờ thế rồi.
++ 下雨 了 。 | Mưa rồi.
++ 她 病 了 。 | Cô ấy ốm rồi.
+[quiz]
+今天 ___ 冷 。 | 有点儿 ; 一点儿 ; 一些 | Hôm nay hơi lạnh. | Trước tính từ dùng 有点儿.
+我 想 吃 ___ 水果 。 | 一点儿 ; 有点儿 ; 非常 | Tôi muốn ăn chút hoa quả. | Sau động từ dùng 一点儿.
+我 生病 了 ， 要 去 医院 ___ 。 | 看病 ; 下雨 ; 上课 | Tôi ốm rồi, phải đi bệnh viện khám. | Đi khám bệnh là 看病.
+外边 很 冷 ， 多 ___ 一点儿 衣服 。 | 穿 ; 喝 ; 吃 | Ngoài trời lạnh, mặc thêm áo vào. | Quần áo thì 穿.
+我们 ___ 是 学生 。 | 都 ; 还 ; 有点儿 | Chúng tôi đều là học sinh. | 都 tóm gọn cả nhóm, đứng trước động từ.
+[chars]
+还 | 辶 (bước đi) + 不: chưa đi, vẫn còn ở đây.
+对 | 又 (tay) + 寸 (tấc): đo đúng từng tấc.
+点 | 占 + 灬 (lửa): bốn chấm lửa nhỏ, một chút.
+会 | 人 (người) + 云 (mây): người tụ lại như mây, họp mặt, biết làm.
+没 | 氵(nước) + 殳: chìm xuống nước, không còn nữa.
+很 | 彳(bước chân) + 艮: bước tới mức rất xa.
+[note] 多喝热水 (uống nhiều nước nóng vào) là lời khuyên cửa miệng của người Trung Quốc cho mọi loại ốm đau. Nước lọc ở nhà hàng cũng thường là nước ấm.

@@ -1,0 +1,66 @@
+# Nó ở đâu? | 在哪儿？ | Vị trí và chỉ chỗ
+goal: Hỏi và chỉ vị trí đồ vật, địa điểm
+goal: Phân biệt 在, 有 và 是 khi nói về vị trí
+goal: Dùng 本 để đếm sách
+[words]
+在 | ở, tại; đang | 妈妈 在 家 。 | Mẹ ở nhà.
+哪儿 | ở đâu | 你 在 哪儿 ？ | Bạn đang ở đâu?
+哪里 | đâu, ở đâu | 你 家 在 哪里 ？ | Nhà bạn ở đâu? | 哪儿 và 哪里 giống nghĩa; miền Bắc hay dùng 哪儿.
+这儿 | ở đây | 请 坐 这儿 。 | Mời ngồi đây.
+这里 | ở đây | 这里 的 菜 很 好吃 。 | Món ở đây rất ngon.
+那儿 | ở kia, chỗ kia | 我 的 书 在 那儿 。 | Sách của tôi ở kia.
+那里 | ở kia, chỗ đó | 那里 的 人 很 多 。 | Chỗ đó đông người lắm.
+上 | trên; lên | 书 在 桌子 上 。 | Sách ở trên bàn.
+下 | dưới; xuống | 猫 在 椅子 下 。 | Con mèo ở dưới ghế.
+里 | trong | 杯子 里 有 水 。 | Trong cốc có nước.
+外 | ngoài | 他 在 国 外 工作 。 | Anh ấy làm việc ở nước ngoài.
+前 | trước | 学校 前边 有 一 个 书店 。 | Trước trường có một hiệu sách.
+后 | sau | 医院 在 学校 后边 。 | Bệnh viện ở phía sau trường.
+边 | bên, phía | 他 在 我 后 边 。 | Anh ấy ở phía sau tôi.
+外边 | bên ngoài | 外边 很 冷 。 | Bên ngoài rất lạnh.
+这边 | bên này | 请 坐 这边 。 | Mời ngồi bên này.
+那边 | bên kia | 超市 在 那边 。 | Siêu thị ở bên kia.
+桌子 | cái bàn | 桌子 上 有 三 本 书 。 | Trên bàn có ba quyển sách.
+椅子 | cái ghế | 房间 里 有 两 个 椅子 。 | Trong phòng có hai cái ghế.
+本1 | (lượng từ) quyển | 这 本 书 是 谁 的 ？ | Quyển sách này của ai?
+[dialogue] Tìm quyển sách
+M | 我 的 中文 书 在 哪儿 ？ | Sách tiếng Trung của mình đâu rồi?
+L | 在 桌子 上 吗 ？ | Ở trên bàn à?
+M | 没有 ， 桌子 上 没有 书 。 | Không, trên bàn không có sách.
+L | 那 本 是 你 的 吗 ？ 在 椅子 下边 。 | Quyển kia của bạn à? Ở dưới ghế ấy.
+M | 对 ， 是 我 的 ！ 谢谢 ！ | Đúng rồi, của mình! Cảm ơn nhé!
+L | 不客气 。 我们 去 书店 吧 ！ | Không có gì. Bọn mình đi hiệu sách đi!
+M | 书店 在 哪里 ？ | Hiệu sách ở đâu?
+L | 在 学校 外边 ， 超市 的 后边 。 | Ở ngoài trường, phía sau siêu thị.
+[questions]
+Quyển sách ở đâu? | Dưới ghế | Trên bàn | Ở hiệu sách
+Hiệu sách nằm ở đâu? | Phía sau siêu thị | Trong trường | Trước siêu thị
+[grammar]
+## Vật ở đâu | Vật + 在 + nơi chốn (+ 上/下/里)
+Từ chỉ vị trí đứng *sau* danh từ, ngược tiếng Việt: "trên bàn" nói là "bàn trên" 桌子上.
++ 手机 在 桌子 上 。 | Điện thoại ở trên bàn.
++ 孩子 在 房间 里 。 | Con ở trong phòng.
+! 在 上 桌子 > 在 桌子 上 > Danh từ trước, vị trí sau.
+## Ở đâu có gì | Nơi chốn + 有 + số lượng + vật
+Câu này giới thiệu sự tồn tại của một vật chưa nhắc đến. Phủ định là 没有.
++ 桌子 上 有 一 本 书 。 | Trên bàn có một quyển sách.
++ 学校 里 没有 商店 。 | Trong trường không có cửa hàng.
+! 桌子 上 在 一 本 书 。 > 桌子 上 有 一 本 书 。 > Nơi chốn đứng đầu câu thì dùng 有.
+## Chỗ đó chính là... | Nơi chốn + 是 + địa điểm
+是 khẳng định chỗ đó là cái gì, thường dùng khi chỉ đường.
++ 超市 后边 是 一 个 饭店 。 | Phía sau siêu thị là một nhà hàng.
++ 前边 是 我们 学校 。 | Phía trước là trường chúng tôi.
+[quiz]
+我 的 手机 ___ 桌子 上 。 | 在 ; 有 ; 是 | Điện thoại của tôi ở trên bàn. | Vật + 在 + nơi chốn.
+桌子 上 ___ 一 本 书 。 | 有 ; 在 ; 去 | Trên bàn có một quyển sách. | Nơi chốn + 有 + vật.
+你 家 在 ___ ？ | 哪儿 ; 谁 ; 几 | Nhà bạn ở đâu? | Hỏi nơi chốn dùng 哪儿.
+杯子 ___ 有 水 。 | 里 ; 本 ; 边 | Trong cốc có nước. | "Trong cốc" là 杯子里.
+这 ___ 书 很 好看 。 | 本 ; 件 ; 口 | Quyển sách này rất hay. | Sách đếm bằng 本.
+[chars]
+在 | Mầm cây đứng trên 土 (đất): có mặt ở đó.
+下 | Nét ngang là mặt đất, nét sổ đi xuống: phía dưới.
+里 | 田 (ruộng) + 土 (đất): bên trong làng xóm.
+后 | Người đi sau cùng, che miệng 口 gọi với theo.
+边 | 辶 (bước đi) + 力 (sức): dốc sức đi tới tận bờ, tận mép.
+这 | 辶 (bước đi) + 文 (chữ): đi tới ngay chỗ này.
+[note] 东 đông, 西 tây, 南 nam, 北 bắc: người miền Bắc Trung Quốc rất hay chỉ đường bằng bốn phương chứ không nói trái, phải.

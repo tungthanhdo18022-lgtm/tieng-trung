@@ -1,0 +1,65 @@
+# Tôi học tiếng Trung | 我学习中文 | Chuyện trường lớp và học hành
+goal: Nói mình đang học gì, ở đâu
+goal: Nói biết làm gì đó với 会
+goal: Diễn tả việc diễn ra ở đâu với 在
+[words]
+学 | học | 你 想 学 什么 ？ | Bạn muốn học gì?
+学习 | học tập | 我们 学习 汉语 。 | Chúng tôi học tiếng Hán.
+学校 | trường học | 我 的 学校 很 大 。 | Trường tôi rất to.
+上学 | đi học | 我 儿子 七 点 上学 。 | Con trai tôi đi học lúc bảy giờ.
+上课 | vào học, lên lớp | 我们 八 点 上课 。 | Chúng tôi vào học lúc tám giờ.
+下课 | tan học, hết tiết | 下课 了 ， 休息 一下 吧 。 | Hết tiết rồi, nghỉ một chút đi.
+课 | tiết học, bài học | 今天 下午 我 没有 课 。 | Chiều nay tôi không có tiết học.
+汉语 | tiếng Hán, tiếng Trung | 他 的 汉语 很 好 。 | Tiếng Hán của anh ấy rất tốt.
+中文 | tiếng Trung | 你 会 说 中文 吗 ？ | Bạn biết nói tiếng Trung không?
+汉字 | chữ Hán | 我 会 写 一百 个 汉字 。 | Tôi biết viết một trăm chữ Hán.
+字 | chữ | 这 个 字 怎么 读 ？ | Chữ này đọc thế nào? | Đứa trẻ 子 ngồi dưới mái nhà 宀 học chữ.
+写 | viết | 请 写 你 的 名字 。 | Mời bạn viết tên mình.
+读 | đọc | 请 大家 读 一下 。 | Mời mọi người đọc.
+读书 | đọc sách, đi học | 她 喜欢 读书 。 | Cô ấy thích đọc sách.
+书 | sách | 这 是 中文 书 。 | Đây là sách tiếng Trung.
+说 | nói | 请 说 汉语 。 | Hãy nói tiếng Trung.
+会1 | biết (do học mà biết) | 我 不 会 写 这 个 字 。 | Tôi không biết viết chữ này.
+小学 | trường tiểu học | 我 妹妹 在 上 小学 。 | Em gái tôi đang học tiểu học.
+中学 | trường trung học | 那 是 我 的 中学 。 | Kia là trường trung học của tôi.
+大学 | trường đại học | 我 哥哥 在 大学 工作 。 | Anh trai tôi làm việc ở trường đại học.
+[dialogue] Sau giờ học
+L | 阿明 ， 你 在 哪儿 学习 中文 ？ | Minh ơi, bạn học tiếng Trung ở đâu?
+M | 我 在 北京 大学 学习 。 | Mình học ở Đại học Bắc Kinh.
+L | 你 会 写 汉字 吗 ？ | Bạn biết viết chữ Hán không?
+M | 会 写 一点儿 。 汉字 很 多 ！ | Biết viết một chút. Chữ Hán nhiều thật!
+L | 你 的 中文 老师 是 谁 ？ | Giáo viên tiếng Trung của bạn là ai?
+M | 是 王 老师 。 她 的 课 非常 好 。 | Là cô Vương. Tiết của cô hay lắm.
+L | 我 也 想 学 越南语 ！ | Mình cũng muốn học tiếng Việt!
+[questions]
+Minh học tiếng Trung ở đâu? | Đại học Bắc Kinh | Trường trung học | Ở nhà
+Minh viết chữ Hán thế nào? | Biết một chút | Không biết chữ nào | Rất giỏi
+[grammar]
+## Làm gì ở đâu | 在 + nơi chốn + động từ
+Nơi chốn đứng *trước* động từ, ngược với tiếng Việt: "tôi học ở trường" nói là "tôi ở trường học".
++ 我 在 学校 学习 。 | Tôi học ở trường.
++ 她 在 医院 工作 。 | Cô ấy làm việc ở bệnh viện.
+! 我 学习 在 学校 。 > 我 在 学校 学习 。 > 在 + nơi chốn phải đứng trước động từ.
+## Biết làm nhờ học | 会 + động từ
+会 dùng cho kỹ năng phải học mới biết: nói ngoại ngữ, viết chữ, lái xe, nấu ăn. Phủ định là 不会.
++ 我 会 说 中文 。 | Tôi biết nói tiếng Trung.
++ 他 不 会 开车 。 | Anh ấy không biết lái xe.
+! 我 认识 说 中文 。 > 我 会 说 中文 。 > 认识 là quen người hoặc biết mặt chữ, không dùng cho kỹ năng.
+## 汉语, 中文 và 汉字 | tiếng ↔ chữ
+汉语 nghiêng về lời nói, 中文 dùng cho cả nói và viết, 汉字 là chữ viết. Người mới học dùng 中文 trong mọi trường hợp đều ổn.
++ 我 学习 中文 。 | Tôi học tiếng Trung.
++ 这 个 汉字 很 好看 。 | Chữ Hán này rất đẹp.
+[quiz]
+我 ___ 学校 学习 。 | 在 ; 是 ; 会 | Tôi học ở trường. | 在 + nơi chốn đứng trước động từ.
+你 ___ 说 中文 吗 ？ | 会 ; 有 ; 的 | Bạn biết nói tiếng Trung không? | Kỹ năng học mà có thì dùng 会.
+请 ___ 你 的 名字 。 | 写 ; 学 ; 书 | Mời bạn viết tên mình. | 写 là viết.
+这 是 我 的 中文 ___ 。 | 书 ; 读 ; 说 | Đây là sách tiếng Trung của tôi. | Sau 的 cần một danh từ.
+___ 了 ， 我们 休息 吧 。 | 下课 ; 学校 ; 汉字 | Hết tiết rồi, mình nghỉ thôi. | Hết giờ học là 下课.
+[chars]
+学 | Mái nhà có đứa trẻ 子 ở dưới: trẻ con đi học.
+字 | 宀 (mái nhà) + 子 (con): trẻ ngồi trong nhà học chữ.
+书 | Hình cây bút đang viết ra những nét chữ.
+说 | 讠(lời nói) + 兑: dùng lời để nói.
+写 | 冖 (cái nắp) + 与: ngồi dưới mái che cặm cụi viết.
+文 | Hình hoa văn đan chéo: chữ nghĩa, văn chương.
+[note] Hán Việt là "vũ khí bí mật" của bạn: 学生 là học sinh, 学校 là học hiệu, 大学 là đại học, 汉字 là Hán tự. Thấy từ mới, hãy thử đọc âm Hán Việt trước khi tra nghĩa.

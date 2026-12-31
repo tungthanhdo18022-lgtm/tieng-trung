@@ -1,0 +1,280 @@
+@1
+~ Ông bà, vợ chồng | 爷爷 là ông nội, 奶奶 là bà nội (người ngoài cũng gọi người già như vậy cho lễ phép). 丈夫 là chồng, 妻子 là vợ, dùng trong văn nói lịch sự và giấy tờ.
++ 我 爷爷 奶奶 | ông bà nội tôi
++ 他 妻子 是 医生 。 | Vợ anh ấy là bác sĩ.
+~ Trẻ con: ba từ một khuôn | 男孩儿 bé trai, 女孩儿 bé gái, 小孩儿 trẻ con nói chung. Chỉ thay chữ đầu. Đuôi 儿 làm lưỡi cong lên ở cuối.
++ 三 个 女孩儿 | ba bé gái
++ 小孩儿 喜欢 玩儿 。 | Trẻ con thích chơi.
+~ Họ và tên | 姓 là "họ", dùng như động từ: 我姓王. 姓名 là "họ tên", thấy trên các mẫu giấy phải điền. Hỏi lịch sự: 您姓什么？
++ 我 姓 李 。 | Tôi họ Lý.
++ 请 写 您 的 姓名 。 | Xin viết họ tên của ông/bà.
+~ Tả người | 个子 vóc dáng, 头 đầu, 眼睛 mắt, 手 tay, 身体 cơ thể hoặc sức khỏe. Tả ai thì đặt người đó lên trước, bộ phận đứng sau, rồi mới đến tính từ.
++ 个子 很 高 | dáng cao
++ 身体 很 好 | sức khỏe tốt
+#1
+b Ai:我 弟弟:em trai tôi | Phần nào:个子:vóc dáng | Thế nào:很 高:rất cao
+f 她 眼睛 很 大 。 = Mắt cô ấy to. | 她 眼睛 不 大 。 = Mắt cô ấy không to. | 她 眼睛 大 吗 ？ = Mắt cô ấy có to không?
+d Ông nội tôi sức khỏe rất tốt. = 我 爷爷 身体 很 好 。 = Người trước, 身体 sau, rồi 很好.
+d Dáng cô ấy không cao. = 她 个子 不 高 。 = Phủ định: thay 很 bằng 不.
+#2
+b Chỉ định:这:này | Lượng từ kính trọng:位:vị | Danh từ:老师:thầy cô
+f 这 位 是 王 老师 。 = Vị này là cô Vương. | 这 位 不 是 王 老师 。 = Vị này không phải cô Vương. | 这 位 是 谁 ？ = Vị này là ai ạ?
+d Vị kia là bác sĩ Lý. = 那 位 是 李 医生 。 = Họ đứng trước nghề nghiệp.
+d Hai vị uống gì ạ? = 两 位 喝 什么 ？ = Nhân viên quán hay dùng 位 thay cho 个人.
+#3
+b Ai:我:tôi | Cùng ai:跟 妈妈:với mẹ | Làm gì:去 超市:đi siêu thị
+f 我 跟 他 去 。 = Tôi đi với anh ấy. | 我 不 跟 他 去 。 = Tôi không đi với anh ấy. | 你 跟 谁 去 ？ = Bạn đi với ai?
+d Tôi ăn cơm với bạn. = 我 跟 朋友 吃 饭 。 = "Với ai" đứng trước động từ, ngược tiếng Việt.
+d Cô ấy về nhà với bố mẹ. = 她 跟 爸爸 妈妈 回 家 。 = 跟 + người + 回家.
+@2
+~ Chơi bóng: 打 hay 踢? | Dùng tay thì 打 (打篮球 bóng rổ), dùng chân thì 踢 (踢足球 bóng đá). 球 là quả bóng.
++ 打 篮球 | chơi bóng rổ
++ 踢 足球 | đá bóng
+~ Từ ghép tách được | 跑步, 游泳, 跳舞 gồm một động từ và một danh từ dính vào nhau. Khi chen thêm "giỏi, lâu" phải để ý: nói 跑得快, không nói 跑步得快.
++ 去 跑步 | đi chạy bộ
++ 会 游泳 | biết bơi
+~ Mức độ thường xuyên | 有时 thỉnh thoảng → 经常 thường xuyên → 每天 ngày nào cũng. Các từ này đứng trước động từ.
++ 我 经常 跑步 。 | Tôi thường xuyên chạy bộ.
++ 有时 看 电影 | thỉnh thoảng xem phim
+~ 最 và 一起 | 最 là nhất, đứng TRƯỚC tính từ hoặc động từ chỉ cảm xúc: 最好, 最喜欢. 一起 là cùng nhau, cũng đứng trước động từ.
++ 我 最 喜欢 的 运动 | môn thể thao tôi thích nhất
++ 一起 去 吧 ！ | Cùng đi nhé!
+#1
+b Ai:她:cô ấy | Làm gì:说:nói | Cầu nối:得:(được) | Thế nào:很 好:rất tốt
+f 他 跑 得 很 快 。 = Anh ấy chạy nhanh. | 他 跑 得 不 快 。 = Anh ấy chạy không nhanh. | 他 跑 得 怎么样 ？ = Anh ấy chạy thế nào?
+d Cô ấy viết rất đẹp. = 她 写 得 很 好看 。 = Động từ + 得 + 很 + tính từ.
+d Tôi bơi không tốt. = 我 游 得 不 好 。 = 不 đứng sau 得, không đứng trước 游.
+#2
+b Mỗi:每:mỗi | Lượng từ:个:- | Ai/gì:人:người | Đều:都:đều | Thế nào:很 高兴:vui
+f 我 每天 都 跑步 。 = Ngày nào tôi cũng chạy bộ. | 我 不 是 每天 都 跑步 。 = Không phải ngày nào tôi cũng chạy bộ. | 你 每天 都 跑步 吗 ？ = Ngày nào bạn cũng chạy bộ à?
+d Ngày nào tôi cũng học tiếng Trung. = 我 每天 都 学习 中文 。 = 每天 không cần 个.
+d Mỗi học sinh đều có sách. = 每 个 学生 都 有 书 。 = 每 + 个 + danh từ + 都.
+#3
+b Ai:我:tôi | Lặp lại:看看:xem thử | Gì:这 本 书:quyển sách này
+f 我 想想 。 = Để tôi nghĩ chút. | - | 你 看看 ， 好 吗 ？ = Bạn xem thử nhé?
+d Bạn nghe thử bài hát này đi. = 你 听听 这 个 歌 。 = Lặp 听 thành 听听.
+d Cuối tuần tôi thích nghỉ ngơi một chút. = 我 喜欢 休息 休息 。 = Động từ hai chữ lặp cả cụm: ABAB.
+@3
+~ Màu sắc | Chỉ cần thuộc chữ đầu rồi thêm 色: 白色 trắng, 红色 đỏ, 黑色 đen, 绿色 xanh lá. Nối với đồ vật bằng 的.
++ 红色 的 衣服 | áo đỏ
++ 你 喜欢 什么 颜色 ？ | Bạn thích màu gì?
+~ Đồ dùng và lượng từ | 裤子 quần đếm bằng 条 (vật dài), 衣服 áo đếm bằng 件, 包 và 书包 đếm bằng 个.
++ 一 条 裤子 | một cái quần
++ 两 个 书包 | hai cái cặp sách
+~ 这么, 那么, 这样, 那样 | 这么/那么 + tính từ = "như thế này, như thế kia": 这么贵 đắt thế. 这样/那样 = "như vậy", đứng một mình được.
++ 这么 多 ！ | Nhiều thế!
++ 这样 很 好 。 | Như vậy rất tốt.
+~ 花 và 不错 | 花 ở bài này là "tiêu" (tiền, thời gian). 不错 là "khá tốt", nghe như lời khen thật lòng, không phải "không sai".
++ 花 很 多 钱 | tiêu nhiều tiền
++ 很 不错 ！ | Rất khá!
+#1
+b Cái A:这 条 裤子:cái quần này | Hơn:比:so với | Cái B:那 条:cái kia | Thế nào:贵:đắt
+f 他 比 我 高 。 = Anh ấy cao hơn tôi. | 他 没有 我 高 。 = Anh ấy không cao bằng tôi. | 他 比 你 高 吗 ？ = Anh ấy cao hơn bạn à?
+d Hôm nay lạnh hơn hôm qua. = 今天 比 昨天 冷 。 = A + 比 + B + tính từ, không có 很.
+d Tôi lớn hơn em ấy hai tuổi. = 我 比 他 大 两 岁 。 = Số chênh lệch đứng cuối.
+#2
+b Cái A:这个:cái này | Không bằng:没有:không bằng | Cái B:那个:cái kia | Thế nào:便宜:rẻ
+f 今天 没有 昨天 热 。 = Hôm nay không nóng bằng hôm qua. | - | 今天 有 昨天 热 吗 ？ = Hôm nay có nóng bằng hôm qua không?
+d Tôi không cao bằng bạn. = 我 没有 你 高 。 = 没有 ở đây nghĩa là "không bằng".
+d Cái quần này không đắt như vậy. = 这 条 裤子 没有 那么 贵 。 = 没有 + 那么 + tính từ.
+#3
+b Lựa chọn 1:你 喝 茶:bạn uống trà | Hay:还是:hay | Lựa chọn 2:喝 水 ？:uống nước?
+f - | - | 你 要 红色 的 还是 黑色 的 ？ = Bạn lấy cái đỏ hay cái đen?
+d Bạn đi hôm nay hay ngày mai? = 你 今天 去 还是 明天 去 ？ = Câu đã là câu hỏi, không thêm 吗.
+d Cái này đẹp hay cái kia đẹp? = 这个 好看 还是 那个 好看 ？ = 还是 đứng giữa hai lựa chọn.
+@4
+~ Đồ uống: thêm màu là ra loại trà | 红茶 hồng trà (chữ Hán là "trà đỏ"), 绿茶 trà xanh, 奶茶 trà sữa, 咖啡 cà phê. Lượng từ đều là 杯.
++ 一 杯{bēi} 奶茶 | một cốc trà sữa
++ 两 杯{bēi} 咖啡 | hai cốc cà phê
+~ 点 nghĩa mới: gọi món | Bài 5 HSK 1 bạn gặp 点 là "giờ". Trong quán ăn, 点 là "gọi món".
++ 点 菜 | gọi món
++ 您 想 点 什么 ？ | Quý khách muốn gọi gì ạ?
+~ 帮 và 帮忙 | 帮 + người đứng thẳng được: 帮我. 帮忙 đã gồm 忙 rồi nên không thêm người đằng sau: nói 帮我一个忙 hoặc 请你帮忙, không nói 帮忙我.
++ 帮 我 一下 | giúp tôi một chút
++ 谢谢 你 帮忙 。 | Cảm ơn bạn đã giúp.
+~ Lời nói mềm trong quán | 不好意思 nhẹ hơn 对不起, dùng khi gọi nhân viên, làm phiền, đến muộn. 等一会儿 chờ một lát. 快 nhanh, 慢 chậm.
++ 不好意思 ， 我 来 晚 了 。 | Ngại quá, mình đến muộn.
++ 请 等 一会儿 。 | Xin đợi một lát.
+#1
+b Ai:我:tôi | Làm gì:吃:ăn | Kết quả:完:xong | Rồi:了:rồi
+f 我 看 完 了 。 = Tôi xem xong rồi. | 我 没 看 完 。 = Tôi chưa xem xong. | 你 看 完 了 吗 ？ = Bạn xem xong chưa?
+d Tôi làm cơm xong rồi. = 我 做 好 饭 了 。 = 好 sau động từ = xong, sẵn sàng.
+d Anh ấy chưa ăn xong. = 他 没 吃 完 。 = Phủ định dùng 没, bỏ 了.
+#2
+b Đừng:别:đừng | Làm gì:说 话:nói chuyện | Nữa:了:nữa
+f - | 别 走 ！ = Đừng đi! | -
+d Đừng ăn nữa! = 别 吃 了 ！ = 别 + động từ + 了 = đừng... nữa.
+d Đừng uống cà phê. = 别 喝 咖啡 。 = Thêm 请 ở đầu câu sẽ lịch sự hơn.
+#3
+b Giúp:帮:giúp | Ai:我:tôi | Việc gì:点 菜:gọi món
+f 我 帮 你 。 = Để tôi giúp bạn. | 他 不 帮 我 。 = Anh ấy không giúp tôi. | 你 能 帮 我 吗 ？ = Bạn giúp tôi được không?
+d Bạn mua giúp tôi một cốc cà phê được không? = 你 能 帮 我 买 一 杯{bēi} 咖啡 吗 ？ = 帮 + 我 + việc cần làm.
+d Bạn giúp tôi một việc được không? = 你 能 帮 我 一 个 忙 吗 ？ = 忙 tách ra đứng cuối: 帮我一个忙.
+@5
+~ Đi bằng gì | 走路 đi bộ, 坐地铁 đi tàu điện ngầm, 坐公交车 đi xe buýt, 打车 bắt taxi. Đi bộ và bắt taxi không dùng 坐.
++ 走路 去 | đi bộ đến
++ 坐 地铁 去 | đi tàu điện ngầm đến
+~ 路, 路上, 站, 车站 | 路 con đường, 路上 trên đường (đang đi). 站 trạm/bến (đếm số trạm), 车站 là bến xe, nhà ga.
++ 我 在 路上 。 | Tôi đang trên đường.
++ 坐 两 站 | đi hai trạm
+~ Trái, phải, bên cạnh | 左 trái, 右 phải. Chỉ hướng dùng 往左, 往右. Chỉ chỗ dùng 左边, 右边, 旁边.
++ 往 左 走 | đi về bên trái
++ 在 右边 | ở bên phải
+~ 远 và 近 | 远 xa, 近 gần. Hỏi "có xa không": 远不远？ hoặc 远吗？
++ 很 近 | rất gần
++ 不 太 远 | không xa lắm
+#1
+b Từ:从:từ | Điểm đầu:我 家:nhà tôi | Đến:到:đến | Điểm cuối:学校:trường | Thế nào:很 近:rất gần
+f 从 八 点 到 十 点 上课 。 = Học từ tám giờ đến mười giờ. | - | 从 这儿 到 车站 怎么 走 ？ = Từ đây đến bến xe đi thế nào?
+d Từ thứ Hai đến thứ Sáu tôi đi làm. = 我 从 星期一 到 星期五 上班 。 = 从…到… dùng được cho thời gian.
+d Từ nhà tôi đến trường rất xa. = 从 我 家 到 学校 很 远 。 = Điểm đầu, điểm cuối rồi mới nhận xét.
+#2
+b Nơi A:我 家:nhà tôi | Cách:离:cách | Nơi B:公司:công ty | Bao xa:很 远:rất xa
+f 学校 离 我 家 很 近 。 = Trường gần nhà tôi. | 学校 离 我 家 不 远 。 = Trường cách nhà tôi không xa. | 学校 离 你 家 远 吗 ？ = Trường cách nhà bạn có xa không?
+d Bến tàu điện ngầm cách đây rất gần. = 地铁 站 离 这儿 很 近 。 = A 离 B + gần/xa.
+d Bệnh viện cách nhà bạn có xa không? = 医院 离 你 家 远 不 远 ？ = Hỏi bằng 远不远.
+#3
+b Hướng về:往:về phía | Hướng:右:phải | Đi:走:đi
+f 往 前 走 。 = Đi thẳng về phía trước. | 别 往 左 走 。 = Đừng đi về bên trái. | 往 哪儿 走 ？ = Đi về hướng nào?
+d Đi thẳng, rồi đi về bên phải. = 往 前 走 ， 再 往 右 走 。 = 往 + hướng + 走, nối bằng 再.
+d Nhìn về bên trái. = 往 左 看 。 = 走 có thể thay bằng 看.
+@6
+~ Năm cặp vị trí với 面 | 里面 – 外面, 上面 – 下面, 前面 – 后面. Đồng nghĩa với 里边, 外边... đã học. Đứng sau danh từ: 桌子上面.
++ 房间 里面 | trong phòng
++ 学校 外面 | ngoài trường
+~ Cửa, giường, phòng | 门 cánh cửa, 门口 chỗ cửa ra vào, 床 giường. 间 là lượng từ cho phòng: 一间房间.
++ 在 门口 等 我 | đợi tôi ở cửa
++ 一 间 房间 | một căn phòng
+~ Ra vào, lên xuống | 进 vào, 出 ra, 上 lên, 下 xuống. Thêm 来 nếu về phía người nói, thêm 去 nếu ra xa người nói.
++ 请 进来 ！ | Mời vào! (người nói ở trong)
++ 他 出去 了 。 | Anh ấy ra ngoài rồi.
+~ 打开 | 打开 mở: mở cửa, mở sách, mở máy tính, mở ứng dụng đều được.
++ 打开 门 | mở cửa
++ 打开 电脑 | mở máy tính
+#1
+b Ai:她:cô ấy | Hướng:进:vào | Gần hay xa:来:(về phía tôi) | Rồi:了:rồi
+f 他 上去 了 。 = Anh ấy lên trên rồi. | 他 没 上去 。 = Anh ấy chưa lên. | 他 上去 了 吗 ？ = Anh ấy lên chưa?
+d Bạn ra đây một chút! (tôi ở ngoài) = 你 出来 一下 ！ = Về phía người nói: 来.
+d Anh ấy vào trong rồi. (tôi ở ngoài) = 他 进去 了 。 = Ra xa người nói: 去.
+#2
+b Ai:他:anh ấy | Hướng:进:vào | Nơi nào:房间:phòng | Gần hay xa:去 了:rồi
+f 他 回 家 去 了 。 = Anh ấy về nhà rồi. | 他 没 回 家 去 。 = Anh ấy chưa về nhà. | 他 回 家 去 了 吗 ？ = Anh ấy về nhà chưa?
+d Cô giáo vào lớp học rồi. (tôi ở trong) = 老师 进 教室 来 了 。 = Nơi chốn chen giữa 进 và 来.
+d Mẹ vào siêu thị rồi. (tôi ở ngoài) = 妈妈 进 超市 去 了 。 = Không nói 进去超市.
+#3
+b Cái gì:门:cửa | Trạng thái:开:mở | Giữ nguyên:着:đang
+f 门 开 着 。 = Cửa đang mở. | 门 没 开 着 。 = Cửa không mở. | 门 开 着 吗 ？ = Cửa có đang mở không?
+d Cô ấy đang mặc áo đỏ. = 她 穿 着 红色 的 衣服 。 = Trạng thái mặc trên người: 穿着.
+d Anh ấy đang ngồi. = 他 坐 着 。 = Ngồi yên, không đổi: 坐着.
+@7
+~ Thi cử | 考 động từ thi, 考试 kỳ thi hoặc đi thi, 题 câu hỏi/bài tập, 准备 chuẩn bị. 准备考试 là ôn thi.
++ 准备 考试 | ôn thi
++ 这 个 题 很 难 。 | Câu này rất khó.
+~ Trong lớp học | 教室 phòng học, 班 lớp (tập thể), 笔 bút, 本子 quyển vở. 教 (jiāo) là dạy, nhưng trong 教室 đọc là jiào.
++ 我们 班 | lớp chúng tôi
++ 教 中文 | dạy tiếng Trung
+~ 懂, 错, 意思 | 懂 hiểu, 错 sai, 意思 ý nghĩa. Hỏi nghĩa: 这个词是什么意思？ Đây là câu cứu bạn trong mọi giờ học.
++ 这 个 词 是 什么 意思 ？ | Từ này nghĩa là gì?
++ 我 不 懂 。 | Tôi không hiểu.
+~ 告诉 và 说 | 告诉 bắt buộc có người nghe: 告诉我. 说 thì không: nói 跟我说, không nói 说我 (说我 nghĩa là mắng tôi).
++ 请 告诉 我 。 | Hãy cho tôi biết.
++ 跟 我 说 | nói với tôi
+#1
+b Vì:因为:vì | Lý do:下雨:trời mưa | Nên:所以:nên | Kết quả:我 没 去:tôi không đi
+f 因为 我 病 了 ， 所以 没 来 。 = Vì tôi ốm nên không đến. | - | -
+d Vì rất bận nên tôi không gọi điện. = 因为 很 忙 ， 所以 我 没 打电话 。 = Vì..., nên... y như tiếng Việt.
+d Vì hôm nay có kỳ thi nên tôi dậy rất sớm. = 因为 今天 有 考试 ， 所以 我 起床 很 早 。 = Kết quả đứng sau 所以.
+#2
+b Ai:你:bạn | Tại sao:为什么:tại sao | Việc gì:学习 中文 ？:học tiếng Trung?
+f - | - | 你 为什么 没 来 ？ = Sao bạn không đến?
+d Tại sao anh ấy không ăn? = 他 为什么 不 吃 ？ = 为什么 đứng sau chủ ngữ, trước 不.
+d Sao bạn không nói với tôi? = 你 为什么 不 告诉 我 ？ = 告诉 + người nghe.
+#3
+b Ai:我:tôi | Làm gì:听:nghe | Kết quả:懂:hiểu | Rồi:了:rồi
+f 我 看 懂 了 。 = Tôi đọc hiểu rồi. | 我 没 看 懂 。 = Tôi đọc không hiểu. | 你 看 懂 了 吗 ？ = Bạn đọc hiểu chưa?
+d Tôi viết sai chữ này rồi. = 我 写 错 了 这 个 字 。 = 写 + 错 = viết sai.
+d Tôi nghe không hiểu cô giáo nói gì (lần đó). = 我 没 听 懂 老师 说 的 话 。 = Đã xảy ra mà không có kết quả: 没 + 听懂.
+@8
+~ Đau ốm | 疼 đau, 不舒服 khó chịu, mệt trong người, 药 thuốc, 药店 hiệu thuốc. Uống thuốc nói là 吃药, không nói 喝药 khi là thuốc viên.
++ 头 疼 | đau đầu
++ 吃 药 | uống thuốc
+~ Thời tiết | 晴 trời nắng, quang đãng; 阴 trời âm u. Thêm 天 thành 晴天, 阴天.
++ 今天 是 晴 天 。 | Hôm nay trời nắng.
++ 天 阴 了 。 | Trời âm u rồi.
+~ 花 lần này là hoa | Bài 3 花 là "tiêu tiền", bài này 花 là "bông hoa". Cùng chữ, cùng âm. Nhìn vị trí để đoán: có 红色的, 一个 đứng trước là danh từ.
++ 红色 的 花 | hoa đỏ
++ 花 很 好看 。 | Hoa rất đẹp.
+~ 起来 và 动 | 起来 là đứng dậy, ngồi dậy. Đứng sau động từ còn nghĩa "bắt đầu và tiếp tục": 笑起来 bật cười. 动 là cử động.
++ 快 起来 ！ | Dậy mau!
++ 别 动 ！ | Đừng động đậy!
+#1
+b Tuy:虽然:tuy | Vế một:很 累:rất mệt | Nhưng:但是:nhưng | Vế hai:我 很 高兴:tôi rất vui
+f 虽然 很 贵 ， 但是 很 好 。 = Tuy đắt nhưng rất tốt. | - | -
+d Tuy trời mưa nhưng anh ấy vẫn đi. = 虽然 下雨 ， 但是 他 还 去 。 = Tuy → 虽然, nhưng → 但是.
+d Tiếng Trung tuy khó nhưng rất hay. = 中文 虽然 很 难 ， 但是 很 有意思 。 = Chủ ngữ đứng trước 虽然 cũng được.
+#2
+b Ai bảo:妈妈:mẹ | Bảo:让:bảo, cho | Ai làm:我:tôi | Làm gì:早 点儿 睡觉:ngủ sớm
+f 老师 让 我 读 。 = Cô giáo bảo tôi đọc. | 妈妈 不 让 我 去 。 = Mẹ không cho tôi đi. | 他 让 你 做 什么 ？ = Anh ấy bảo bạn làm gì?
+d Bác sĩ bảo tôi nghỉ ngơi. = 医生 让 我 休息 。 = A + 让 + B + động từ.
+d Bố không cho em trai xem ti vi. = 爸爸 不 让 弟弟 看 电视 。 = 不 đứng trước 让.
+#3
+b Ai:我:tôi | Chỗ nào:头:đầu | Đau:疼:đau
+f 我 头 疼 。 = Tôi đau đầu. | 我 头 不 疼 。 = Tôi không đau đầu. | 你 哪儿 疼 ？ = Bạn đau ở đâu?
+d Tay tôi hơi đau. = 我 手 有点儿 疼 。 = Bộ phận + 有点儿 + 疼.
+d Hôm nay tôi không khỏe trong người. = 我 今天 身体 不 舒服 。 = 身体不舒服 = người khó chịu.
+@9
+~ Đi du lịch cần gì | 旅游 du lịch, 机票 vé máy bay, 机场 sân bay, 酒店 khách sạn, 门票 vé vào cửa. 票 là vé, thêm chữ trước để rõ loại.
++ 买 机票 | mua vé máy bay
++ 去 中国 旅游 | đi du lịch Trung Quốc
+~ Ra ngoài | 出门 ra khỏi nhà, 出国 ra nước ngoài, 外国 nước ngoài, 外国人 người nước ngoài. 出 là đi ra.
++ 我 想 出国 。 | Tôi muốn ra nước ngoài.
++ 外国 朋友 | bạn nước ngoài
+~ Về, sang, xuống + 来/去 | 回来/回去 về, 过来/过去 sang, 下来/下去 xuống. Quy tắc vẫn là 来 về phía mình, 去 ra xa mình.
++ 你 过来 ！ | Bạn sang đây!
++ 我 回来 了 ！ | Tôi về rồi đây!
+~ 已经 và 忘 | 已经 đã, thường đi cặp 已经…了. 忘 quên, hầu như luôn có 了: 我忘了.
++ 已经 八 点 了 。 | Đã tám giờ rồi.
++ 我 忘 了 他 的 名字 。 | Tôi quên tên anh ấy rồi.
+#1
+b Ai:我:tôi | Làm gì:去:đi | Đã từng:过{guo}:từng | Ở đâu:中国:Trung Quốc
+f 我 吃 过{guo} 饺子 。 = Tôi từng ăn sủi cảo. | 我 没 吃 过{guo} 饺子 。 = Tôi chưa từng ăn sủi cảo. | 你 吃 过{guo} 饺子 吗 ？ = Bạn từng ăn sủi cảo chưa?
+d Tôi chưa từng đi máy bay. = 我 没 坐 过{guo} 飞机 。 = Phủ định 没 nhưng vẫn giữ 过.
+d Bạn đã từng xem phim này chưa? = 你 看 过{guo} 这 个 电影 吗 ？ = Động từ + 过 + tân ngữ.
+#2
+b Ai:我:tôi | Nhấn:是:là | Thông tin mới:昨天:hôm qua | Làm gì:来:đến | Chốt:的:(đấy)
+f 他 是 坐 飞机 来 的 。 = Anh ấy đến bằng máy bay đấy. | 他 不 是 坐 飞机 来 的 。 = Anh ấy không phải đến bằng máy bay. | 他 是 怎么 来 的 ？ = Anh ấy đến bằng gì thế?
+d Tôi đến vào năm ngoái đấy. = 我 是 去年 来 的 。 = Việc đã xảy ra, nhấn mạnh thời gian: 是…的.
+d Quyển sách này mua ở đâu thế? = 这 本 书 是 在 哪儿 买 的 ？ = Nhấn mạnh nơi chốn.
+#3
+b Ai:我:tôi | Đã làm:去 过{guo}:từng đi | Mấy lần:两 次:hai lần
+f 我 看 过{guo} 三 次 。 = Tôi xem ba lần rồi. | 我 一 次 也 没 看 过{guo} 。 = Tôi chưa xem lần nào. | 你 看 过{guo} 几 次 ？ = Bạn xem mấy lần rồi?
+d Tôi từng đến Bắc Kinh một lần. = 我 去 过{guo} 一 次 北京 。 = Số lần đứng sau 过.
+d Tôi đã học tiếng Trung một năm. = 我 学 了 一 年 中文 。 = Độ dài thời gian đứng sau 了.
+@10
+~ Sinh nhật và Tết | 生日快乐 chúc mừng sinh nhật, 过年 ăn Tết, 送 tặng (cũng có nghĩa đưa, tiễn). 送 + người + quà.
++ 生日 快乐 ！ | Chúc mừng sinh nhật!
++ 送 你 一 本 书 | tặng bạn một quyển sách
+~ Thời gian | 小时候 hồi nhỏ, 从小 từ bé, 周 tuần (周一 = 星期一), 正 đúng lúc.
++ 小时候 我 很 胖 吗 ？ | Hồi nhỏ tôi béo lắm à?
++ 我 从小 喜欢 唱 歌 。 | Tôi thích hát từ bé.
+~ 希望, 可能, 记得 | 希望 hy vọng, 可能 có thể, có lẽ (đoán), 记得 nhớ. 可能 đoán khả năng, khác 可以 (được phép).
++ 他 可能 不 来 。 | Có lẽ anh ấy không đến.
++ 我 记得 你 。 | Tôi nhớ bạn.
+~ 万: đơn vị mười nghìn | Tiếng Trung đếm theo vạn: 10.000 là 一万 (không nói 十千), 100.000 là 十万, 1.000.000 là 一百万.
++ 两 万 块 | hai mươi nghìn tệ
++ 十 万 | một trăm nghìn
+#1
+b Sắp:快要:sắp | Việc gì:过年:Tết | Rồi:了:rồi
+f 快要 下雨 了 。 = Sắp mưa rồi. | 还 没 下雨 。 = Vẫn chưa mưa. | 快要 下雨 了 吗 ？ = Sắp mưa rồi à?
+d Tàu sắp đến rồi. = 火车 快要 到 了 。 = 快要…了 kẹp lấy động từ.
+d Ngày mai là tôi về nước rồi. = 我 明天 就要 回 国 了 。 = Có thời gian cụ thể thì dùng 就要, không dùng 快要.
+#2
+b Hễ:一:vừa | Việc một:下课:tan học | Là:就:là | Việc hai:回 家:về nhà
+f 我 一 到 家 就 睡觉 。 = Tôi hễ về đến nhà là ngủ. | - | -
+d Anh ấy hễ rảnh là đọc sách. = 他 一 有 时间 就 看 书 。 = Hai việc sát nhau: 一…就….
+d Em bé vừa thấy mẹ là cười. = 孩子 一 看见 妈妈 就 笑 。 = 一 và 就 đều đứng trước động từ.
+#3
+b 的 trước danh từ:我 的 书:sách của tôi | 得 sau động từ:说 得 好:nói tốt | 地 trước động từ:快乐 地{de} 玩儿:chơi vui vẻ
+f 他 高兴 地{de} 说 。 = Anh ấy vui vẻ nói. | - | -
+d Bọn trẻ vui vẻ hát. = 孩子 们 快乐 地{de} 唱 歌 。 = Tả cách làm, đứng trước động từ: 地.
+d Cô ấy hát rất hay. = 她 唱 得 很 好听 。 = Nhận xét sau động từ: 得.

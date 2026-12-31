@@ -1,0 +1,67 @@
+# Bạn bao nhiêu tuổi? | 你多大？ | Số đếm và tuổi tác
+goal: Đếm từ 0 đến hàng nghìn
+goal: Hỏi tuổi trẻ con và người lớn
+goal: Nói nhà có mấy người
+[words]
+一 | một | 我 有 一 个 女儿 。 | Tôi có một con gái. | Đứng một mình đọc yī; trước thanh 4 đọc yí; trước thanh 1, 2, 3 đọc yì.
+二 | hai | 今天 是 二 号 。 | Hôm nay là mùng 2.
+三 | ba | 我 有 三 个 哥哥 。 | Tôi có ba anh trai.
+四 | bốn | 他们 家 有 四 个 人 。 | Nhà họ có bốn người.
+五 | năm (số 5) | 我 认识 五 个 中国 人 。 | Tôi quen năm người Trung Quốc.
+六 | sáu | 我 儿子 六 岁 。 | Con trai tôi sáu tuổi.
+七 | bảy | 一 个 星期 有 七 天 。 | Một tuần có bảy ngày.
+八 | tám | 她 今年 八 岁 。 | Bé năm nay tám tuổi.
+九 | chín | 我们 九 个 人 去 。 | Chín người chúng tôi đi.
+十 | mười | 我 有 十 本 书 。 | Tôi có mười quyển sách.
+零 | số không | 一百零五 | một trăm linh năm
+百 | trăm | 学校 有 三百 个 学生 。 | Trường có ba trăm học sinh.
+千 | nghìn | 一千 块 钱 | một nghìn tệ
+几 | mấy (dưới 10) | 你 家 有 几 口 人 ？ | Nhà bạn có mấy người?
+岁 | tuổi | 你 女儿 几 岁 ？ | Con gái chị mấy tuổi?
+个 | cái, người (lượng từ chung) | 这 个 人 是 谁 ？ | Người này là ai?
+口 | (lượng từ) người trong nhà; miệng | 我 家 有 五 口 人 。 | Nhà tôi có năm người.
+多 | nhiều; hơn; bao nhiêu | 你 哥哥 多 大 ？ | Anh trai bạn bao nhiêu tuổi?
+大 | to, lớn | 他 的 家 很 大 。 | Nhà anh ấy rất to.
+小 | nhỏ, bé | 我 家 很 小 。 | Nhà tôi rất nhỏ.
+[dialogue] Hỏi chuyện gia đình
+M | 李月 ， 你 家 有 几 口 人 ？ | Nguyệt ơi, nhà bạn có mấy người?
+L | 我 家 有 四 口 人 ： 爸爸 、 妈妈 、 弟弟 和 我 。 | Nhà mình có bốn người: bố, mẹ, em trai và mình.
+M | 你 弟弟 几 岁 ？ | Em trai bạn mấy tuổi?
+L | 他 九 岁 ， 是 小学生 。 | Em ấy chín tuổi, đang học tiểu học.
+M | 你 今年 多 大 ？ | Năm nay bạn bao nhiêu tuổi?
+L | 我 二十 岁 。 你 呢 ？ | Mình hai mươi tuổi. Còn bạn?
+M | 我 二十二 岁 。 | Mình hai mươi hai tuổi.
+[questions]
+Nhà Lý Nguyệt có mấy người? | Bốn | Ba | Năm
+Ai chín tuổi? | Em trai Lý Nguyệt | Minh | Lý Nguyệt
+Minh bao nhiêu tuổi? | 22 | 20 | 12
+[grammar]
+## Ghép số giống hệt tiếng Việt | chục + đơn vị
+11 là 十一, 20 là 二十, 25 là 二十五, 100 là 一百. Có số 0 ở giữa thì thêm 零: 105 là 一百零五.
++ 九十九 | 99
++ 两千三百五十 | 2350
+! 一百五 > 一百零五 > 一百五 nghĩa là 150. Muốn nói 105 phải có 零.
+## Hỏi tuổi | 几岁？ · 多大？
+Hỏi trẻ dưới 10 tuổi dùng 几岁. Hỏi người lớn dùng 多大. Trả lời không cần 是.
++ 你 儿子 几 岁 ？ | Con trai chị mấy tuổi?
++ 你 今年 多 大 ？ | Năm nay bạn bao nhiêu tuổi?
+! 我 是 二十 岁 。 > 我 二十 岁 。 > Nói tuổi không cần 是.
+## Số + lượng từ + danh từ | 三 + 个 + 人
+Giữa số và danh từ phải có lượng từ, giống "ba *người* bạn", "hai *con* mèo". Chưa biết dùng gì thì dùng 个. Người trong nhà đếm bằng 口.
++ 三 个 学生 | ba học sinh
++ 五 口 人 | năm người (trong gia đình)
+! 三 学生 > 三 个 学生 > Không được bỏ lượng từ.
+[quiz]
+你 家 有 几 ___ 人 ？ | 口 ; 岁 ; 多 | Nhà bạn có mấy người? | Đếm người trong gia đình dùng 口.
+你 弟弟 ___ 岁 ？ | 几 ; 多 ; 大 | Em trai bạn mấy tuổi? | Hỏi tuổi trẻ con dùng 几岁.
+老师 今年 ___ 大 ？ | 多 ; 几 ; 岁 | Thầy năm nay bao nhiêu tuổi? | Hỏi tuổi người lớn dùng 多大.
+我 有 三 ___ 朋友 。 | 个 ; 口 ; 岁 | Tôi có ba người bạn. | 个 là lượng từ chung cho người.
+一百___五 | 零 ; 十 ; 千 | 105 | Có số 0 ở giữa thì đọc 零.
+[chars]
+一 | Một nét ngang là số một.
+二 | Hai nét ngang: trên ngắn, dưới dài.
+三 | Ba nét ngang: nét cuối dài nhất.
+四 | 囗 bao quanh 儿: bốn góc vuông vức.
+五 | Năm có hai nét ngang kẹp giữa trời và đất.
+六 | Một chấm, một ngang, hai chân dang ra.
+[note] Số 6 (liù) và 8 (bā) được coi là may mắn; số 4 (sì) gần âm với 死 (chết) nên nhiều tòa nhà bỏ tầng 4.

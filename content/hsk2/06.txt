@@ -1,0 +1,67 @@
+# Mời vào nhà | 请进来 | Ra vào, lên xuống
+goal: Mời khách vào nhà
+goal: Dùng đúng 来 và 去 sau động từ chỉ hướng
+goal: Tả căn phòng, vị trí đồ vật
+[words]
+里面 | bên trong | 包 里面 有 什么 ？ | Trong túi có gì?
+外面 | bên ngoài | 外面 下雨 了 。 | Bên ngoài mưa rồi.
+上面 | phía trên | 手机 在 书 上面 。 | Điện thoại ở trên quyển sách.
+下面 | phía dưới | 猫 在 床 下面 睡觉 。 | Mèo ngủ dưới gầm giường.
+前面 | phía trước | 前面 那 个 人 是 我 哥哥 。 | Người phía trước kia là anh trai tôi.
+后面 | phía sau | 学校 后面 有 一 家 超市 。 | Phía sau trường có một siêu thị.
+门 | cửa | 请 开 一下 门 。 | Làm ơn mở cửa.
+门口 | cửa ra vào, cổng | 朋友 在 门口 等 我 。 | Bạn đang đợi tôi ở cổng.
+床 | giường | 床 上 有 很 多 衣服 。 | Trên giường có rất nhiều quần áo.
+间 | (lượng từ) gian, phòng | 这 间 房间 很 大 。 | Phòng này rất rộng.
+面1 | (thêm sau từ chỉ hướng) phía | 他 坐 在 我 前 面 。 | Anh ấy ngồi phía trước tôi.
+打开 | mở ra | 请 打开 书 。 | Hãy mở sách ra.
+进 | vào | 请 进 ！ | Mời vào!
+出 | ra | 他 从 包 里 拿 出 一 本 书 。 | Anh ấy lấy từ túi ra một quyển sách.
+进来 | vào đây | 外面 冷 ， 快 进来 吧 。 | Ngoài lạnh, vào đây nhanh đi. | 来 hướng về phía người nói, 去 đi xa khỏi người nói.
+进去 | vào trong (kia) | 门 开 着 ， 你 进去 吧 。 | Cửa đang mở, bạn vào đi.
+出来 | ra đây | 你 出来 一下 ， 我 在 门口 。 | Bạn ra đây chút, tôi ở cửa.
+出去 | ra ngoài | 爸爸 出去 了 。 | Bố ra ngoài rồi.
+上来 | lên đây | 我 在 三 楼 ， 你 上来 吧 。 | Tôi ở tầng ba, bạn lên đây đi.
+上去 | lên trên (kia) | 他 在 楼 上 ， 我们 上去 找 他 。 | Anh ấy ở trên lầu, mình lên tìm anh ấy.
+[dialogue] Đến nhà bạn chơi
+M | 喂 ， 李月 ， 我 到 你 家 楼 下 了 。 | A lô Nguyệt, mình đến dưới nhà bạn rồi.
+L | 你 上来 吧 ， 我 家 在 五 楼 。 | Bạn lên đây đi, nhà mình ở tầng năm.
+L | 请 进 ， 请 进 ！ 外面 冷 吗 ？ | Mời vào, mời vào! Ngoài lạnh không?
+M | 有点儿 冷 。 你 家 真 漂亮 ！ | Hơi lạnh. Nhà bạn đẹp thật!
+L | 我 的 房间 在 里面 ， 进去 看看 吧 。 | Phòng mình ở trong, vào xem đi.
+M | 床 下面 有 一 只 猫 ！ | Dưới gầm giường có con mèo!
+L | 它 叫 小白 。 小白 ， 出来 ！ | Nó tên là Tiểu Bạch. Tiểu Bạch, ra đây!
+M | 它 出来 了 ！ 真 好玩儿 。 | Nó ra rồi! Vui thật.
+[questions]
+Nhà Lý Nguyệt ở tầng mấy? | Tầng 5 | Tầng 3 | Tầng 1
+Con mèo ở đâu? | Dưới gầm giường | Trên giường | Ngoài cửa
+[grammar]
+## 来 lại gần, 去 đi xa | 上/下/进/出/回 + 来/去
+Tính theo chỗ đứng của *người nói*. Tôi ở trong nhà gọi bạn vào: 进来. Tôi ở ngoài bảo bạn vào: 进去.
++ 我 在 楼 上 ， 你 上来 。 | Tôi ở trên lầu, bạn lên đây.
++ 他 在 里面 ， 你 进去 吧 。 | Anh ấy ở trong, bạn vào đi.
+! (đứng ở tầng trên) 你 上去 吧 。 > 你 上来 吧 。 > Người nghe di chuyển về phía mình thì dùng 来.
+## Đặt nơi chốn vào giữa | 进 + nơi + 来/去
+Có nơi chốn thì nơi chốn chen vào giữa: 回家去, 进房间来.
++ 他 回 家 去 了 。 | Anh ấy về nhà rồi.
++ 老师 进 教室 来 了 。 | Cô giáo vào lớp rồi.
++ 我们 回 学校 去 吧 。 | Chúng mình về trường đi.
+! 他 回去 家 了 。 > 他 回 家 去 了 。 > Nơi chốn không đứng sau 来/去.
+## Trạng thái đang giữ nguyên | động từ + 着
+着 cho biết trạng thái kéo dài: cửa đang mở, đang ngồi, đang mặc.
++ 门 开 着 。 | Cửa đang mở.
++ 门口 站{zhàn} 着 一 个 人 。 | Có một người đang đứng ở cửa.
+[quiz]
+我 在 三 楼 ， 你 ___ 吧 。 | 上来 ; 上去 ; 下去 | Tôi ở tầng ba, bạn lên đây đi. | Người nghe đi về phía người nói: 来.
+外面 太 冷 了 ， 我们 ___ 吧 。 | 进去 ; 出来 ; 上面 | Ngoài lạnh quá, mình vào trong đi. | Cả hai đang ở ngoài, đi vào là 进去.
+书 在 桌子 ___ 。 | 上面 ; 打开 ; 出 | Sách ở trên bàn. | Phía trên là 上面.
+门 开 ___ 。 | 着 ; 得 ; 吧 | Cửa đang mở. | Trạng thái kéo dài dùng 着.
+学校 ___ 有 一 家 书店 。 | 后面 ; 出去 ; 进来 | Phía sau trường có một hiệu sách. | Vị trí đứng trước 有.
+[chars]
+门 | Hình cánh cửa mở.
+进 | 辶 (bước đi) + 井: bước vào.
+出 | Hai ngọn núi chồng lên nhau, cây vươn ra ngoài.
+面 | Hình khuôn mặt có khung bao quanh.
+床 | 广 (mái nhà) + 木 (gỗ): đồ gỗ trong nhà là cái giường.
+房 | 户 (cửa) + 方 (vuông): gian nhà vuông vức.
+[note] Đến nhà người Trung Quốc chơi nên mang ít hoa quả. Tránh tặng đồng hồ treo tường (送钟 đọc giống 送终, nghĩa là tiễn đưa người chết).

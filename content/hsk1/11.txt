@@ -1,0 +1,65 @@
+# Đi bằng gì? | 怎么去？ | Đi lại trong thành phố
+goal: Hỏi và nói đi bằng phương tiện gì
+goal: Nói đi đâu để làm gì
+goal: Rủ rê với 吧
+[words]
+去 | đi | 你 去 哪儿 ？ | Bạn đi đâu?
+来 | đến, lại đây | 请 来 我 家 。 | Mời đến nhà tôi.
+回 | về, trở về | 我 五 点 回 家 。 | Tôi về nhà lúc năm giờ.
+到 | đến nơi | 我们 到 学校 了 。 | Chúng tôi đến trường rồi.
+坐 | ngồi; đi (tàu, xe) | 我 坐 火车 去 上海 。 | Tôi đi Thượng Hải bằng tàu hỏa. | Hai người 人 ngồi trên đất 土.
+车 | xe | 车 来 了 ！ | Xe đến rồi!
+开 | mở; lái | 我 爸爸 会 开 飞机 。 | Bố tôi biết lái máy bay.
+开车 | lái xe | 爸爸 开车 上班 。 | Bố lái xe đi làm.
+火车 | tàu hỏa | 火车 几 点 到 ？ | Mấy giờ tàu đến? | Nghĩa đen là "xe lửa", giống hệt tiếng Việt.
+飞机 | máy bay | 我们 坐 飞机 去 中国 。 | Chúng tôi đi Trung Quốc bằng máy bay.
+出租车 | taxi | 我 想 坐 出租车 。 | Tôi muốn đi taxi.
+怎么 | thế nào, bằng cách nào | 你 怎么 去 学校 ？ | Bạn đi đến trường bằng gì?
+饭店 | nhà hàng, khách sạn | 那 家 饭店 很 贵 。 | Nhà hàng kia rất đắt.
+书店 | hiệu sách | 我 去 书店 买 书 。 | Tôi đi hiệu sách mua sách.
+电影院 | rạp chiếu phim | 电影院 在 超市 前边 。 | Rạp phim ở trước siêu thị.
+公司 | công ty | 妈妈 在 公司 工作 。 | Mẹ làm việc ở công ty.
+时间 | thời gian | 我 今天 没有 时间 。 | Hôm nay tôi không có thời gian.
+住 | ở, sống | 你 住 在 哪儿 ？ | Bạn sống ở đâu?
+房间 | căn phòng | 我 的 房间 很 小 。 | Phòng tôi rất nhỏ.
+吧 | (cuối câu) đi, nhé | 我们 回 家 吧 ！ | Chúng ta về nhà thôi!
+[dialogue] Rủ nhau đi hiệu sách
+L | 星期六 你 有 时间 吗 ？ | Thứ Bảy bạn có thời gian không?
+M | 有 。 你 想 去 哪儿 ？ | Có. Bạn muốn đi đâu?
+L | 我 想 去 书店 买 书 ， 我们 去 吧 ！ | Mình muốn ra hiệu sách mua sách, bọn mình đi đi!
+M | 好 ！ 怎么 去 ？ 坐 出租车 吗 ？ | Được! Đi bằng gì? Đi taxi à?
+L | 出租车 太 贵 了 。 我 哥哥 开车 ， 我们 坐 他 的 车 。 | Taxi đắt quá. Anh mình lái xe, bọn mình đi xe anh ấy.
+M | 太 好 了 ！ 几 点 去 ？ | Tốt quá! Mấy giờ đi?
+L | 上午 九 点 。 我们 去 你 家 找 你 。 | Chín giờ sáng. Bọn mình đến nhà bạn tìm bạn.
+[questions]
+Họ đi hiệu sách bằng gì? | Xe của anh Lý Nguyệt | Taxi | Tàu hỏa
+Vì sao không đi taxi? | Vì đắt | Vì chậm | Vì không có xe
+[grammar]
+## Đi bằng phương tiện gì | 坐 + xe + 去 + nơi
+Phương tiện đứng trước, nơi đến đứng sau. Tự lái ô tô thì dùng 开车.
++ 我 坐 飞机 去 北京 。 | Tôi đi Bắc Kinh bằng máy bay.
++ 她 开车 去 公司 。 | Cô ấy lái xe đến công ty.
+! 我 去 北京 坐 飞机 。 > 我 坐 飞机 去 北京 。 > Phương tiện phải nói trước.
+## Đi để làm gì | 去 + nơi + động từ
+Hai hành động nối nhau theo thứ tự thời gian: đi trước, làm sau. Không cần chữ "để".
++ 我 去 超市 买 水果 。 | Tôi đi siêu thị mua hoa quả.
++ 他 来 中国 学习 汉语 。 | Anh ấy đến Trung Quốc học tiếng Hán.
+## Rủ rê, gợi ý | Câu + 吧
+吧 ở cuối làm câu nói mềm đi, giống "đi", "nhé" trong tiếng Việt.
++ 我们 回 家 吧 。 | Mình về nhà đi.
++ 你 休息 一下 吧 。 | Bạn nghỉ một chút đi.
+! 我们 去 吗 ！ > 我们 去 吧 ！ > Rủ rê dùng 吧, 吗 là để hỏi.
+[quiz]
+我 ___ 火车 去 上海 。 | 坐 ; 开 ; 住 | Tôi đi Thượng Hải bằng tàu hỏa. | Đi phương tiện công cộng dùng 坐.
+你 ___ 去 学校 ？ | 怎么 ; 什么 ; 哪儿 | Bạn đến trường bằng gì? | Hỏi cách thức dùng 怎么.
+我们 去 看 电影 ___ ！ | 吧 ; 吗 ; 的 | Mình đi xem phim đi! | Rủ rê dùng 吧.
+我 去 超市 ___ 水果 。 | 买 ; 到 ; 坐 | Tôi đi siêu thị mua hoa quả. | 去 + nơi + việc cần làm.
+你 ___ 在 哪儿 ？ | 住 ; 来 ; 回 | Bạn sống ở đâu? | 住在 + nơi chốn.
+[chars]
+去 | 土 (đất) + 厶: rời khỏi mảnh đất này mà đi.
+来 | 米 có thêm nét ngang trên đầu: cây lúa chín, mùa đến rồi.
+回 | Vòng nhỏ nằm trong vòng lớn: đi một vòng rồi quay về.
+开 | Hai cánh cổng mở ra hai bên.
+生 | Mầm cây nhú lên khỏi mặt đất: sinh ra, sống.
+同 | Ba người cùng một miệng 口 dưới một mái: giống nhau, cùng nhau.
+[note] Đi taxi ở Trung Quốc: đa số người dùng ứng dụng Didi (滴滴). Tàu cao tốc (高铁) nhanh và đúng giờ, phải mang hộ chiếu khi lên tàu.

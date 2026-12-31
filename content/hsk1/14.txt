@@ -1,0 +1,65 @@
+# Bạn thích gì? | 你喜欢什么？ | Sở thích, thú cưng và bạn bè
+goal: Nói điều mình thích và không thích
+goal: Hỏi dạng khẳng định và phủ định: 喜欢不喜欢
+goal: Nghe thấy, nhìn thấy với 听见 / 看见
+[words]
+喜欢 | thích | 我 喜欢 喝 茶 。 | Tôi thích uống trà.
+唱 | hát | 她 唱 了 三 个 歌 。 | Cô ấy hát ba bài.
+歌 | bài hát | 你 会 唱 中文 歌 吗 ？ | Bạn biết hát bài hát tiếng Trung không?
+好听 | hay, êm tai | 这 个 歌 真 好听 。 | Bài này hay thật.
+好看 | đẹp, hay (để xem) | 你 的 衣服 很 好看 。 | Quần áo của bạn rất đẹp.
+玩 | chơi | 孩子 们 在 外边 玩 。 | Bọn trẻ đang chơi bên ngoài.
+好玩儿 | vui, thú vị | 那儿 非常 好玩儿 。 | Chỗ đó vui lắm.
+漂亮 | xinh, đẹp | 你 女朋友 真 漂亮 。 | Bạn gái bạn xinh thật.
+猫 | con mèo | 我 家 有 一 只 猫 。 | Nhà tôi có một con mèo.
+狗 | con chó | 这 只 狗 很 大 。 | Con chó này rất to. | Bộ 犭 dùng cho các con thú.
+只 | (lượng từ) con | 三 只 小 猫 | ba con mèo con
+见 | gặp, thấy | 明天 见 ！ | Mai gặp!
+看见 | nhìn thấy | 你 看见 我 的 猫 了 吗 ？ | Bạn có thấy con mèo của tôi không?
+听见 | nghe thấy | 你 听见 了 吗 ？ | Bạn nghe thấy chưa?
+问 | hỏi | 我 想 问 老师 。 | Tôi muốn hỏi thầy cô. | 门 (cửa) + 口 (miệng): đến cửa mở miệng hỏi.
+问题 | câu hỏi, vấn đề | 我 有 一 个 问题 。 | Tôi có một câu hỏi.
+男 | nam | 那 个 男 老师 是 谁 ？ | Thầy giáo nam kia là ai? | 田 (ruộng) + 力 (sức): người bỏ sức ngoài ruộng.
+女 | nữ | 我们 有 十 个 女 同学 。 | Chúng tôi có mười bạn nữ.
+男朋友 | bạn trai | 他 是 我 男朋友 。 | Anh ấy là bạn trai tôi.
+女朋友 | bạn gái | 你 有 女朋友 吗 ？ | Bạn có bạn gái chưa?
+[dialogue] Nói chuyện sở thích
+N | 阿明 ， 你 喜欢 不 喜欢 唱 歌 ？ | Minh, bạn có thích hát không?
+M | 喜欢 ， 我 会 唱 两 个 中文 歌 。 | Thích, mình biết hát hai bài tiếng Trung.
+N | 真 的 吗 ？ 我 想 听 一下 ！ | Thật á? Mình muốn nghe thử!
+M | 现在 不 可以 ， 猫 在 睡觉 呢 。 | Giờ không được, mèo đang ngủ.
+N | 你 有 猫 ！ 你 家 有 几 只 猫 ？ | Bạn có mèo à! Nhà bạn có mấy con?
+M | 两 只 猫 、 一 只 狗 。 你 喜欢 狗 吗 ？ | Hai con mèo, một con chó. Bạn thích chó không?
+N | 喜欢 ， 小 狗 非常 好玩儿 。 | Thích chứ, chó con vui lắm.
+[questions]
+Nhà Minh có những con gì? | Hai mèo, một chó | Một mèo, hai chó | Chỉ có mèo
+Vì sao Minh không hát ngay? | Vì mèo đang ngủ | Vì không biết hát | Vì đang bận
+[grammar]
+## Hỏi kiểu "có ... không" | động từ + 不 + động từ
+Lặp lại động từ với 不 ở giữa. Nghĩa giống câu hỏi 吗, nhưng đã lặp thì *không* thêm 吗.
++ 你 去 不 去 ？ | Bạn có đi không?
++ 今天 冷 不 冷 ？ | Hôm nay có lạnh không?
+! 你 去 不 去 吗 ？ > 你 去 不 去 ？ > Đã lặp động từ thì bỏ 吗.
+## Thích làm gì | 喜欢 + động từ / danh từ
+喜欢 đi thẳng với động từ hoặc danh từ. Có thể thêm 很, 非常 đằng trước.
++ 我 很 喜欢 看 电影 。 | Tôi rất thích xem phim.
++ 她 不 喜欢 狗 。 | Cô ấy không thích chó.
+## Thấy thật sự | 看见 / 听见
+看 là "nhìn" (hành động), 看见 là "nhìn thấy" (có kết quả). Phủ định: 没看见, 没听见.
++ 我 没 看见 他 。 | Tôi không thấy anh ấy.
++ 你 听见 了 吗 ？ | Bạn nghe thấy chưa?
+! 我 不 看见 他 。 > 我 没 看见 他 。 > Kết quả chưa có thì dùng 没.
+[quiz]
+你 喜欢 ___ 喜欢 猫 ？ | 不 ; 没 ; 也 | Bạn có thích mèo không? | Mẫu động từ + 不 + động từ.
+我 家 有 两 ___ 狗 。 | 只 ; 本 ; 件 | Nhà tôi có hai con chó. | Con vật nhỏ đếm bằng 只.
+我 没 ___ 你 的 手机 。 | 看见 ; 看 ; 听 | Tôi không thấy điện thoại của bạn. | Có kết quả là "thấy" nên dùng 看见.
+这 个 歌 很 ___ 。 | 好听 ; 好吃 ; 便宜 | Bài hát này rất hay. | Bài hát để nghe nên dùng 好听.
+老师 ， 我 可以 ___ 一 个 问题 吗 ？ | 问 ; 唱 ; 见 | Thưa thầy, em hỏi một câu được không? | 问问题 là đặt câu hỏi.
+[chars]
+男 | 田 (ruộng) + 力 (sức lực): người dùng sức cày ruộng.
+女 | Dáng người phụ nữ ngồi khoanh tay.
+子 | Đứa bé dang tay, chân quấn trong tã.
+儿 | Hai cái chân nhỏ của đứa trẻ.
+姐 | 女 (nữ) + 且: người con gái lớn hơn.
+间 | 门 (cửa) có 日 (mặt trời) lọt vào: khe hở, khoảng giữa.
+[note] Khen người Trung Quốc 你真漂亮, bạn hay được nghe đáp lại 哪里哪里 (đâu có đâu có). Đây là cách khiêm tốn, không phải câu hỏi "ở đâu".

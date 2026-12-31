@@ -1,0 +1,64 @@
+# Một ngày của tôi | 我的一天 | Kể về sinh hoạt hằng ngày
+goal: Kể mấy giờ dậy, ăn, làm, ngủ
+goal: Nói khoảng thời gian: phút, tiếng
+goal: Hỏi "khi nào" với 什么时候
+[words]
+早 | sớm; chào buổi sáng | 你 早 ！ | Chào buổi sáng!
+早上 | sáng sớm | 早上 好 ！ | Chào buổi sáng!
+晚 | muộn | 今天 我 起床 很 晚 。 | Hôm nay tôi dậy rất muộn.
+晚上 | buổi tối | 晚上 我 看 书 。 | Buổi tối tôi đọc sách.
+起床 | thức dậy | 我 六 点 半 起床 。 | Tôi dậy lúc sáu rưỡi. | 起 là dậy, 床 là giường: rời khỏi giường.
+睡 | ngủ | 孩子 睡 了 。 | Con ngủ rồi.
+睡觉 | đi ngủ | 你 几 点 睡觉 ？ | Bạn đi ngủ lúc mấy giờ?
+吃 | ăn | 你 吃 什么 ？ | Bạn ăn gì? | 口 (miệng) bên trái vì ăn bằng miệng.
+早饭 | bữa sáng | 我 七 点 吃 早饭 。 | Tôi ăn sáng lúc bảy giờ.
+午饭 | bữa trưa | 你 吃 午饭 了 吗 ？ | Bạn ăn trưa chưa?
+晚饭 | bữa tối | 妈妈 在 做 晚饭 。 | Mẹ đang nấu bữa tối.
+上班 | đi làm | 爸爸 八 点 上班 。 | Bố đi làm lúc tám giờ.
+下班 | tan làm | 她 五 点 下班 。 | Cô ấy tan làm lúc năm giờ.
+工作 | làm việc; công việc | 你 在 哪儿 工作 ？ | Bạn làm việc ở đâu?
+休息 | nghỉ ngơi | 星期天 我 在 家 休息 。 | Chủ nhật tôi nghỉ ở nhà.
+忙 | bận | 今天 我 很 忙 。 | Hôm nay tôi rất bận. | 忄(tim) + 亡 (mất): bận đến mức mất cả tâm trí.
+时候 | lúc, khi | 你 什么 时候 来 ？ | Khi nào bạn đến?
+白天 | ban ngày | 他 白天 睡觉 ， 晚上 工作 。 | Anh ấy ngủ ban ngày, làm việc buổi tối.
+分钟 | phút (khoảng thời gian) | 我 休息 十 分钟 。 | Tôi nghỉ mười phút.
+小时 | tiếng, giờ đồng hồ | 我 今天 工作 八 个 小时 。 | Hôm nay tôi làm việc tám tiếng.
+[dialogue] Minh hỏi giờ giấc của bạn
+M | 你 早上 几 点 起床 ？ | Buổi sáng bạn dậy lúc mấy giờ?
+L | 我 六 点 起床 ， 六 点 半 吃 早饭 。 | Mình dậy lúc sáu giờ, sáu rưỡi ăn sáng.
+M | 真 早 ！ 我 七 点 半 起床 。 | Sớm thật! Mình bảy rưỡi mới dậy.
+L | 你 晚上 什么 时候 睡觉 ？ | Buổi tối khi nào bạn đi ngủ?
+M | 十二 点 。 白天 上课 ， 晚上 工作 ， 我 很 忙 。 | Mười hai giờ. Ban ngày đi học, buổi tối đi làm, mình bận lắm.
+L | 太 晚 了 ！ 你 休息 一下 吧 。 | Muộn quá! Bạn nghỉ ngơi một chút đi.
+[questions]
+Lý Nguyệt dậy lúc mấy giờ? | 6 giờ | 6 giờ 30 | 7 giờ 30
+Vì sao Minh ngủ muộn? | Vì buổi tối phải làm việc | Vì xem phim | Vì học bài
+[grammar]
+## Kể việc theo giờ | Chủ ngữ + giờ + động từ
+Cứ đặt giờ ngay sau chủ ngữ rồi đến việc làm. Nối nhiều việc bằng dấu phẩy.
++ 我 七 点 起床 ， 八 点 上班 。 | Tôi dậy lúc bảy giờ, đi làm lúc tám giờ.
++ 她 晚上 十 点 睡觉 。 | Cô ấy đi ngủ lúc mười giờ tối.
+! 我 起床 七 点 。 > 我 七 点 起床 。 > Giờ đứng trước động từ.
+## 点 và 小时, 分 và 分钟 khác nhau | mốc giờ ↔ khoảng thời gian
+三点 là "lúc ba giờ" (mốc giờ). 三个小时 là "ba tiếng" (kéo dài bao lâu). Tương tự 十分 và 十分钟. Khoảng thời gian đứng *sau* động từ.
++ 我 睡 了 八 个 小时 。 | Tôi đã ngủ tám tiếng.
++ 休息 五 分钟 吧 。 | Nghỉ năm phút đi.
+! 我 八 点 睡 了 (muốn nói "ngủ 8 tiếng") > 我 睡 了 八 个 小时 。 > Khoảng thời gian dùng 小时 và đứng sau động từ.
+## Hỏi "khi nào" | 什么时候 + động từ
+什么时候 đứng đúng chỗ của từ chỉ thời gian, tức là trước động từ.
++ 你 什么 时候 下班 ？ | Khi nào bạn tan làm?
++ 他们 什么 时候 来 ？ | Khi nào họ đến?
+[quiz]
+我 学习 两 个 ___ 。 | 小时 ; 点 ; 分 | Tôi học hai tiếng. | Khoảng thời gian dùng 小时.
+你 什么 ___ 起床 ？ | 时候 ; 小时 ; 分钟 | Khi nào bạn dậy? | 什么时候 là "khi nào".
+爸爸 早上 八 点 ___ ， 下午 五 点 下班 。 | 上班 ; 睡觉 ; 休息 | Bố đi làm lúc tám giờ sáng, tan làm lúc năm giờ chiều. | Trái nghĩa với 下班 là 上班.
+今天 我 很 ___ ， 没有 时间 。 | 忙 ; 早 ; 睡 | Hôm nay tôi rất bận, không có thời gian. | Bận nên không có thời gian.
+我 十 点 ___ ， 太 晚 了 。 | 睡觉 ; 早饭 ; 白天 | Mười giờ tôi mới ngủ, muộn quá. | Sau giờ cần một động từ.
+[chars]
+早 | 日 (mặt trời) mọc trên ngọn cỏ 十: trời vừa sáng, còn sớm.
+吃 | 口 (miệng) + 乞: dùng miệng để ăn.
+工 | Hình cây thước thợ mộc: lao động, làm việc.
+作 | 亻(người) + 乍: người bắt tay vào làm.
+午 | Kim đồng hồ chỉ thẳng lên trời: giữa trưa.
+时 | 日 (mặt trời) + 寸 (tấc): đo bóng mặt trời từng tấc để biết giờ.
+[note] 你吃了吗？(Bạn ăn chưa?) là câu chào thân mật của người Trung Quốc lớn tuổi, giống hệt "Ăn cơm chưa?" của người Việt. Chỉ cần đáp 吃了, 你呢？

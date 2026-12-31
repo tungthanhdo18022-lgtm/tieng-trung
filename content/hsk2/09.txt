@@ -1,0 +1,66 @@
+# Bạn đã đến Trung Quốc chưa? | 你去过中国吗？ | Du lịch và trải nghiệm
+goal: Kể trải nghiệm với 过
+goal: Nhấn mạnh thời gian, cách thức với 是…的
+goal: Đặt vé, khách sạn, hỏi chuyến đi
+[words]
+旅游 | du lịch | 我 想 去 北京 旅游 。 | Tôi muốn đi du lịch Bắc Kinh.
+机场 | sân bay | 我们 八 点 到 机场 。 | Tám giờ chúng tôi đến sân bay.
+机票 | vé máy bay | 去 上海 的 机票 多少 钱 ？ | Vé máy bay đi Thượng Hải bao nhiêu tiền?
+票 | vé | 我 买 了 两 张{zhāng} 票 。 | Tôi đã mua hai vé.
+门票 | vé vào cửa | 这儿 的 门票 不 贵 。 | Vé vào cửa ở đây không đắt.
+酒店 | khách sạn | 这 家 酒店 离 车站 很 近 。 | Khách sạn này gần bến xe. | Hán Việt là "tửu điếm" nhưng nghĩa hiện nay là khách sạn.
+外国 | nước ngoài | 我们 班 有 很 多 外国 学生 。 | Lớp tôi có nhiều học sinh nước ngoài.
+出国 | ra nước ngoài | 他 明年 想 出国 。 | Năm sau anh ấy muốn ra nước ngoài.
+出门 | ra khỏi nhà | 我 每 天 七 点 出门 。 | Ngày nào tôi cũng ra khỏi nhà lúc bảy giờ.
+过{guò} | qua, trải qua | 过 了 这 条 路 就 是 酒店 。 | Qua con đường này là khách sạn.
+过来 | lại đây | 你 过来 看 一下 。 | Bạn lại đây xem này.
+过去1 | qua đó | 他 在 那边 ， 我们 过去 吧 。 | Anh ấy ở bên kia, mình qua đó đi.
+回来 | về đây | 你 什么 时候 回来 ？ | Khi nào bạn về?
+回去 | về (chỗ kia) | 太 晚 了 ， 我 要 回去 了 。 | Muộn quá rồi, tôi phải về đây.
+下来 | xuống đây | 我 在 楼 下 ， 你 下来 吧 。 | Tôi ở dưới nhà, bạn xuống đây đi.
+下去 | xuống dưới (kia) | 车 到 了 ， 我们 下去 吧 。 | Xe đến rồi, mình xuống đi.
+过{guo} | đã từng | 我 去 过 中国 。 | Tôi đã từng đến Trung Quốc.
+次 | lần | 我 去 过 两 次 。 | Tôi đã đi hai lần.
+已经 | đã... rồi | 他 已经 到 酒店 了 。 | Anh ấy đã đến khách sạn rồi.
+忘 | quên | 别 忘 了 带{dài} 机票 。 | Đừng quên mang vé máy bay.
+[dialogue] Kể chuyện du lịch
+L | 阿明 ， 你 去 过 上海 吗 ？ | Minh, bạn đến Thượng Hải bao giờ chưa?
+M | 去 过 一 次 。 我 是 去年 九 月 去 的 。 | Mình đi một lần rồi. Mình đi hồi tháng 9 năm ngoái.
+L | 你 是 怎么 去 的 ？ 坐 飞机 吗 ？ | Bạn đi bằng gì? Đi máy bay à?
+M | 不 是 ， 是 坐 火车 去 的 。 机票 太 贵 了 。 | Không, đi bằng tàu. Vé máy bay đắt quá.
+L | 住 的 酒店 怎么样 ？ | Khách sạn bạn ở thế nào?
+M | 不错 ， 离 地铁 站 很 近 。 你 去 过 越南 吗 ？ | Khá tốt, gần ga tàu điện. Bạn đến Việt Nam bao giờ chưa?
+L | 还 没 去 过 ， 但是 我 已经 开始 准备 了 ！ | Chưa đi bao giờ, nhưng mình đã bắt đầu chuẩn bị rồi!
+[questions]
+Minh đi Thượng Hải khi nào? | Tháng 9 năm ngoái | Tháng 9 năm nay | Tuần trước
+Minh đi bằng gì? | Tàu hỏa | Máy bay | Ô tô
+[grammar]
+## Đã từng | động từ + 过
+Kể trải nghiệm đã có trong đời. Phủ định: 没 + động từ + 过 (vẫn giữ 过).
++ 我 吃 过 中国 菜 。 | Tôi từng ăn món Trung Quốc.
++ 他 没 坐 过 飞机 。 | Anh ấy chưa đi máy bay bao giờ.
+! 我 不 去 过 北京 。 > 我 没 去 过 北京 。 > Trải nghiệm phủ định bằng 没.
+## Nhấn mạnh khi nào, ở đâu, bằng cách nào | 是 + thông tin + động từ + 的
+Dùng khi việc *đã xảy ra* và ta muốn nói rõ chi tiết. 是 có thể bỏ, 的 thì không.
++ 我 是 昨天 来 的 。 | Tôi đến hôm qua.
++ 她 是 坐 火车 来 的 。 | Cô ấy đến bằng tàu hỏa.
+! 你 是 怎么 来 了 ？ > 你 是 怎么 来 的 ？ > Kết thúc bằng 的, không phải 了.
+## Đã làm mấy lần, bao lâu | động từ + 过/了 + số + 次 / thời gian
+Số lần và khoảng thời gian đứng sau động từ.
++ 这个 电影 我 看 过 三 次 。 | Phim này tôi xem ba lần rồi.
++ 我 学 了 两 年 汉语 。 | Tôi đã học tiếng Trung hai năm.
+! 我 三 次 看 过 。 > 我 看 过 三 次 。 > Số lần đứng sau động từ.
+[quiz]
+你 去 ___ 北京 吗 ？ | 过 ; 着 ; 得 | Bạn đến Bắc Kinh bao giờ chưa? | Trải nghiệm dùng 过.
+我 是 坐 飞机 来 ___ 。 | 的 ; 了 ; 吗 | Tôi đến bằng máy bay. | Mẫu 是…的.
+我 ___ 吃 过 饺子 。 | 没 ; 不 ; 别 | Tôi chưa ăn sủi cảo bao giờ. | Phủ định của 过 là 没…过.
+这 本 书 我 看 了 两 ___ 。 | 次 ; 个 ; 条 | Quyển này tôi đọc hai lần. | "Lần" là 次.
+他 ___ 到 机场 了 。 | 已经 ; 经常 ; 正在 | Anh ấy đã đến sân bay rồi. | 已经…了 là "đã... rồi".
+[chars]
+机 | 木 (gỗ) + 几: cái máy đầu tiên làm bằng gỗ.
+票 | 西 + 示: tờ giấy để trình ra.
+外 | 夕 (tối) + 卜 (bói): ra ngoài trời tối.
+次 | 冫+ 欠 (ngáp): lần này rồi lần nữa.
+忘 | 亡 (mất) + 心 (tim): mất khỏi trái tim là quên.
+车 | Hình chiếc xe nhìn từ trên xuống, có trục và bánh.
+[note] Vé tàu ở Trung Quốc gắn với hộ chiếu. Mua trên app 12306, khi vào ga chỉ cần quét hộ chiếu, không cần vé giấy.

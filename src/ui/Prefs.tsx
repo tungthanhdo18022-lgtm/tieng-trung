@@ -1,0 +1,5 @@
+import type { ReactNode } from 'react';
+import { WD } from '../lib/plan';
+export const Days = ({ v, set }: { v: number[]; set: (d: number[]) => void }) => <div className="days" role="group" aria-label="Ngày học trong tuần">{[1, 2, 3, 4, 5, 6, 0].map((d) => <button key={d} type="button" aria-pressed={v.includes(d)} className={v.includes(d) ? 'on' : ''} onClick={() => { const n = v.includes(d) ? v.filter((x) => x !== d) : [...v, d]; if (n.length) set(n); }}>{WD[d]}</button>)}</div>;
+export const Switch = ({ on, set, t, d }: { on: boolean; set: (b: boolean) => void; t: string; d?: ReactNode }) => <label className="sw"><input type="checkbox" role="switch" checked={on} onChange={(e) => set(e.target.checked)} /><span><b>{t}</b>{d && <><br /><span className="mute small">{d}</span></>}</span></label>;
+export const REGION: [('bac' | 'trung' | 'nam'), string, string][] = [['bac', 'Miền Bắc', 'Bạn có sẵn âm z, x rõ. Để ý l và n, và nhớ cong lưỡi khi đọc zh, ch, sh, r.'], ['trung', 'Miền Trung', 'Để ý thanh 2 và thanh 3, vì dấu hỏi, ngã giọng Trung khác hẳn hai thanh này.'], ['nam', 'Miền Nam', 'Để ý đuôi -n và -ng (shan khác shang), và âm w không đọc thành "gu".']];

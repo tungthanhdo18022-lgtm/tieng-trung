@@ -1,0 +1,67 @@
+# Người nhà tôi trông thế nào? | 他长什么样？ | Tả người và giới thiệu
+goal: Tả ngoại hình: cao, mắt to, tóc dài
+goal: Giới thiệu người này với người khác
+goal: Dùng câu chủ ngữ kép: 他个子很高
+[words]
+爷爷 | ông nội | 我 爷爷 今年 八十 岁 。 | Ông nội tôi năm nay tám mươi tuổi.
+奶奶 | bà nội | 奶奶 做 的 菜 最 好吃 。 | Món bà nấu ngon nhất.
+丈夫 | chồng | 她 丈夫 是 医生 。 | Chồng cô ấy là bác sĩ. | Hán Việt là "trượng phu".
+妻子 | vợ | 他 和 妻子 住 在 上海 。 | Anh ấy và vợ sống ở Thượng Hải.
+男孩儿 | cậu bé, con trai | 那 个 男孩儿 是 我 弟弟 。 | Cậu bé kia là em trai tôi.
+女孩儿 | cô bé, con gái | 唱 歌 的 女孩儿 是 谁 ？ | Cô bé đang hát là ai?
+小孩儿 | trẻ con | 小孩儿 都 喜欢 玩 。 | Trẻ con đều thích chơi.
+姓 | họ; mang họ | 您 贵{guì} 姓 ？ 我 姓 王 。 | Quý danh ông là gì ạ? Tôi họ Vương.
+姓名 | họ tên | 请 在 这儿 写 您 的 姓名 。 | Xin viết họ tên của ông/bà vào đây.
+位 | (lượng từ lịch sự) vị | 这 位 是 王 老师 。 | Vị này là cô Vương.
+高 | cao | 我 哥哥 很 高 。 | Anh trai tôi rất cao.
+个子 | vóc dáng, chiều cao | 她 个子 不 高 。 | Cô ấy không cao.
+头 | đầu | 我 的 头 有点儿 疼 。 | Đầu tôi hơi đau.
+眼睛 | mắt | 小 女孩儿 的 眼睛 很 大 。 | Mắt cô bé rất to.
+长 | dài | 这 条 路 很 长 。 | Con đường này rất dài.
+手 | tay | 吃 饭 前 要 洗 手 。 | Trước khi ăn phải rửa tay.
+身体 | sức khỏe, cơ thể | 你 爸爸 身体 好 吗 ？ | Bố bạn có khỏe không?
+介绍 | giới thiệu | 我 来 介绍 一下 。 | Để tôi giới thiệu một chút.
+自己 | bản thân, tự mình | 他 自己 去 医院 了 。 | Anh ấy tự đi bệnh viện rồi.
+跟 | với, cùng | 我 跟 朋友 一起 去 。 | Tôi đi cùng bạn.
+[dialogue] Lan giới thiệu anh trai
+N | 李月 ， 我 来 介绍 一下 。 这 位 是 我 哥哥 。 | Nguyệt ơi, để mình giới thiệu. Đây là anh trai mình.
+L | 你好 ！ 你 哥哥 个子 真 高 ！ | Chào anh! Anh trai bạn cao thật!
+N | 对 ， 我 爷爷 、 爸爸 个子 都 很 高 。 | Ừ, ông nội với bố mình đều cao.
+L | 你 的 眼睛 跟 你 妈妈 一样{yíyàng} 大 。 | Mắt bạn to giống mẹ bạn nhỉ.
+N | 谢谢 ！ 那 个 小 女孩儿 是 谁 ？ | Cảm ơn! Cô bé kia là ai thế?
+L | 那 是 我 哥哥 的 女儿 ， 今年 五 岁 。 | Đó là con gái anh trai mình, năm nay năm tuổi.
+N | 真 可爱{kě'ài} ！ 她 会 自己 吃 饭 吗 ？ | Đáng yêu quá! Bé tự ăn được chưa?
+L | 会 ， 她 还 会 写 自己 的 名字 呢 。 | Được chứ, bé còn biết viết tên mình nữa.
+[questions]
+Trong nhà Lan những ai cao? | Ông nội, bố và anh trai | Chỉ anh trai | Mẹ và Lan
+Cô bé năm tuổi là ai? | Con gái của anh Lý Nguyệt | Em gái Lan | Bạn của Lan
+[grammar]
+## Câu có hai chủ ngữ | Người + bộ phận/đặc điểm + tính từ
+Nói "anh ấy vóc dáng cao" thay vì "vóc dáng của anh ấy cao". Rất tự nhiên khi tả người.
++ 她 眼睛 很 大 。 | Cô ấy mắt to.
++ 我 爷爷 身体 很 好 。 | Ông tôi sức khỏe rất tốt.
+! 他 是 高 。 > 他 个子 很 高 。 > Tính từ không đi với 是.
+## Lượng từ lịch sự | 这位 / 那位 + người
+位 thay cho 个 khi nói về người mình tôn trọng: thầy cô, khách, bác sĩ.
++ 这 位 老师 姓 李 。 | Thầy/cô giáo này họ Lý.
++ 请问 ， 您 几 位 ？ | Xin hỏi, quý khách đi mấy người ạ?
+## Cùng với ai | A + 跟 + B + (一起) + động từ
+跟 gần nghĩa với 和, dùng nhiều khi nói. Cụm này đứng trước động từ.
++ 我 跟 妈妈 去 超市 。 | Tôi đi siêu thị với mẹ.
++ 我 跟 朋友 一起 吃 饭 。 | Tôi ăn cơm cùng bạn.
++ 你 跟 谁 去 ？ | Bạn đi với ai?
+! 我 去 超市 跟 妈妈 。 > 我 跟 妈妈 去 超市 。 > Cụm 跟 + người đứng trước động từ.
+[quiz]
+他 ___ 很 高 。 | 个子 ; 眼睛 ; 姓名 | Anh ấy vóc người rất cao. | Chiều cao nói bằng 个子.
+这 ___ 是 我们 的 老师 。 | 位 ; 只 ; 件 | Vị này là thầy/cô chúng tôi. | Người đáng kính dùng 位.
+我 ___ 朋友 去 看 电影 。 | 跟 ; 比 ; 从 | Tôi đi xem phim với bạn. | "Với, cùng" là 跟.
+请 ___ 一下 你 自己 。 | 介绍 ; 认识 ; 告诉 | Xin giới thiệu về bản thân bạn. | 介绍自己 là tự giới thiệu.
+您 ___ 什么 ？ | 姓 ; 叫 名字 ; 位 | Ông/bà họ gì ạ? | Hỏi họ dùng 姓.
+[chars]
+长 | Hình người tóc dài chống gậy: dài.
+比 | Hai người đứng cạnh nhau: so sánh.
+高 | Hình ngôi nhà nhiều tầng có mái nhọn: cao.
+手 | Bàn tay với các ngón xòe ra, nét móc là cổ tay.
+哥 | Hai chữ 可 chồng lên nhau: anh cả thì nói gì cũng "được".
+岁 | 山 (núi) + 夕 (chiều tối): thời gian trôi qua núi là thêm một tuổi.
+[note] 您贵姓？ là cách hỏi họ lịch sự nhất. Trả lời khiêm tốn: 我姓… (không tự nói 我贵姓).

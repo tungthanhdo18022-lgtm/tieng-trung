@@ -1,0 +1,57 @@
+[qa]
+你 叫 什么 名字 ？ | 我 叫 李月 。 | 我 是 学生 。 | 他 很 好 。 | Bạn tên là gì? | Tôi tên là Lý Nguyệt.
+他 是 谁 ？ | 他 是 我 哥哥 。 | 他 八 点 来 。 | 他 在 学校 。 | Anh ấy là ai? | Anh ấy là anh trai tôi.
+你 几 岁 ？ | 我 八 岁 。 | 八 点 。 | 八 块 钱 。 | Cháu mấy tuổi? | Cháu tám tuổi.
+现在 几 点 ？ | 三 点 半 。 | 三 岁 。 | 三 月 。 | Bây giờ mấy giờ? | Ba rưỡi.
+今天 星期几 ？ | 星期五 。 | 五 月 。 | 五 个 。 | Hôm nay thứ mấy? | Thứ Sáu.
+这个 多少 钱 ？ | 二十 块 。 | 二十 岁 。 | 二十 分 。 | Cái này bao nhiêu tiền? | Hai mươi tệ.
+你 妈妈 在 哪儿 工作 ？ | 她 在 医院 工作 。 | 她 是 我 妈妈 。 | 她 很 忙 。 | Mẹ bạn làm việc ở đâu? | Mẹ tôi làm ở bệnh viện.
+你 想 喝 什么 ？ | 我 想 喝 茶 。 | 我 想 吃 饺子 。 | 我 不 忙 。 | Bạn muốn uống gì? | Tôi muốn uống trà.
+你 怎么 去 学校 ？ | 我 坐 车 去 。 | 我 七 点 去 。 | 我 在 学校 。 | Bạn đến trường bằng gì? | Tôi đi xe.
+你 在 做 什么 ？ | 我 在 看 书 。 | 我 在 家 。 | 我 很 好 。 | Bạn đang làm gì? | Tôi đang đọc sách.
+你 会 说 中文 吗 ？ | 会 说 一点儿 。 | 我 是 中国 人 。 | 我 有 中文 书 。 | Bạn biết nói tiếng Trung không? | Biết nói một chút.
+今天 天气 怎么样 ？ | 今天 很 冷 。 | 今天 五 号 。 | 今天 很 忙 。 | Hôm nay thời tiết thế nào? | Hôm nay rất lạnh.
+谢谢 你 ！ | 不客气 ！ | 没关系 。 | 再见 ！ | Cảm ơn bạn! | Không có gì!
+对不起 ， 我 来 晚 了 。 | 没关系 。 | 不客气 。 | 谢谢 。 | Xin lỗi, tôi đến muộn. | Không sao.
+你 家 有 几 口 人 ？ | 我 家 有 四 口 人 。 | 我 家 在 北京 。 | 我 爱 我 家 。 | Nhà bạn có mấy người? | Nhà tôi có bốn người.
+你 喜欢 猫 吗 ？ | 喜欢 ， 我 有 两 只 猫 。 | 猫 在 椅子 下 。 | 这 是 狗 。 | Bạn thích mèo không? | Thích, tôi có hai con mèo.
+你 什么 时候 回 家 ？ | 下午 六 点 。 | 坐 出租车 。 | 和 妈妈 。 | Khi nào bạn về nhà? | Sáu giờ chiều.
+喂 ， 王 老师 在 吗 ？ | 他 不 在 ， 他 去 学校 了 。 | 王 老师 很 高兴 。 | 王 老师 是 中国 人 。 | A lô, thầy Vương có ở đó không? | Thầy không có ở đây, thầy đến trường rồi.
+你 是 哪 国 人 ？ | 我 是 越南 人 。 | 我 在 越南 。 | 我 叫 阿明 。 | Bạn là người nước nào? | Tôi là người Việt Nam.
+那 本 书 是 谁 的 ？ | 是 我 的 。 | 是 书 。 | 在 桌子 上 。 | Quyển sách kia của ai? | Của tôi.
+你 昨天 买 了 什么 ？ | 我 买 了 一些 水果 。 | 我 昨天 很 忙 。 | 我 明天 去 买 。 | Hôm qua bạn mua gì? | Tôi mua ít hoa quả.
+我 可以 坐 这儿 吗 ？ | 可以 ， 请 坐 。 | 我 坐 车 。 | 这儿 很 大 。 | Tôi ngồi đây được không? | Được, mời ngồi.
+[pic]
+M | 你 想 吃 什么 ？ / L | 我 想 吃 面条儿 。 = 面条儿 | Bạn muốn ăn gì? Mình muốn ăn mì.
+L | 你 怎么 去 北京 ？ / M | 我 坐 飞机 去 。 = 飞机 | Bạn đi Bắc Kinh bằng gì? Mình đi máy bay.
+M | 你 在 做 什么 ？ / L | 我 在 看 电视 。 = 电视 | Bạn đang làm gì? Mình đang xem ti vi.
+L | 那 是 你 的 猫 吗 ？ / M | 是 ， 它 很 小 。 = 猫 | Kia là mèo của bạn à? Ừ, nó rất nhỏ.
+M | 你 喝 水 吗 ？ / L | 不 ， 我 想 喝 牛奶 。 = 牛奶 | Bạn uống nước không? Không, mình muốn uống sữa.
+L | 外边 下雨 了 吗 ？ / M | 下 了 ， 雨 很 大 。 = 下雨 | Ngoài kia mưa rồi à? Mưa rồi, mưa to lắm.
+M | 请问 ， 医院 在 哪儿 ？ / L | 在 学校 后边 。 = 医院 | Cho hỏi, bệnh viện ở đâu? Ở sau trường học.
+L | 你 买 了 什么 ？ / M | 我 买 了 五 个 苹果 。 = 苹果 | Bạn mua gì thế? Mình mua năm quả táo.
+M | 这 是 谁 的 手机 ？ / L | 是 我 妈妈 的 手机 。 = 手机 | Đây là điện thoại của ai? Của mẹ mình.
+L | 你 爸爸 做 什么 工作 ？ / M | 他 是 医生 。 = 医生 | Bố bạn làm nghề gì? Bố mình là bác sĩ.
+M | 你 早上 吃 什么 ？ / L | 我 吃 一 个 鸡蛋 。 = 鸡蛋 | Buổi sáng bạn ăn gì? Mình ăn một quả trứng.
+L | 桌子 上 是 你 的 书 吗 ？ / M | 是 ， 那 是 我 的 书 。 = 书 | Trên bàn là sách của bạn à? Ừ, sách của mình.
+[read]
+我 叫 小兰 ， 是 学生 。 我 妈妈 是 老师 ， 她 在 中学 工作 。 | 小兰 的 妈妈 是 ： | 老师 | 学生 | 医生 | Mình tên Lan, là học sinh. Mẹ mình là giáo viên, làm việc ở trường trung học.
+今天 是 星期六 ， 我 不 上班 。 上午 我 在 家 看 书 ， 下午 去 看 电影 。 | 他 下午 做 什么 ？ | 看 电影 | 看 书 | 上班 | Hôm nay thứ Bảy, tôi không đi làm. Buổi sáng ở nhà đọc sách, chiều đi xem phim.
+这 件 衣服 很 好看 ， 也 不 大 ， 太 贵 了 ， 我 不 买 。 | 这 件 衣服 怎么样 ？ | 太 贵 了 | 太 大 了 | 不 好看 | Cái áo này rất đẹp, cũng không rộng, nhưng đắt quá, tôi không mua.
+我 家 有 五 口 人 ： 爸爸 、 妈妈 、 两 个 姐姐 和 我 。 | 他 有 几 个 姐姐 ？ | 两 个 | 五 个 | 一 个 | Nhà tôi có năm người: bố, mẹ, hai chị gái và tôi.
+昨天 很 冷 ， 我 没 去 学校 。 今天 天气 很 好 ， 我 想 去 学校 。 | 今天 天气 怎么样 ？ | 很 好 | 很 冷 | 下雨 | Hôm qua rất lạnh, tôi không đến trường. Hôm nay thời tiết đẹp, tôi muốn đến trường.
+我 爸爸 早上 六 点 起床 ， 七 点 吃 早饭 ， 八 点 上班 。 | 爸爸 几 点 上班 ？ | 八 点 | 七 点 | 六 点 | Bố tôi sáu giờ dậy, bảy giờ ăn sáng, tám giờ đi làm.
+李月 会 说 中文 和 越南语 ， 她 现在 学习 写 汉字 。 | 李月 在 学 什么 ？ | 写 汉字 | 说 中文 | 越南语 | Lý Nguyệt biết nói tiếng Trung và tiếng Việt, giờ đang học viết chữ Hán.
+我 的 猫 叫 小白 。 它 很 喜欢 睡觉 ， 现在 它 在 椅子 上 睡觉 。 | 小白 在 哪儿 ？ | 椅子 上 | 桌子 上 | 房间 外边 | Mèo của tôi tên Tiểu Bạch. Nó thích ngủ, giờ nó đang ngủ trên ghế.
+医院 在 学校 前边 ， 超市 在 学校 后边 。 | 学校 前边 是 什么 ？ | 医院 | 超市 | 我 家 | Bệnh viện ở trước trường, siêu thị ở sau trường.
+我 病 了 ， 我 想 去 医院 看病 。 你 能 和 我 去 吗 ？ | 他 想 去 哪儿 ？ | 医院 | 学校 | 商店 | Tôi ốm rồi, muốn đi bệnh viện khám. Bạn đi với tôi được không?
+现在 十二 点 ， 我 和 同学 去 吃 饭 。 我 吃 米饭 ， 他 吃 饺子 。 | 同学 吃 什么 ？ | 饺子 | 米饭 | 面包 | Bây giờ mười hai giờ, tôi với bạn học đi ăn. Tôi ăn cơm, bạn ấy ăn sủi cảo.
+明天 是 星期天 ， 我们 坐 火车 去 上海 。 火车 九 点 开 。 | 他们 怎么 去 上海 ？ | 坐 火车 | 坐 飞机 | 开车 | Ngày mai Chủ nhật, chúng tôi đi tàu đến Thượng Hải. Chín giờ tàu chạy.
+这 本 书 是 我 朋友 的 ， 不 是 我 的 。 他 在 北京 买 的 。 | 书 是 谁 的 ？ | 朋友 的 | 我 的 | 老师 的 | Quyển sách này của bạn tôi, không phải của tôi. Bạn ấy mua ở Bắc Kinh.
+我 儿子 今年 六 岁 ， 上 小学 。 他 喜欢 看 书 ， 也 喜欢 唱 歌 。 | 他 儿子 几 岁 ？ | 六 岁 | 八 岁 | 十 岁 | Con trai tôi năm nay sáu tuổi, học tiểu học. Cháu thích đọc sách, cũng thích hát.
+我 今天 买 了 一 件 衣服 和 一 本 书 。 衣服 八十 块 ， 书 二十 块 。 | 书 多少 钱 ？ | 二十 块 | 八十 块 | 一百 块 | Hôm nay tôi mua một cái áo và một quyển sách. Áo 80 tệ, sách 20 tệ.
+李月 的 哥哥 是 医生 ， 他 在 北京 工作 。 李月 的 妹妹 是 学生 。 | 谁 是 医生 ？ | 李月 的 哥哥 | 李月 | 李月 的 妹妹 | Anh của Lý Nguyệt là bác sĩ, làm ở Bắc Kinh. Em gái Lý Nguyệt là học sinh.
+我 不 喜欢 喝 茶 ， 我 喜欢 喝 水 。 早上 我 喝 一 杯{bēi} 牛奶 。 | 她 早上 喝 什么 ？ | 牛奶 | 茶 | 水 | Tôi không thích uống trà, tôi thích uống nước. Buổi sáng tôi uống một cốc sữa.
+今天 是 三 月 五 号 。 我 的 朋友 明天 来 越南 。 | 朋友 几 号 来 ？ | 三 月 六 号 | 三 月 五 号 | 三 月 四 号 | Hôm nay mùng 5 tháng 3. Ngày mai bạn tôi đến Việt Nam.
+我 会 写 汉字 ， 不 会 开车 。 我 爸爸 会 开车 。 | 他 会 做 什么 ？ | 写 汉字 | 开车 | 做饭 | Tôi biết viết chữ Hán, không biết lái xe. Bố tôi biết lái xe.
+小兰 在 打电话 ， 妈妈 在 做饭 ， 爸爸 在 看 电视 。 | 妈妈 在 做 什么 ？ | 做饭 | 打电话 | 看 电视 | Lan đang gọi điện, mẹ đang nấu cơm, bố đang xem ti vi.

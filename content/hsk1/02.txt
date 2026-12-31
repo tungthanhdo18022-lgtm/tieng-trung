@@ -1,0 +1,65 @@
+# Bạn tên là gì? | 你叫什么名字？ | Giới thiệu tên và quốc tịch
+goal: Hỏi và trả lời tên, quốc tịch
+goal: Đặt câu với 是 và câu hỏi với 吗
+goal: Nói câu xã giao "rất vui được quen bạn"
+[words]
+叫 | tên là, gọi là | 我 叫 阿明 。 | Tôi tên là Minh.
+什么 | gì, cái gì | 这 是 什么 ？ | Đây là cái gì?
+名字 | tên | 你 叫 什么 名字 ？ | Bạn tên là gì?
+是 | là | 她 是 我 同学 。 | Cô ấy là bạn học của tôi.
+不 | không | 我 不 是 老师 。 | Tôi không phải là giáo viên. | Trước thanh 4, 不 đổi thành bú: bú shì.
+吗 | (từ để hỏi) ... không? | 你 是 学生 吗 ？ | Bạn là học sinh à?
+呢 | còn ... thì sao? | 我 很 好 ， 你 呢 ？ | Tôi khỏe, còn bạn thì sao?
+也 | cũng | 我 也 是 学生 。 | Tôi cũng là học sinh.
+很 | rất | 我 很 高兴 。 | Tôi rất vui.
+高兴 | vui, vui mừng | 今天 他 很 高兴 。 | Hôm nay anh ấy rất vui.
+认识 | quen, biết (ai đó) | 很 高兴 认识 你 。 | Rất vui được quen bạn.
+人 | người | 他 是 越南 人 。 | Anh ấy là người Việt Nam. | Trông như một người đang bước đi.
+中国 | Trung Quốc | 李月 是 中国 人 。 | Lý Nguyệt là người Trung Quốc.
+国 | nước, quốc gia | 你 是 哪 国 人 ？ | Bạn là người nước nào?
+哪 | nào | 哪 个 是 你 的 ？ | Cái nào là của bạn?
+学生 | học sinh, sinh viên | 我们 都 是 学生 。 | Chúng tôi đều là học sinh.
+朋友 | bạn bè | 她 是 我 的 好 朋友 。 | Cô ấy là bạn tốt của tôi.
+请问 | xin hỏi, cho hỏi | 请问 ， 您 是 王 老师 吗 ？ | Cho em hỏi, cô có phải cô Vương không ạ?
+先生 | ông, ngài | 李 先生 ， 您 好 ！ | Chào ông Lý ạ! | Hán Việt là "tiên sinh" nhưng nghĩa là "ông", không phải "thầy".
+对 | đúng | 对 ， 我 是 越南 人 。 | Đúng, tôi là người Việt Nam.
+[dialogue] Minh làm quen với một bạn mới
+M | 你好 ！ 请问 ， 你 叫 什么 名字 ？ | Chào bạn! Cho mình hỏi, bạn tên là gì?
+L | 我 叫 李月 。 你 呢 ？ | Mình tên là Lý Nguyệt. Còn bạn?
+M | 我 叫 阿明 。 你 是 中国 人 吗 ？ | Mình tên là Minh. Bạn là người Trung Quốc à?
+L | 对 ， 我 是 中国 人 。 你 是 哪 国 人 ？ | Đúng rồi, mình là người Trung Quốc. Bạn là người nước nào?
+M | 我 是 越南 人 。 | Mình là người Việt Nam.
+L | 很 高兴 认识 你 ！ | Rất vui được quen bạn!
+M | 我 也 很 高兴 认识 你 ！ | Mình cũng rất vui được quen bạn!
+[questions]
+Lý Nguyệt là người nước nào? | Trung Quốc | Việt Nam | Không nói rõ
+Minh dùng từ nào để nói "cũng"? | 也 | 很 | 是
+[grammar]
+## Câu "A là B" với 是 | A + 是 + B · A + 不是 + B
+是 nối hai danh từ. Phủ định thì thêm 不 trước: 不是. Động từ tiếng Trung không chia theo ngôi hay thì.
++ 我 是 学生 。 | Tôi là học sinh.
++ 他 不 是 老师 。 | Anh ấy không phải giáo viên.
+! 我 是 很 高兴 。 > 我 很 高兴 。 > Tính từ không đi với 是. Dùng 很 để nối.
+## Hỏi có/không với 吗 | Câu kể + 吗？
+Giữ nguyên câu kể rồi thêm 吗 ở cuối, giống "... à?" hoặc "... không?" trong tiếng Việt.
++ 你 是 中国 人 吗 ？ | Bạn là người Trung Quốc à?
++ 他 叫 阿明 吗 ？ | Anh ấy tên là Minh à?
+! 你 叫 什么 名字 吗 ？ > 你 叫 什么 名字 ？ > Đã có từ để hỏi (什么, 哪, 谁) thì không thêm 吗.
+## Hỏi ngược lại bằng 呢 | ..., 你呢？
+Muốn hỏi lại đúng câu vừa rồi, chỉ cần nói "đối tượng + 呢".
++ 我 是 越南 人 ， 你 呢 ？ | Tôi là người Việt Nam, còn bạn?
++ 我 很 好 ， 老师 呢 ？ | Em khỏe ạ, còn thầy/cô?
+[quiz]
+你 是 越南 人 ___ ？ | 吗 ; 呢 ; 也 | Bạn là người Việt Nam à? | Câu hỏi có/không dùng 吗 ở cuối câu.
+我 叫 阿明 ， 你 ___ ？ | 呢 ; 吗 ; 哪 | Mình tên là Minh, còn bạn? | Hỏi ngược lại cùng một ý thì dùng 呢.
+他 ___ 是 学生 。 | 也 ; 吗 ; 叫 | Anh ấy cũng là học sinh. | 也 luôn đứng trước động từ.
+你 是 ___ 国 人 ？ | 哪 ; 什么 ; 很 | Bạn là người nước nào? | Hỏi quốc tịch dùng 哪国人.
+我 ___ 高兴 。 | 很 ; 是 ; 叫 | Tôi rất vui. | Trước tính từ dùng 很, không dùng 是.
+[chars]
+是 | 日 (mặt trời) ở trên + 正 (ngay thẳng) biến thể ở dưới: rõ như ban ngày, đúng là vậy.
+人 | Hình một người đang bước đi, hai nét là hai chân.
+叫 | 口 (miệng) + 丩: dùng miệng để gọi tên.
+名 | 夕 (buổi tối) + 口 (miệng): tối không nhìn rõ nên phải xưng tên.
+国 | 囗 (biên giới) bao quanh 玉 (ngọc): vùng đất quý có biên giới là đất nước.
+也 | Ba nét uốn lượn: có thêm một cái nữa, "cũng".
+[note] Người Trung nói họ trước, tên sau, giống người Việt. Gọi lịch sự: họ + 老师 (王老师) hoặc họ + 先生 (李先生).

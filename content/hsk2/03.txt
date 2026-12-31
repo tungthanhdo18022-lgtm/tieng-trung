@@ -1,0 +1,66 @@
+# Cái nào đẹp hơn? | 哪个更好看？ | Màu sắc và so sánh
+goal: Tả màu sắc đồ vật
+goal: So sánh hơn với 比
+goal: Hỏi lựa chọn với 还是
+[words]
+颜色 | màu sắc | 你 喜欢 什么 颜色 ？ | Bạn thích màu gì?
+白色 | màu trắng | 白色 的 手机 很 好看 。 | Điện thoại màu trắng rất đẹp.
+红色 | màu đỏ | 她 喜欢 红色 的 衣服 。 | Cô ấy thích quần áo màu đỏ.
+黑色 | màu đen | 那 只 黑色 的 狗 是 我 的 。 | Con chó màu đen kia là của tôi.
+绿色 | màu xanh lá | 绿色 的 苹果 不 好吃 。 | Táo xanh không ngon.
+裤子 | quần | 这 条 裤子 有点儿 长 。 | Cái quần này hơi dài.
+条 | (lượng từ) vật dài | 我 买 了 一 条 裤子 。 | Tôi đã mua một cái quần.
+手表 | đồng hồ đeo tay | 爸爸 的 手表 很 贵 。 | Đồng hồ của bố rất đắt.
+包 | túi; gói | 我 的 包 里 有 两 本 书 。 | Trong túi tôi có hai quyển sách.
+书包 | cặp sách | 弟弟 的 书包 是 新 的 。 | Cặp của em trai là cặp mới.
+商场 | trung tâm thương mại | 商场 里 的 东西 比 网上 贵 。 | Đồ trong trung tâm thương mại đắt hơn trên mạng.
+比 | so với, hơn | 今天 比 昨天 冷 。 | Hôm nay lạnh hơn hôm qua.
+还是 | hay là (câu hỏi) | 你 要 红色 的 还是 黑色 的 ？ | Bạn lấy màu đỏ hay màu đen?
+不错 | khá tốt, không tệ | 这 家 店 的 衣服 不错 。 | Quần áo tiệm này khá đẹp.
+花1 | tiêu, tốn (tiền, thời gian) | 我 花 了 三百 块 钱 。 | Tôi đã tiêu ba trăm tệ.
+这么 | thế này, như vậy | 你 怎么 来 得 这么 晚 ？ | Sao bạn đến muộn thế?
+那么 | thế kia, như thế | 他 没有 你 那么 高 。 | Anh ấy không cao như bạn.
+这样 | như thế này | 这个 字 这样 写 。 | Chữ này viết thế này.
+那样 | như thế kia | 我 不 想 那样 做 。 | Tôi không muốn làm như thế.
+网上 | trên mạng | 我 经常 在 网上 买 东西 。 | Tôi thường mua đồ trên mạng.
+[dialogue] Chọn quần
+N | 你 看 ， 这 条 黑色 的 裤子 怎么样 ？ | Bạn xem, cái quần đen này thế nào?
+L | 不错 ， 但是 我 觉得 白色 的 比 黑色 的 好看 。 | Được đấy, nhưng mình thấy cái trắng đẹp hơn cái đen.
+N | 白色 的 多少 钱 ？ | Cái trắng bao nhiêu tiền?
+L | 两百六十 块 ， 比 黑色 的 贵 五十 块 。 | Hai trăm sáu mươi tệ, đắt hơn cái đen năm mươi tệ.
+N | 这么 贵 ！ 网上 没有 这么 贵 。 | Đắt thế! Trên mạng không đắt như vậy.
+L | 那 你 在 网上 买 ， 还是 在 这儿 买 ？ | Thế bạn mua trên mạng hay mua ở đây?
+N | 我 买 黑色 的 吧 ， 黑色 的 便宜 一点儿 。 | Thôi mình mua cái đen, cái đen rẻ hơn một chút.
+[questions]
+Cái quần đen giá bao nhiêu? | 210 tệ | 260 tệ | 50 tệ
+Cuối cùng Lan chọn gì? | Mua quần đen | Mua quần trắng | Mua trên mạng
+[grammar]
+## A hơn B | A + 比 + B + tính từ (+ chênh lệch)
+Không thêm 很 trước tính từ. Muốn nói hơn bao nhiêu thì đặt con số sau tính từ; hơn nhiều là 多了, hơn một chút là 一点儿.
++ 姐姐 比 我 大 两 岁 。 | Chị hơn tôi hai tuổi.
++ 坐 火车 比 坐 飞机 便宜 多 了 。 | Đi tàu rẻ hơn đi máy bay nhiều.
+! 他 比 我 很 高 。 > 他 比 我 高 。 > Trong câu 比 không dùng 很.
+## A không bằng B | A + 没有 + B + (这么/那么) + tính từ
+Đây là cách phủ định tự nhiên của câu 比.
++ 今天 没有 昨天 冷 。 | Hôm nay không lạnh bằng hôm qua.
++ 我 没有 哥哥 那么 高 。 | Tôi không cao bằng anh trai.
+## Chọn A hay B? | A + 还是 + B ？
+Chỉ dùng trong câu hỏi, không thêm 吗.
++ 你 喝 茶 还是 喝 咖啡 ？ | Bạn uống trà hay uống cà phê?
++ 你 今天 去 还是 明天 去 ？ | Bạn đi hôm nay hay ngày mai?
++ 他 是 老师 还是 学生 ？ | Anh ấy là giáo viên hay học sinh?
+! 你 喝 茶 还是 咖啡 吗 ？ > 你 喝 茶 还是 喝 咖啡 ？ > Đã có 还是 thì bỏ 吗.
+[quiz]
+今天 ___ 昨天 热 。 | 比 ; 跟 ; 很 | Hôm nay nóng hơn hôm qua. | So sánh hơn dùng 比.
+你 要 红色 的 ___ 黑色 的 ？ | 还是 ; 比 ; 和 | Bạn lấy màu đỏ hay màu đen? | Hỏi lựa chọn dùng 还是.
+我 买 了 一 ___ 裤子 。 | 条 ; 件 ; 本 | Tôi đã mua một cái quần. | Quần, váy, đường, sông đếm bằng 条.
+弟弟 ___ 我 高 。 | 没有 ; 还是 ; 不错 | Em trai không cao bằng tôi. | A 没有 B + tính từ là "A không bằng B".
+你 的 手表 ___ 好看 ！ | 这么 ; 比 ; 条 | Đồng hồ của bạn đẹp thế! | 这么 + tính từ để nhấn mạnh.
+[chars]
+么 | Nét phẩy và chữ 厶: chữ nhỏ luôn đi sau 什, 怎, 这, 那.
+白 | Mặt trời 日 vừa ló, thêm một tia sáng: trắng.
+红 | 纟(sợi tơ) + 工 (gōng, gợi âm): sợi tơ nhuộm đỏ.
+个 | 人 (người) + một nét sổ: từng cái, từng người.
+两 | Hai người 人人 ngồi trong một khung: một đôi, hai.
+现 | 王 (ngọc) + 见 (thấy): ngọc hiện ra trước mắt, hiện tại.
+[note] Màu đỏ (红色) là màu may mắn: phong bì mừng tuổi, thiệp cưới đều đỏ. Phong bì trắng chỉ dùng cho đám tang, nên tránh dùng để tặng tiền.

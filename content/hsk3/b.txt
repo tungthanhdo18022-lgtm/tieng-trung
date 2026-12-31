@@ -1,0 +1,183 @@
+# Trường học
+年级 | khối lớp | 我 妹妹 上 三 年级 。 | Em gái tôi học lớp ba.
+班级 | lớp học (tập thể) | 我们 班级 有 三十 个 学生 。 | Lớp chúng tôi có ba mươi học sinh.
+学期 | học kỳ | 这个 学期 我 有 五 门 课 。 | Học kỳ này tôi có năm môn.
+校园 | khuôn viên trường | 校园 里 很 安静 。 | Khuôn viên trường rất yên tĩnh.
+校长 | hiệu trưởng | 校长 在 办公室 。 | Hiệu trưởng ở văn phòng.
+黑板 | bảng đen | 老师 在 黑板 上 写 字 。 | Thầy viết chữ trên bảng.
+课本 | sách giáo khoa | 请 打开 课本 第 十 页 。 | Hãy mở sách trang mười.
+课文 | bài khóa | 我们 一起 读 课文 。 | Chúng ta cùng đọc bài khóa.
+词典 | từ điển | 不 懂 的 词 可以 查 词典 。 | Từ không hiểu thì tra từ điển.
+字典 | tự điển | 我 有 一 本 汉字 字典 。 | Tôi có một quyển tự điển chữ Hán.
+笔记 | ghi chép | 上课 要 记 笔记 。 | Khi học phải ghi chép.
+笔记本 | vở ghi; laptop | 我 的 笔记本 在 书包 里 。 | Vở ghi của tôi ở trong cặp.
+铅笔 | bút chì | 请 用 铅笔 写 。 | Xin viết bằng bút chì.
+纸 | giấy | 请 给 我 一 张 纸 。 | Cho tôi một tờ giấy.
+作业 | bài tập về nhà | 我 写 完 作业 了 。 | Tôi làm xong bài tập rồi.
+复习 | ôn tập | 考试 前 要 好好{hǎohǎo} 复习 。 | Trước khi thi phải ôn kỹ.
+练习 | luyện tập; bài tập | 我 每 天 练习 写 汉字 。 | Ngày nào tôi cũng luyện viết chữ Hán.
+练 | luyện | 他 在 练 唱 歌 。 | Anh ấy đang luyện hát.
+成绩 | thành tích, điểm số | 这 次 考试 成绩 不错 。 | Điểm thi lần này khá tốt.
+水平 | trình độ | 你 的 汉语 水平 提高 了 。 | Trình độ tiếng Trung của bạn lên rồi.
+数学 | môn toán | 弟弟 的 数学 很 好 。 | Em trai giỏi toán.
+历史 | lịch sử | 我 对 中国 历史 感兴趣 。 | Tôi quan tâm lịch sử Trung Quốc.
+体育 | thể dục, thể thao | 下午 有 体育 课 。 | Chiều có tiết thể dục.
+初中 | cấp hai | 他 儿子 在 上 初中 。 | Con trai anh ấy học cấp hai.
+图书馆 | thư viện | 我 在 图书馆 看 书 。 | Tôi đọc sách ở thư viện.
+# Học ngoại ngữ
+语言 | ngôn ngữ | 你 会 说 几 种 语言 ？ | Bạn nói được mấy ngôn ngữ?
+外语 | ngoại ngữ | 学 外语 要 多 听 多 说 。 | Học ngoại ngữ phải nghe nhiều nói nhiều.
+句子 | câu | 这个 句子 是 什么 意思 ？ | Câu này nghĩa là gì?
+句 | (lượng từ) câu | 我 说 一 句 ， 你 说 一 句 。 | Tôi nói một câu, bạn nói một câu.
+段 | (lượng từ) đoạn | 请 读 第 二 段 。 | Hãy đọc đoạn hai.
+页 | trang | 这 本 书 有 三百 页 。 | Quyển sách này có ba trăm trang.
+遍 | (lượng từ) lượt, lần | 请 再 说 一 遍 。 | Xin nói lại một lần nữa.
+回答 | trả lời | 谁 来 回答 这个 问题 ？ | Ai trả lời câu hỏi này?
+对话 | đối thoại | 我们 听 一 段 对话 。 | Chúng ta nghe một đoạn hội thoại.
+讲 | giảng, kể | 老师 讲 得 很 清楚 。 | Cô giảng rất rõ.
+故事 | câu chuyện | 奶奶 给 我 讲 故事 。 | Bà kể chuyện cho tôi.
+明白 | hiểu rõ | 我 明白 你 的 意思 。 | Tôi hiểu ý bạn.
+清楚 | rõ ràng | 我 没 听 清楚 。 | Tôi nghe không rõ.
+了解 | tìm hiểu, hiểu rõ | 我 想 了解 中国 文化 。 | Tôi muốn tìm hiểu văn hóa Trung Quốc.
+懂得 | hiểu được, biết | 他 懂得 怎么 学习 。 | Anh ấy biết cách học.
+提高 | nâng cao | 怎么 提高 汉语 水平 ？ | Làm sao nâng cao trình độ tiếng Trung?
+努力 | nỗ lực, chăm chỉ | 她 学习 很 努力 。 | Cô ấy học rất chăm.
+认真 | nghiêm túc, chăm chú | 他 做 事 很 认真 。 | Anh ấy làm việc rất nghiêm túc.
+留学 | du học | 我 想 去 中国 留学 。 | Tôi muốn đi du học Trung Quốc.
+留学生 | du học sinh | 我们 学校 有 很 多 留学生 。 | Trường tôi có nhiều du học sinh.
+难 | khó | 这个 题 不 难 。 | Câu này không khó.
+难题 | bài toán khó, vấn đề khó | 我们 一起 解决 这个 难题 。 | Mình cùng giải quyết vấn đề khó này.
+简单 | đơn giản | 这个 菜 做 起来 很 简单 。 | Món này nấu rất đơn giản.
+容易 | dễ | 写 汉字 不 容易 。 | Viết chữ Hán không dễ.
+聪明 | thông minh | 这个 孩子 真 聪明 。 | Đứa bé này thông minh thật.
+# Công việc
+办公室 | văn phòng | 经理 不 在 办公室 。 | Giám đốc không ở văn phòng.
+经理 | giám đốc, quản lý | 她 是 这 家 公司 的 经理 。 | Cô ấy là quản lý của công ty này.
+同事 | đồng nghiệp | 他 是 我 的 同事 。 | Anh ấy là đồng nghiệp của tôi.
+会议 | cuộc họp, hội nghị | 会议 几 点 开始 ？ | Mấy giờ cuộc họp bắt đầu?
+开会 | họp | 他们 正在 开会 。 | Họ đang họp.
+会2 | cuộc họp | 下午 有 一 个 会 。 | Chiều có một cuộc họp.
+工作日 | ngày làm việc | 工作日 我 很 忙 。 | Ngày làm việc tôi rất bận.
+请假 | xin nghỉ | 我 病 了 ， 想 请假 一 天 。 | Tôi ốm, muốn xin nghỉ một ngày.
+休假 | nghỉ phép | 他 下 周 休假 。 | Tuần sau anh ấy nghỉ phép.
+假期 | kỳ nghỉ | 假期 你 去 哪儿 玩 ？ | Kỳ nghỉ bạn đi chơi đâu?
+放假 | được nghỉ | 我们 明天 开始 放假 。 | Từ mai chúng tôi được nghỉ.
+办 | làm, giải quyết | 这 件 事 不 好 办 。 | Việc này khó làm.
+办法 | cách, biện pháp | 我 有 一 个 好 办法 。 | Tôi có một cách hay.
+解决 | giải quyết | 问题 已经 解决 了 。 | Vấn đề đã được giải quyết.
+完成 | hoàn thành | 工作 都 完成 了 吗 ？ | Công việc hoàn thành hết chưa?
+决定 | quyết định | 我 决定 去 上海 工作 。 | Tôi quyết định đi Thượng Hải làm việc.
+打算 | dự định | 你 打算 什么 时候 结婚 ？ | Bạn định khi nào kết hôn?
+机会 | cơ hội | 这 是 一 个 好 机会 。 | Đây là một cơ hội tốt.
+重要 | quan trọng | 健康 最 重要 。 | Sức khỏe là quan trọng nhất.
+主要 | chủ yếu | 这 次 会议 主要 讲 什么 ？ | Cuộc họp này chủ yếu nói về gì?
+要求 | yêu cầu | 老师 要求 我们 每 天 练习 。 | Thầy yêu cầu chúng tôi luyện mỗi ngày.
+需要 | cần | 你 需要 帮忙 吗 ？ | Bạn cần giúp không?
+帮助 | giúp đỡ | 谢谢 你 的 帮助 。 | Cảm ơn sự giúp đỡ của bạn.
+服务 | phục vụ | 这 家 酒店 的 服务 很 好 。 | Khách sạn này phục vụ rất tốt.
+司机 | tài xế | 司机 ， 请 开 慢 一点儿 。 | Bác tài ơi, xin lái chậm một chút.
+# Trên đường
+船 | thuyền, tàu thủy | 我们 坐 船 去 吧 。 | Mình đi bằng thuyền nhé.
+高铁 | tàu cao tốc | 坐 高铁 只 要 两 个 小时 。 | Đi tàu cao tốc chỉ mất hai tiếng.
+汽车 | ô tô | 这 辆 汽车 是 新 的 。 | Chiếc ô tô này mới.
+自行车 | xe đạp | 我 骑 自行车 去 学校 。 | Tôi đạp xe đến trường.
+骑 | cưỡi, đi (xe đạp) | 你 会 骑 自行车 吗 ？ | Bạn biết đi xe đạp không?
+辆 | (lượng từ) chiếc (xe) | 门口 有 一 辆 出租车 。 | Ở cửa có một chiếc taxi.
+起飞 | cất cánh | 飞机 十 点 起飞 。 | Máy bay cất cánh lúc mười giờ.
+晚点 | trễ giờ (tàu, máy bay) | 火车 晚点 了 一 个 小时 。 | Tàu trễ một tiếng.
+护照 | hộ chiếu | 请 给 我 看 一下 护照 。 | Cho tôi xem hộ chiếu.
+检票 | soát vé | 请 大家 准备 检票 。 | Mời mọi người chuẩn bị soát vé.
+出发 | xuất phát | 我们 明天 早上 出发 。 | Sáng mai chúng ta xuất phát.
+离开 | rời khỏi | 他 八 点 离开 了 家 。 | Anh ấy rời nhà lúc tám giờ.
+经过 | đi qua; quá trình | 这 路 车 经过 图书馆 吗 ？ | Tuyến xe này có qua thư viện không?
+马路 | đường cái | 过 马路 要 小心 。 | Qua đường phải cẩn thận.
+迟到 | đến muộn | 对不起 ， 我 迟到 了 。 | Xin lỗi, tôi đến muộn.
+站2 | đứng | 别 站 着 ， 请 坐 。 | Đừng đứng thế, mời ngồi.
+接 | đón; nhận (điện thoại) | 我 去 机场 接 朋友 。 | Tôi ra sân bay đón bạn.
+用 | dùng | 我 可以 用 一下 你 的 手机 吗 ？ | Tôi dùng điện thoại của bạn chút được không?
+借 | mượn, cho mượn | 我 想 借 两 本 书 。 | Tôi muốn mượn hai quyển sách.
+还{huán} | trả lại | 我 明天 还 你 钱 。 | Mai tôi trả bạn tiền.
+急 | gấp, vội | 别 急 ， 慢慢 说 。 | Đừng vội, nói từ từ.
+着急 | sốt ruột, lo lắng | 别 着急 ， 还 有 时间 。 | Đừng sốt ruột, vẫn còn thời gian.
+小心 | cẩn thận | 路上 小心 ！ | Đi đường cẩn thận!
+安全 | an toàn | 这 条 路 晚上 不 安全 。 | Đường này buổi tối không an toàn.
+方便 | tiện lợi | 坐 地铁 很 方便 。 | Đi tàu điện rất tiện.
+公园 | công viên | 我们 去 公园 走走 吧 。 | Mình đi dạo công viên đi.
+# Con người và quan hệ
+阿姨 | cô, dì, bác gái | 阿姨 ， 您 好 ！ | Cháu chào cô ạ!
+叔叔 | chú | 叔叔 在 看 报纸 。 | Chú đang đọc báo.
+爱人 | vợ hoặc chồng | 这 是 我 爱人 。 | Đây là vợ/chồng tôi. | Không phải "người yêu" như tiếng Việt.
+夫妻 | vợ chồng | 他们 夫妻 都 是 老师 。 | Vợ chồng họ đều là giáo viên.
+姐妹 | chị em gái | 我们 姐妹 三 个 都 喜欢 画 画 。 | Ba chị em tôi đều thích vẽ.
+男人 | đàn ông | 那 个 男人 是 谁 ？ | Người đàn ông kia là ai?
+女人 | phụ nữ | 这个 女人 很 有名 。 | Người phụ nữ này rất nổi tiếng.
+男生 | nam sinh, con trai | 我们 班 男生 比 女生 多 。 | Lớp tôi nam nhiều hơn nữ.
+女生 | nữ sinh, con gái | 那 个 女生 唱 得 真 好 。 | Bạn nữ kia hát hay thật.
+大人 | người lớn | 大人 和 孩子 都 喜欢 这个 节目 。 | Người lớn và trẻ con đều thích chương trình này.
+客人 | khách | 家里{jiālǐ} 来 客人 了 。 | Nhà có khách đến.
+名人 | người nổi tiếng | 她 是 一 位 名人 。 | Cô ấy là một người nổi tiếng.
+别人 | người khác | 别 告诉 别人 。 | Đừng nói cho người khác.
+咱们 | chúng mình (gồm cả người nghe) | 咱们 一起 走 吧 。 | Chúng mình cùng đi đi.
+其他 | khác, còn lại | 其他 人 去 哪儿 了 ？ | Những người khác đi đâu rồi?
+画家 | họa sĩ | 他 想 当{dāng} 画家 。 | Anh ấy muốn làm họa sĩ.
+运动员 | vận động viên | 她 是 游泳 运动员 。 | Cô ấy là vận động viên bơi.
+员 | (hậu tố) người, nhân viên | 他 是 一 名 服务 员 。 | Anh ấy là nhân viên phục vụ.
+游客 | khách du lịch | 这里 每 天 有 很 多 游客 。 | Ở đây ngày nào cũng đông khách du lịch.
+结婚 | kết hôn | 他们 去年 结婚 了 。 | Họ kết hôn năm ngoái.
+见面 | gặp mặt | 我们 在 哪儿 见面 ？ | Mình gặp nhau ở đâu? | Không nói 见面你; phải nói 跟你见面.
+做客 | đến chơi nhà | 欢迎 来 我 家 做客 。 | Mời bạn đến nhà tôi chơi.
+关系 | quan hệ | 他们 的 关系 很 好 。 | Quan hệ của họ rất tốt.
+照顾 | chăm sóc | 妈妈 在 照顾 奶奶 。 | Mẹ đang chăm sóc bà.
+关心 | quan tâm | 老师 很 关心 我们 。 | Cô giáo rất quan tâm chúng tôi.
+# Cảm xúc và suy nghĩ
+开心 | vui vẻ | 今天 我 玩 得 很 开心 。 | Hôm nay tôi chơi rất vui.
+难过 | buồn | 听到{tīngdào} 这 件 事 ， 她 很 难过 。 | Nghe chuyện này cô ấy rất buồn.
+生气 | tức giận | 妈妈 生气 了 。 | Mẹ giận rồi.
+害怕 | sợ hãi | 妹妹 害怕 一个人{yígèrén} 睡觉 。 | Em gái sợ ngủ một mình.
+怕 | sợ | 我 不 怕 冷 。 | Tôi không sợ lạnh.
+担心 | lo lắng | 别 担心 ， 没事 的 。 | Đừng lo, không sao đâu.
+放心 | yên tâm | 你 放心 吧 ， 我 会 照顾 他 。 | Bạn yên tâm, tôi sẽ chăm sóc anh ấy.
+满意 | hài lòng | 我 对 这个 房间 很 满意 。 | Tôi rất hài lòng về căn phòng này.
+奇怪 | kỳ lạ | 真 奇怪 ， 门 怎么 开 着 ？ | Lạ thật, sao cửa lại mở?
+热情 | nhiệt tình | 这里 的 人 很 热情 。 | Người ở đây rất nhiệt tình.
+哭 | khóc | 孩子 为什么 哭 ？ | Sao đứa bé khóc?
+感到 | cảm thấy | 我 感到 很 高兴 。 | Tôi cảm thấy rất vui.
+感兴趣 | có hứng thú | 我 对 音乐 感兴趣 。 | Tôi có hứng thú với âm nhạc. | Mẫu: 对 + điều gì + 感兴趣.
+兴趣 | hứng thú, sở thích | 他 的 兴趣 很 多 。 | Anh ấy có nhiều sở thích.
+愿意 | sẵn lòng | 你 愿意 帮 我 吗 ？ | Bạn sẵn lòng giúp tôi không?
+相信 | tin tưởng | 我 相信 你 。 | Tôi tin bạn.
+喜爱 | yêu thích | 大家 都 喜爱 这 只 大熊猫 。 | Mọi người đều yêu thích con gấu trúc này.
+可爱 | đáng yêu | 这 只 小 猫 真 可爱 。 | Chú mèo con này đáng yêu thật.
+心里 | trong lòng | 她 心里 很 难过 。 | Trong lòng cô ấy rất buồn.
+注意 | chú ý | 请 注意 安全 。 | Xin chú ý an toàn.
+习惯 | quen; thói quen | 我 已经 习惯 了 这里 的 天气 。 | Tôi đã quen thời tiết ở đây.
+认为 | cho rằng | 我 认为 你 说 得 对 。 | Tôi cho rằng bạn nói đúng.
+以为 | tưởng rằng (nhầm) | 我 以为 他 是 中国 人 。 | Tôi cứ tưởng anh ấy là người Trung Quốc. | 以为 là tưởng nhầm, 认为 là cho rằng.
+同意 | đồng ý | 爸爸 不 同意 我 去 。 | Bố không đồng ý cho tôi đi.
+影响 | ảnh hưởng | 玩 手机 会 影响 学习 。 | Chơi điện thoại sẽ ảnh hưởng việc học.
+# Điện thoại và mạng
+耳机 | tai nghe | 我 的 耳机 丢 了 。 | Tôi làm mất tai nghe rồi.
+关机 | tắt máy | 他 的 手机 关机 了 。 | Điện thoại anh ấy tắt máy rồi.
+开机 | bật máy | 我 一 开机 就 看到{kàndào} 你 的 电话 。 | Vừa bật máy tôi thấy cuộc gọi của bạn.
+网站 | trang web | 这个 网站 很 有用 。 | Trang web này rất hữu ích.
+邮件 | thư điện tử | 我 给 你 发 了 邮件 。 | Tôi gửi email cho bạn rồi.
+邮箱 | hòm thư, email | 你 的 邮箱 是 什么 ？ | Địa chỉ email của bạn là gì?
+信 | thư; tin | 我 收到 了 一 封 信 。 | Tôi nhận được một bức thư.
+号码 | số (điện thoại...) | 请 写 一下 你 的 电话 号码 。 | Viết số điện thoại của bạn giúp tôi.
+电 | điện | 手机 快 没 电 了 。 | Điện thoại sắp hết pin rồi.
+电子书 | sách điện tử | 我 喜欢 看 电子书 。 | Tôi thích đọc sách điện tử.
+相机 | máy ảnh | 这个 相机 是 爸爸 送 的 。 | Máy ảnh này bố tặng.
+拍照 | chụp ảnh | 请 帮 我们 拍照 。 | Nhờ bạn chụp ảnh giúp chúng tôi.
+照相 | chụp ảnh | 这里 不 可以 照相 。 | Ở đây không được chụp ảnh.
+照 | chụp; chiếu, soi | 我们 一起 照 一 张 吧 。 | Mình chụp chung một tấm đi.
+新闻 | tin tức | 爸爸 每 天 看 新闻 。 | Ngày nào bố cũng xem tin tức.
+关注 | theo dõi, quan tâm | 很 多 人 关注 这 件 事 。 | Nhiều người quan tâm chuyện này.
+发 | gửi, phát | 照片 我 发 给 你 了 。 | Tôi gửi ảnh cho bạn rồi.
+收 | nhận, thu | 你 收 一下 外卖 。 | Bạn nhận đồ ăn giúp nhé.
+收到 | nhận được | 你 收到 我 的 邮件 了 吗 ？ | Bạn nhận được email của tôi chưa?
+得到 | đạt được, có được | 他 得到 了 大家 的 帮助 。 | Anh ấy được mọi người giúp đỡ.
+查 | tra, kiểm tra | 你 上网 查 一下 。 | Bạn lên mạng tra xem.
+选 | chọn | 你 选 哪个 ？ | Bạn chọn cái nào?
+选择 | lựa chọn | 这 是 我 自己 的 选择 。 | Đây là lựa chọn của chính tôi.
+聊 | trò chuyện | 我们 聊 了 很 久 。 | Chúng tôi nói chuyện rất lâu.
+聊天儿 | tán gẫu | 她 喜欢 跟 朋友 聊天儿 。 | Cô ấy thích tán gẫu với bạn.

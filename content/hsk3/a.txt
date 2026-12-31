@@ -1,0 +1,182 @@
+# Nhà cửa và khu phố
+房子 | ngôi nhà, căn nhà | 这个 房子 又 大 又 便宜 。 | Căn nhà này vừa rộng vừa rẻ.
+屋子 | căn phòng, gian nhà | 屋子 里 太 热 了 。 | Trong phòng nóng quá.
+小区 | khu dân cư | 我们 小区 很 安静 。 | Khu nhà tôi rất yên tĩnh.
+邻居 | hàng xóm | 邻居 对 我 很 热情 。 | Hàng xóm rất nhiệt tình với tôi.
+楼梯 | cầu thang | 楼梯 在 右边 。 | Cầu thang ở bên phải.
+电梯 | thang máy | 我们 坐 电梯 上去 吧 。 | Mình đi thang máy lên đi.
+层 | (lượng từ) tầng | 他 住 在 第 六 层 。 | Anh ấy ở tầng sáu.
+空调 | điều hòa | 天气 太 热 ， 开 空调 吧 。 | Trời nóng quá, bật điều hòa đi.
+冰箱 | tủ lạnh | 冰箱 里 有 水果 和 牛奶 。 | Trong tủ lạnh có hoa quả và sữa.
+洗衣机 | máy giặt | 洗衣机 坏 了 。 | Máy giặt hỏng rồi.
+沙发 | ghế sofa | 猫 在 沙发 上 睡觉 。 | Mèo ngủ trên ghế sofa.
+灯 | đèn | 睡觉 前 要 关 灯 。 | Trước khi ngủ phải tắt đèn.
+花园 | vườn hoa | 奶奶 每 天 去 花园 走走 。 | Ngày nào bà cũng ra vườn hoa đi dạo.
+草 | cỏ | 牛 和 羊 都 吃 草 。 | Bò và cừu đều ăn cỏ.
+草地 | bãi cỏ | 孩子 们 在 草地 上 跑 。 | Bọn trẻ chạy trên bãi cỏ.
+树 | cây | 学校 里 有 很 多 树 。 | Trong trường có rất nhiều cây.
+路边 | ven đường | 路边 有 一 家 小 饭馆 。 | Ven đường có một quán ăn nhỏ.
+路口 | ngã tư, giao lộ | 到 前面 的 路口 往 左 走 。 | Đến ngã tư phía trước thì rẽ trái.
+街 | phố | 这 条 街 上 有 很 多 商店 。 | Trên phố này có nhiều cửa hàng.
+红绿灯 | đèn giao thông | 过 了 红绿灯 就 到 了 。 | Qua đèn giao thông là đến.
+附近 | gần đây, lân cận | 附近 有 药店 吗 ？ | Gần đây có hiệu thuốc không?
+搬 | chuyển, khiêng | 请 帮 我 搬 一下 桌子 。 | Giúp tôi khiêng cái bàn với.
+搬家 | chuyển nhà | 他们 下 个 月 搬家 。 | Tháng sau họ chuyển nhà.
+环境 | môi trường | 这里 的 环境 很 好 。 | Môi trường ở đây rất tốt.
+安静 | yên tĩnh | 请 安静 一点儿 。 | Xin giữ yên lặng một chút.
+# Trước, sau và bao lâu
+以前 | trước đây | 我 以前 住 在 北京 。 | Trước đây tôi sống ở Bắc Kinh.
+以后 | sau này, sau khi | 下课 以后 我们 去 吃 饭 。 | Sau khi tan học mình đi ăn cơm.
+刚 | vừa mới | 我 刚 到 家 。 | Tôi vừa về đến nhà.
+刚才 | vừa nãy | 刚才 谁 给 你 打电话 ？ | Vừa nãy ai gọi cho bạn?
+刚刚 | vừa mới xong | 飞机 刚刚 起飞 。 | Máy bay vừa mới cất cánh.
+前天 | hôm kia | 前天 是 我 的 生日 。 | Hôm kia là sinh nhật tôi.
+前年 | năm kia | 我 前年 开始 学 汉语 。 | Tôi bắt đầu học tiếng Hán năm kia.
+后天 | ngày kia | 后天 我们 有 考试 。 | Ngày kia chúng tôi có bài thi.
+后年 | năm sau nữa | 他 后年 去 中国 留学 。 | Năm sau nữa anh ấy đi du học Trung Quốc.
+周末 | cuối tuần | 周末 你 打算 做 什么 ？ | Cuối tuần bạn định làm gì?
+平时 | bình thường, ngày thường | 我 平时 六 点 起床 。 | Bình thường tôi dậy lúc sáu giờ.
+最近 | gần đây (thời gian) | 你 最近 忙 吗 ？ | Dạo này bạn bận không?
+最后 | cuối cùng | 最后 一 个 题 最 难 。 | Câu cuối cùng khó nhất.
+后来 | về sau | 后来 他们 结婚 了 。 | Về sau họ kết hôn.
+然后 | sau đó | 我们 先 吃 饭 ， 然后 看 电影 。 | Mình ăn cơm trước, sau đó xem phim.
+先 | trước tiên | 你 先 走 吧 。 | Bạn đi trước đi.
+马上 | ngay lập tức | 等 一下 ， 我 马上 来 。 | Đợi chút, tôi đến ngay.
+一直 | luôn, suốt | 雨 一直 下 到 晚上 。 | Mưa suốt đến tối.
+总是 | luôn luôn | 他 总是 很 忙 。 | Anh ấy lúc nào cũng bận.
+总 | luôn, cứ | 别 总 看 手机 。 | Đừng suốt ngày xem điện thoại.
+常 | hay, thường | 我 不 常 喝 咖啡 。 | Tôi không hay uống cà phê.
+常常 | thường xuyên | 他 常常 帮助 别人 。 | Anh ấy thường giúp người khác.
+半天 | nửa ngày; rất lâu | 我 等 了 他 半天 。 | Tôi đợi anh ấy cả buổi.
+好久 | rất lâu | 好久 不 见 ！ | Lâu quá không gặp!
+久 | lâu | 你 等 了 多 久 ？ | Bạn đợi bao lâu rồi?
+# Bốn mùa và thiên nhiên
+春天 | mùa xuân | 春天 来 了 ， 花 都 开 了 。 | Mùa xuân đến, hoa nở cả rồi.
+夏天 | mùa hè | 夏天 我 喜欢 去 游泳 。 | Mùa hè tôi thích đi bơi.
+秋天 | mùa thu | 北京 的 秋天 最 漂亮 。 | Mùa thu Bắc Kinh đẹp nhất.
+冬天 | mùa đông | 这里 的 冬天 常 下 雪 。 | Mùa đông ở đây hay có tuyết.
+四季 | bốn mùa | 这里 一 年 四季 都 有 花 。 | Ở đây quanh năm bốn mùa đều có hoa.
+季 | mùa, quý | 一 年 有 四 季 。 | Một năm có bốn mùa.
+季节 | mùa | 你 最 喜欢 哪个 季节 ？ | Bạn thích mùa nào nhất?
+太阳 | mặt trời | 太阳 出来 了 。 | Mặt trời lên rồi.
+月亮 | mặt trăng | 今晚{jīnwǎn} 的 月亮 真 大 。 | Trăng tối nay to thật.
+风 | gió | 今天 的 风 很 大 。 | Hôm nay gió to.
+刮 | thổi (gió) | 外面 刮 大 风 了 。 | Bên ngoài gió thổi mạnh rồi.
+冰 | băng, đá lạnh | 可乐{kělè} 里 要 冰 吗 ？ | Coca có cho đá không?
+凉快 | mát mẻ | 下 了 雨 以后 很 凉快 。 | Mưa xong rất mát.
+山 | núi | 周末 我们 去 爬 山 吧 。 | Cuối tuần mình đi leo núi đi.
+河 | sông | 这 条 河 很 长 。 | Con sông này rất dài.
+海 | biển | 我 家 离 海 很 近 。 | Nhà tôi gần biển.
+动物 | động vật | 你 最 喜欢 什么 动物 ？ | Bạn thích con vật nào nhất?
+动物园 | sở thú | 星期天 我们 去 动物园 。 | Chủ nhật mình đi sở thú.
+大熊猫 | gấu trúc lớn | 大熊猫 又 大 又 可爱 。 | Gấu trúc vừa to vừa đáng yêu.
+马 | con ngựa | 他 会 骑 马 。 | Anh ấy biết cưỡi ngựa.
+牛 | con bò | 草地 上 有 三 只 牛 。 | Trên bãi cỏ có ba con bò.
+羊 | con cừu, con dê | 小 羊 在 吃 草 。 | Cừu con đang ăn cỏ.
+鸡 | con gà | 奶奶 家 有 十 只 鸡 。 | Nhà bà có mười con gà.
+开花 | nở hoa | 这 种 树 春天 开花 。 | Loại cây này nở hoa vào mùa xuân.
+毛 | lông; hào (0,1 tệ) | 这 只 猫 的 毛 很 长 。 | Lông con mèo này rất dài.
+# Đông tây nam bắc
+东 | đông | 太阳 从 东 边 出来 。 | Mặt trời mọc từ phía đông.
+西 | tây | 往 西 走 两百 米 。 | Đi về phía tây hai trăm mét.
+南 | nam | 我 的 房间 在 南 边 。 | Phòng tôi ở phía nam.
+北 | bắc | 学校 的 北 边 有 一 条 河 。 | Phía bắc trường có một con sông.
+东北 | đông bắc | 他 是 东北 人 。 | Anh ấy là người vùng Đông Bắc.
+东南 | đông nam | 公园 在 城市 的 东南 。 | Công viên ở phía đông nam thành phố.
+西北 | tây bắc | 西北 的 冬天 很 冷 。 | Mùa đông vùng Tây Bắc rất lạnh.
+西南 | tây nam | 我 想 去 西南 旅游 。 | Tôi muốn đi du lịch vùng Tây Nam.
+东方 | phương Đông | 他 对 东方 文化 感兴趣 。 | Anh ấy quan tâm văn hóa phương Đông.
+西方 | phương Tây | 西方 人 过 什么 节 ？ | Người phương Tây có lễ gì?
+南方 | miền Nam | 南方 的 夏天 很 热 。 | Mùa hè miền Nam rất nóng.
+北方 | miền Bắc | 北方 人 爱 吃 面条儿 。 | Người miền Bắc thích ăn mì.
+方向 | phương hướng | 你 走 错 方向 了 。 | Bạn đi sai hướng rồi.
+地图 | bản đồ | 我 在 手机 上 看 地图 。 | Tôi xem bản đồ trên điện thoại.
+地方 | nơi, chỗ | 你 想 去 什么 地方 ？ | Bạn muốn đi nơi nào?
+地点 | địa điểm | 见面 的 地点 在 哪儿 ？ | Địa điểm gặp mặt ở đâu?
+中间 | ở giữa | 她 坐 在 我们 中间 。 | Cô ấy ngồi giữa chúng tôi.
+中 | trong, giữa | 我 家 中 有 很 多 书 。 | Trong nhà tôi có nhiều sách.
+身边 | bên cạnh (mình) | 我 身边 没有 带 钱 。 | Tôi không mang tiền theo người.
+面前 | trước mặt | 她 站 在 我 面前 。 | Cô ấy đứng trước mặt tôi.
+到处 | khắp nơi | 街 上 到处 都 是 人 。 | Trên phố chỗ nào cũng có người.
+外地 | nơi khác, tỉnh khác | 他 在 外地 工作 。 | Anh ấy làm việc ở tỉnh khác.
+城市 | thành phố | 上海 是 一 个 大 城市 。 | Thượng Hải là một thành phố lớn.
+市 | thành phố (đơn vị) | 北京 市 有 很 多 大学 。 | Thành phố Bắc Kinh có nhiều đại học.
+国家 | đất nước, quốc gia | 你 去 过 哪些 国家 ？ | Bạn từng đến những nước nào?
+# Bàn ăn
+菜单 | thực đơn | 请 给 我 看看 菜单 。 | Cho tôi xem thực đơn với.
+饮料 | đồ uống | 你 想 喝 什么 饮料 ？ | Bạn muốn uống đồ uống gì?
+啤酒 | bia | 我 要 两 瓶{píng} 啤酒 。 | Cho tôi hai chai bia.
+酒 | rượu | 开车 不 能 喝 酒 。 | Lái xe không được uống rượu.
+矿泉水 | nước khoáng | 我 去 买 矿泉水 。 | Tôi đi mua nước khoáng.
+糖 | đường; kẹo | 咖啡 里 不要 放 糖 。 | Đừng cho đường vào cà phê.
+蛋糕 | bánh ngọt | 妈妈 做 的 蛋糕 很 甜 。 | Bánh mẹ làm rất ngọt.
+冰激凌 | kem | 夏天 我 每 天 吃 冰激凌 。 | Mùa hè ngày nào tôi cũng ăn kem.
+西瓜 | dưa hấu | 这个 西瓜 有 五 公斤 。 | Quả dưa hấu này nặng năm cân.
+香蕉 | chuối | 香蕉 多少 钱 一 斤 ？ | Chuối bao nhiêu tiền nửa cân?
+方便面 | mì ăn liền | 别 总 吃 方便面 。 | Đừng ăn mì gói suốt.
+外卖 | đồ ăn đặt về | 今天 我们 点 外卖 吧 。 | Hôm nay mình đặt đồ ăn đi.
+碗 | cái bát | 我 吃 了 两 碗 米饭 。 | Tôi ăn hai bát cơm.
+盘子 | cái đĩa | 盘子 里 有 饺子 。 | Trong đĩa có sủi cảo.
+筷子 | đũa | 你 会 用 筷子 吗 ？ | Bạn biết dùng đũa không?
+勺子 | cái thìa | 请 给 我 一 个 勺子 。 | Cho tôi một cái thìa.
+瓶子 | cái chai | 瓶子 里 没有 水 了 。 | Trong chai hết nước rồi.
+饱 | no | 我 吃 饱 了 。 | Tôi ăn no rồi.
+饿 | đói | 我 饿 了 ， 有 吃 的 吗 ？ | Tôi đói rồi, có gì ăn không?
+渴 | khát | 我 很 渴 ， 想 喝 水 。 | Tôi khát, muốn uống nước.
+甜 | ngọt | 这个 西瓜 真 甜 。 | Quả dưa hấu này ngọt thật.
+新鲜 | tươi | 这些 水果 很 新鲜 。 | Những hoa quả này rất tươi.
+尝 | nếm thử | 你 尝尝 这个 菜 。 | Bạn nếm thử món này đi.
+请客 | mời khách, khao | 今天 我 请客 。 | Hôm nay tôi mời.
+宾馆 | khách sạn, nhà nghỉ | 我们 住 在 学校 的 宾馆 。 | Chúng tôi ở nhà khách của trường.
+# Cơ thể và sức khỏe
+脸 | mặt | 快 去 洗 脸 。 | Mau đi rửa mặt.
+嘴 | miệng | 请 把 嘴 打开 。 | Hãy mở miệng ra.
+牙 | răng | 我 牙 疼 。 | Tôi đau răng.
+耳朵 | tai | 她 的 耳朵 冷 得 很 红{hóng} 。 | Tai cô ấy lạnh đến đỏ ửng.
+头发 | tóc | 她 的 头发 又 黑{hēi} 又 长 。 | Tóc cô ấy vừa đen vừa dài.
+脚 | bàn chân | 走 了 一 天 ， 脚 很 疼 。 | Đi bộ cả ngày, đau chân quá.
+腿 | chân | 他 的 腿 很 长 。 | Chân anh ấy rất dài.
+牙刷 | bàn chải đánh răng | 我 忘 了 带 牙刷 。 | Tôi quên mang bàn chải.
+刷 | đánh, chà; quẹt (thẻ) | 睡觉 前 要 刷 牙 。 | Trước khi ngủ phải đánh răng.
+洗澡 | tắm | 我 先 去 洗澡 。 | Tôi đi tắm trước.
+感冒 | cảm cúm | 天气 冷 ， 小心 感冒 。 | Trời lạnh, cẩn thận kẻo cảm.
+发烧 | sốt | 孩子 发烧 了 ， 三十九 度{dù} 。 | Con sốt rồi, ba mươi chín độ.
+住院 | nằm viện | 爷爷 住院 了 。 | Ông nằm viện rồi.
+出院 | xuất viện | 他 明天 可以 出院 。 | Mai anh ấy có thể xuất viện.
+病人 | bệnh nhân | 医生 在 看 病人 。 | Bác sĩ đang khám bệnh nhân.
+检查 | kiểm tra, khám | 你 应该 去 检查 身体 。 | Bạn nên đi khám sức khỏe.
+健康 | khỏe mạnh | 希望 你 身体 健康 。 | Chúc bạn mạnh khỏe.
+锻炼 | rèn luyện | 爸爸 每 天 锻炼 身体 。 | Ngày nào bố cũng tập thể dục.
+身高 | chiều cao | 你 的 身高 是 多少 ？ | Chiều cao của bạn là bao nhiêu?
+胖 | béo | 我 最近 胖 了 。 | Dạo này tôi béo lên.
+瘦 | gầy | 你 比 以前 瘦 了 。 | Bạn gầy hơn trước.
+矮 | thấp, lùn | 弟弟 比 我 矮 。 | Em trai thấp hơn tôi.
+年轻 | trẻ | 你 妈妈 真 年轻 ！ | Mẹ bạn trẻ thật!
+老 | già; cũ | 爷爷 老 了 ， 走 得 很 慢 。 | Ông già rồi, đi rất chậm.
+老人 | người già | 公园 里 有 很 多 老人 。 | Trong công viên có nhiều người già.
+# Quần áo và đồ dùng
+衬衫 | áo sơ mi | 他 穿 着 白色 的 衬衫 。 | Anh ấy mặc sơ mi trắng.
+上衣 | áo (mặc trên) | 这 件 上衣 太 小 了 。 | Cái áo này nhỏ quá.
+大衣 | áo khoác dài | 外面 冷 ， 穿 上 大衣 吧 。 | Ngoài lạnh, mặc áo khoác vào.
+裙子 | váy | 姐姐 买 了 一 条 红色 的 裙子 。 | Chị mua một cái váy đỏ.
+短裤 | quần soóc | 夏天 我 喜欢 穿 短裤 。 | Mùa hè tôi thích mặc quần soóc.
+鞋 | giày | 这 双 鞋 很 舒服 。 | Đôi giày này rất êm.
+雨衣 | áo mưa | 下雨 了 ， 快 穿 雨衣 。 | Mưa rồi, mặc áo mưa nhanh lên.
+伞 | cái ô | 别 忘 了 带 伞 。 | Đừng quên mang ô.
+箱子 | cái hòm, vali | 这个 箱子 是 谁 的 ？ | Cái vali này của ai?
+行李 | hành lý | 你 的 行李 多 吗 ？ | Hành lý của bạn nhiều không?
+双 | (lượng từ) đôi | 我 买 了 一 双 鞋 。 | Tôi đã mua một đôi giày.
+信用卡 | thẻ tín dụng | 这儿 可以 用 信用卡 吗 ？ | Ở đây dùng thẻ tín dụng được không?
+银行卡 | thẻ ngân hàng | 我 的 银行卡 丢 了 。 | Tôi mất thẻ ngân hàng rồi.
+卡 | thẻ | 请 刷 卡 。 | Mời quẹt thẻ.
+银行 | ngân hàng | 银行 几 点 开门{kāimén} ？ | Mấy giờ ngân hàng mở cửa?
+换 | đổi, thay | 我 想 换 一 件 大 的 。 | Tôi muốn đổi cái to hơn.
+旧 | cũ | 这 是 一 本 旧 书 。 | Đây là một quyển sách cũ.
+短 | ngắn | 这 条 裙子 太 短 了 。 | Cái váy này ngắn quá.
+脏 | bẩn | 你 的 手 很 脏 ， 去 洗洗 。 | Tay bạn bẩn lắm, đi rửa đi.
+干净 | sạch sẽ | 房间 打扫 得 很 干净 。 | Phòng quét dọn rất sạch.
+蓝 | xanh dương | 今天 天 很 蓝 。 | Hôm nay trời rất xanh.
+黄色 | màu vàng | 我 喜欢 黄色 的 花 。 | Tôi thích hoa màu vàng.
+礼物 | quà | 这 是 送 给 你 的 礼物 。 | Đây là quà tặng bạn.
+照片 | bức ảnh | 这 张 照片 是 谁 拍{pāi} 的 ？ | Bức ảnh này ai chụp?
+张 | (lượng từ) tờ, tấm, cái (bàn) | 房间 里 有 一 张 床 。 | Trong phòng có một cái giường.

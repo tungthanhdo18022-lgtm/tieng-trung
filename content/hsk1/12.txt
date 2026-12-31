@@ -1,0 +1,66 @@
+# A lô, bạn đang làm gì? | 喂，你在做什么？ | Điện thoại và việc đang diễn ra
+goal: Gọi điện và hỏi thăm ai đó có ở nhà không
+goal: Nói việc đang diễn ra với 在 / 正在…呢
+goal: Xin phép với 可以, nói khả năng với 能
+[words]
+打电话 | gọi điện thoại | 我 在 打电话 。 | Tôi đang gọi điện.
+电话 | điện thoại | 你 的 电话 是 多少 ？ | Số điện thoại của bạn là bao nhiêu?
+手机 | điện thoại di động | 我 的 手机 在 哪儿 ？ | Điện thoại của tôi đâu? | 手 là tay, 机 là máy: cái máy cầm tay.
+喂1 | a lô | 喂 ， 你 是 李月 吗 ？ | A lô, bạn là Lý Nguyệt à? | Khi nghe điện thoại thường đọc thành wéi (thanh 2).
+电脑 | máy tính | 这个 电脑 太 贵 了 。 | Cái máy tính này đắt quá. | 电 là điện, 脑 là não: "bộ não điện".
+电视 | ti vi | 爸爸 在 看 电视 。 | Bố đang xem ti vi.
+电影 | phim | 昨天 的 电影 很 好看 。 | Phim hôm qua rất hay.
+看 | xem, nhìn, đọc | 你 喜欢 看 什么 书 ？ | Bạn thích đọc sách gì? | Bàn tay 手 che trên mắt 目 để nhìn xa.
+听 | nghe | 请 听 老师 说 。 | Hãy nghe thầy cô nói.
+说话 | nói chuyện | 上课 不要 说话 。 | Trong giờ học đừng nói chuyện.
+找 | tìm | 你 找 谁 ？ | Bạn tìm ai?
+正在 | đang | 他 正在 睡觉 。 | Anh ấy đang ngủ.
+做 | làm | 你 在 做 什么 ？ | Bạn đang làm gì?
+做饭 | nấu cơm | 我 不 会 做饭 。 | Tôi không biết nấu cơm.
+请 | mời, xin hãy | 请 坐 ！ | Mời ngồi!
+事 | việc, chuyện | 我 今天 有 事 。 | Hôm nay tôi có việc.
+知道 | biết (thông tin) | 我 不 知道 他 住 在 哪儿 。 | Tôi không biết anh ấy sống ở đâu.
+再 | lại, nữa | 请 再 说 一下 。 | Xin nói lại lần nữa.
+可以 | có thể, được phép | 我 可以 坐 这儿 吗 ？ | Tôi ngồi đây được không?
+能 | có thể (đủ khả năng, điều kiện) | 你 明天 能 来 吗 ？ | Mai bạn đến được không?
+[dialogue] Cuộc gọi buổi tối
+M | 喂 ， 请问 李月 在 吗 ？ | A lô, cho hỏi Lý Nguyệt có nhà không ạ?
+L | 我 是 李月 。 阿明 ， 有 什么 事 ？ | Mình là Nguyệt đây. Minh à, có việc gì thế?
+M | 你 正在 做 什么 呢 ？ | Bạn đang làm gì thế?
+L | 我 在 看 电视 呢 。 你 呢 ？ | Mình đang xem ti vi. Còn bạn?
+M | 我 在 写 汉字 。 有 一 个 字 我 不 会 读 。 | Mình đang viết chữ Hán. Có một chữ mình không biết đọc.
+L | 什么 字 ？ 你 能 说 一下 吗 ？ | Chữ gì? Bạn tả thử được không?
+M | 我 不 知道 怎么 说 。 明天 我 可以 去 找 你 吗 ？ | Mình không biết nói thế nào. Mai mình đến tìm bạn được không?
+L | 可以 ， 明天 见 ！ | Được, mai gặp!
+[questions]
+Lý Nguyệt đang làm gì? | Xem ti vi | Viết chữ Hán | Nấu cơm
+Vì sao Minh gọi điện? | Có một chữ không biết đọc | Rủ đi xem phim | Hỏi số điện thoại
+[grammar]
+## Việc đang diễn ra | 在 / 正在 + động từ (+ 呢)
+Có thể dùng một mình 在, 正在 hoặc 呢, hoặc kết hợp với nhau. 正在 nhấn mạnh "đúng lúc này".
++ 她 正在 打电话 呢 。 | Cô ấy đang gọi điện.
++ 我 在 吃 饭 。 | Tôi đang ăn cơm.
+! 我 正在 看 了 电视 。 > 我 正在 看 电视 。 > Việc đang diễn ra không đi với 了.
+## Được phép và đủ điều kiện | 可以 ↔ 能 ↔ 会
+会: biết nhờ học. 能: có đủ khả năng, điều kiện. 可以: được phép, xin phép.
++ 我 可以 问 一 个 问题 吗 ？ | Tôi hỏi một câu được không?
++ 她 生病 了 ， 不 能 来 上课 。 | Cô ấy ốm rồi, không đến lớp được.
+! 我 会 坐 这儿 吗 ？ > 我 可以 坐 这儿 吗 ？ > Xin phép dùng 可以.
+## Làm thử, làm một chút | động từ + 一下
+Thêm 一下 cho câu nhờ vả nhẹ nhàng hơn.
++ 请 看 一下 。 | Xin xem qua một chút.
++ 你 来 一下 。 | Bạn lại đây một chút.
+[quiz]
+他 ___ 睡觉 呢 。 | 正在 ; 可以 ; 知道 | Anh ấy đang ngủ. | Việc đang diễn ra dùng 正在…呢.
+我 ___ 坐 这儿 吗 ？ | 可以 ; 会 ; 正在 | Tôi ngồi đây được không? | Xin phép dùng 可以.
+我 不 ___ 他 是 谁 。 | 知道 ; 可以 ; 找 | Tôi không biết anh ấy là ai. | Biết thông tin là 知道.
+喂 ， 请问 您 ___ 谁 ？ | 找 ; 看 ; 做 | A lô, cho hỏi anh/chị tìm ai? | Hỏi trên điện thoại: 您找谁？
+请 ___ 说 一下 。 | 再 ; 也 ; 太 | Xin nói lại lần nữa. | 再 là "lại, nữa" cho việc sắp làm.
+[chars]
+电 | Tia chớp từ đám mây đánh xuống: điện.
+打 | 扌(tay) + 丁 (cái đinh): dùng tay đóng đinh, đánh.
+话 | 讠(lời) + 舌 (lưỡi): lời nói ra từ đầu lưỡi.
+看 | 手 (tay) che trên 目 (mắt) để nhìn cho rõ.
+可 | 丁 + 口 (miệng): miệng nói "được".
+以 | Người 人 đứng bên phải làm theo cách có sẵn.
+[note] Đọc số điện thoại từng số một. Số 1 thường đọc là yāo để khỏi lẫn với 7 (qī). Ví dụ 110 đọc là yāo yāo líng.
