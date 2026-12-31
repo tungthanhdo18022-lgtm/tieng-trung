@@ -114,14 +114,16 @@ export function score(M, x, syls) {
 }
 /** Đường cao độ (nửa cung so với giọng trung bình của người nói), mỗi khung 10 ms, 0 = không có thanh */
 export function pitch(x) {
-  const N = 640, maxL = 266, minL = 32, T = Math.floor((x.length - N - maxL) / 160); if (T < 3) return { f0: new Float32Array(0), st: [] };
+  const N = 400, maxL = 266, minL = 32, T = Math.floor((x.length - N - maxL) / 160); if (T < 3) return { f0: new Float32Array(0), st: [] };
   const f0 = new Float32Array(T); let mx = 0; const en = new Float32Array(T);
   for (let t = 0; t < T; t++) { let e = 0; for (let i = 0; i < N; i++) e += x[t * 160 + i] ** 2; en[t] = e; mx = Math.max(mx, e); }
   for (let t = 0; t < T; t++) {
     if (en[t] < mx * 0.004) continue; const s = t * 160, d = new Float32Array(maxL + 1); let run = 0, best = 0;
     for (let L = 1; L <= maxL; L++) { let v = 0; for (let i = 0; i < N; i += 2) { const q = x[s + i] - x[s + i + L]; v += q * q; } run += v; d[L] = run ? (v * L) / run : 1; }
     for (let L = minL; L <= maxL; L++) if (d[L] < 0.17) { while (L + 1 <= maxL && d[L + 1] < d[L]) L++; best = L; break; }
-    if (!best) { let m = 1; for (let L = minL; L <= maxL; L++) if (d[L] < m) { m = d[L]; best = L; } if (m > 0.35) best = 0; }
+    if (!best) { let m = 1; for (let L = minL; L <= maxL; L++) if (d[L] < m) { m = d[L]; best = L; } if (m > 0.3) best = 0; }
+    // giọng đổi cao độ nhanh (thanh 4) làm sóng kém tuần hoàn: bám theo khung trước nếu còn đủ to
+    if (!best && t && f0[t - 1] && en[t] > mx * 0.02) { const pl = SR / f0[t - 1]; let m = 0.66; for (let L = Math.max(minL, Math.round(pl * 0.88)); L <= Math.min(maxL, Math.round(pl * 1.22)); L++) if (d[L] < m) { m = d[L]; best = L; } }
     if (best) { const a = d[best - 1] ?? d[best], b = d[best], c = d[best + 1] ?? b, sh = a - 2 * b + c ? (a - c) / (2 * (a - 2 * b + c)) : 0; f0[t] = SR / (best + Math.max(-1, Math.min(1, sh))); }
   }
   // lọc trung vị, bỏ nhảy quãng tám
