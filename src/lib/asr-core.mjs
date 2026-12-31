@@ -91,7 +91,9 @@ export function align(m, y) {
 }
 const ph = (s) => (s.i ? [PI[s.i], PI['F' + s.f]] : [PI['F' + s.f]]);
 // Tham số hiệu chỉnh, đo trên giọng người thật không dùng khi huấn luyện (xem tests/asr.test.mjs)
-export const CAL = { i: { m: 1.0, k: 0.75 }, f: { m: 1.0, k: 0.75 }, t: { m: 0.8, k: 0.8 } };
+export const CAL = { i: { m: 5.12, k: 0.334 }, f: { m: 4.74, k: 0.317 }, n: { m: 4.47, k: 0.228 }, t: { m: 3.47, k: 0.401 } };
+/** hai vần chỉ khác nhau đuôi n / ng: tai máy còn yếu nên có mức hiệu chỉnh riêng */
+export const twin = (a, b) => a !== b && (a + 'g' === b || b + 'g' === a);
 const conf = (d, c) => Math.round(100 / (1 + Math.exp(-(d + c.m) * c.k * 1.6)));
 /** Chấm một câu. syls: ['ni2','hao3'] (thanh đã biến điệu). */
 export function score(M, x, syls) {
@@ -101,13 +103,13 @@ export function score(M, x, syls) {
   const out = []; let pos = 0;
   S.forEach((s, j) => {
     const rep = (arr) => { const y = []; P.forEach((p, k) => y.push(...(k === j ? arr : p))); return ctcLL(o.p, y); };
-    const fi = PI['F' + s.f]; let bi = { v: -Infinity, id: '' }, bf = { v: -Infinity, id: '' }, bt = { v: -Infinity, id: 0 };
+    const fi = PI['F' + s.f]; let bi = { v: -Infinity, id: '' }, bf = { v: -Infinity, id: '' }, bn = { v: -Infinity, id: '' }, bt = { v: -Infinity, id: 0 };
     for (const i of ['', ...INI]) if (i !== s.i) { const v = rep(i ? [PI[i], fi] : [fi]); if (v > bi.v) bi = { v, id: i }; }
-    for (const f of FIN) if (f !== s.f && f !== 'ueng') { const v = rep(s.i ? [PI[s.i], PI['F' + f]] : [PI['F' + f]]); if (v > bf.v) bf = { v, id: f }; }
+    for (const f of FIN) if (f !== s.f && f !== 'ueng') { const v = rep(s.i ? [PI[s.i], PI['F' + f]] : [PI['F' + f]]); if (twin(f, s.f)) bn = { v, id: f }; else if (v > bf.v) bf = { v, id: f }; }
     for (let t = 1; t <= 5; t++) if (t !== s.t) { const y = [...T]; y[j] = t; const v = ctcLL(o.t, y) - (t === 5 ? 1 : 0); if (v > bt.v) bt = { v, id: t }; }
-    const di = L0 - bi.v, df = s.er ? Math.max(1, L0 - bf.v) : L0 - bf.v, dt = s.t === 5 ? Math.max(t0 - bt.v, -0.5) : t0 - bt.v;
-    const si = s.i ? conf(di, CAL.i) : 100, sf = conf(df, CAL.f), st = conf(dt, CAL.t); const n = P[j].length, a = al[pos][0], b = al[pos + n - 1][1]; pos += n;
-    out.push({ syl: syls[j], ...s, si, sf, st, hi: bi.id, hf: bf.id, ht: bt.id, di, df, dt, from: a * 0.02, to: (b + 1) * 0.02, score: Math.round(s.i ? si * 0.3 + sf * 0.33 + st * 0.37 : sf * 0.5 + st * 0.5) });
+    const di = L0 - bi.v, df = s.er ? Math.max(1, L0 - bf.v) : L0 - bf.v, dn = s.er || !bn.id ? 99 : L0 - bn.v, dt = s.t === 5 ? Math.max(t0 - bt.v, -0.5) : t0 - bt.v;
+    const si = s.i ? conf(di, CAL.i) : 100, sv = conf(df, CAL.f), sn = conf(dn, CAL.n), sf = Math.min(sv, sn), st = conf(dt, CAL.t); const n = P[j].length, a = al[pos][0], b = al[pos + n - 1][1]; pos += n;
+    out.push({ syl: syls[j], ...s, si, sf, st, hi: bi.id, hf: sn < sv ? bn.id : bf.id, ht: bt.id, di, df, dn, dt, from: a * 0.02, to: (b + 1) * 0.02, score: Math.round(s.i ? si * 0.3 + sf * 0.33 + st * 0.37 : sf * 0.5 + st * 0.5) });
   });
   const far = (G.ll - L0) / all.length;
   return { ok: far < 9, why: far >= 9 ? 'far' : '', far, syl: out, total: Math.round(out.reduce((a, s) => a + s.score, 0) / out.length) };

@@ -44,10 +44,10 @@
 + 你好 ！ | Chào bạn!
 @ Phát âm | Bỏ quên thanh nhẹ và biến điệu | Bạn nhấn cả hai âm trong 谢谢, hoặc 不 lúc nào cũng thanh 4. | Âm nhẹ thì ngắn và khẽ. 不 trước thanh 4 thành bú; 一 trước thanh 4 thành yí, trước thanh khác thành yì. | So sánh 不好 với 不是, 一杯 với 一个. | phat-am/doi
 + 我 不 是 老师 。 | Tôi không phải giáo viên.
-@ Cách học | Chỉ nhận ra từ khi có pinyin | Bạn đọc được phiên âm nhưng che đi thì không nhận ra chữ. | Vào Cài đặt, chọn "Ẩn pinyin của từ đã học". Quên thì chạm vào từ để mở riêng từ đó. | Tìm chữ 茶 trong thực đơn ở Thư viện đọc. | doc
+@ Cách học | Chỉ nhận ra từ khi có pinyin | Bạn đọc được phiên âm nhưng che đi thì không nhận ra chữ. | Vào Cài đặt, mục "Pinyin trong câu" chọn "Ẩn từ đã thuộc". Quên thì chạm vào từ để mở riêng từ đó. | Tìm chữ 茶 trong thực đơn ở Thư viện đọc. | doc
 @ Cách học | Học nghĩa từng chữ rời | Bạn tách 看病 thành "nhìn" và "bệnh" rồi không hiểu. | Học cả cụm trong câu. 看病 là đi khám bệnh. | Tìm 看病 trong một câu khác và nói ai làm gì. | bai/h1-13
 + 我 下午 去 医院 看病 。 | Chiều nay tôi đi bệnh viện khám.
 @ Cách học | Chép nhiều nhưng không tự nhớ | Bạn chép rất nhanh nhưng hôm sau không nhận ra chữ. | Xem mẫu, che mẫu, tự viết, rồi mới so. Mỗi lần chỉ sửa một nét sai. | Hôm sau viết lại chữ đó khi không nhìn mẫu. | luyen
 @ Cách học | Ôn dồn và chỉ chọn đáp án | Làm đúng ngay sau khi xem mẫu nhưng hôm sau quên. | Ôn rải ra nhiều ngày và tự trả lời trước khi nhìn đáp án. Lịch ôn của web làm sẵn việc này. | Làm phần Tự nói, tự viết cuối mỗi bài. | luyen
-@ Cách học | Tin tuyệt đối vào điểm máy | Bạn buồn vì máy chấm thấp dù nghe giống mẫu. | Nghe nối tiếp mẫu và giọng mình, thu lại ở chỗ yên tĩnh. Máy có thể nhầm, tai người vẫn là chuẩn. | Bấm "Nghe mẫu rồi nghe mình" sau mỗi lần thu. | phat-am/noi
+@ Cách học | Tin tuyệt đối vào điểm máy | Bạn buồn vì máy chấm thấp dù nghe giống mẫu. | Nghe nối tiếp mẫu và giọng mình, thu lại ở chỗ yên tĩnh. Máy có thể nhầm, tai người vẫn là chuẩn. | Bấm "Mẫu rồi giọng mình" sau mỗi lần thu. | phat-am/noi
 @ Cách học | Trộn các bản HSK với nhau | Bạn gặp danh sách 150, 300 hoặc 500 từ, chỗ nào cũng ghi cấp 1. | Bản thi hiện hành (HSK 3.0, áp dụng từ 07/2026) có 300 từ ở cấp 1. Web này bám bản đó. | Xem mục Chuẩn HSK 3.0 để đối chiếu. | cach-hoc/chuan

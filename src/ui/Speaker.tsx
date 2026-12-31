@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { ArrowsLeftRight, Microphone, Play, Stop, Trash } from '@phosphor-icons/react';
 import { advise, finLabel, finOf, iniOf, TONES } from '../content/sounds';
 import { mark, markWord } from '../lib/text';
+import { twin } from '../lib/asr-core.mjs';
 import { judge, loadVoice, record, refPitch, type Pitch, type Rec, type Result, type SylScore } from '../lib/voice';
 import { logAnswer, logSound, logSpeak } from '../lib/store';
 import { stop } from '../lib/audio';
@@ -18,7 +19,7 @@ const cls = (n: number) => (n >= 78 ? 'g' : n >= 55 ? 'm' : 'b');
 export function Detail({ s }: { s: SylScore }) {
   const L: { k: string; name: string; v: number; txt: string; ex?: string }[] = [];
   if (s.i) L.push({ k: 'i', name: `Phụ âm đầu ${s.i}`, v: s.si, txt: s.si >= 78 ? 'Chuẩn.' : `Máy nghe giống ${s.hi ? `âm "${s.hi}"` : 'không có phụ âm đầu'}. ${advise('i', s.i, s.hi)}`, ex: iniOf(s.i)?.ex[0] });
-  L.push({ k: 'f', name: `Vần ${finLabel(s.f)}`, v: s.sf, txt: s.sf >= 78 ? 'Chuẩn.' : `Máy nghe giống vần "${finLabel(s.hf)}". ${advise('f', s.f, s.hf)}`, ex: finOf(s.f)?.ex[0] });
+  L.push({ k: 'f', name: `Vần ${finLabel(s.f)}`, v: s.sf, txt: s.sf >= 78 ? 'Chuẩn.' : `Máy nghe giống vần "${finLabel(s.hf)}". ${advise('f', s.f, s.hf)}${twin(s.f, s.hf) ? ' Máy phân biệt n với ng chưa thật chắc, hãy nghe mẫu rồi tự so.' : ''}`, ex: finOf(s.f)?.ex[0] });
   L.push({ k: 't', name: TONES[s.t - 1].name, v: s.st, txt: s.st >= 78 ? 'Chuẩn.' : `Máy nghe giống ${TONES[s.ht - 1]?.name.toLowerCase()}. ${advise('t', String(s.t), String(s.ht))}` });
   return <div className="stack s">{L.sort((a, b) => a.v - b.v).map((x) => <div key={x.k} className="sunk"><div className="row sp"><b>{x.name}</b><b className={x.v >= 78 ? 'jade' : x.v >= 55 ? '' : 'red'}>{x.v}</b></div><div className="row top"><p className="grow">{x.txt}</p>{x.v < 78 && x.k === 't' && <ToneCurve t={s.t} w={54} />}{x.v < 78 && x.ex && <SaySyl s={x.ex} />}</div></div>)}</div>;
 }
