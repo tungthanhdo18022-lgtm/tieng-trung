@@ -39,6 +39,12 @@ export async function playSeq(items: [string, string | undefined][], onStep?: (i
   for (let i = 0; i < items.length; i++) { onStep?.(i); const [e, r] = items[i]; const at = performance.now(); const ok = await playUrl(sentUrl(e, r), slow ?? rate, my); if (my !== token) return false; if (!ok) { await tts(plain(e), rate); if (my !== token) return false; } await new Promise((s) => setTimeout(s, echo ? (performance.now() - at) * 1.15 + 600 : gap)); if (my !== token) return false; }
   return true;
 }
+/** Phát lần lượt vài tệp (mẫu, giọng người học). Dùng chung bộ điều khiển với mọi nút nghe: bấm nút khác là chuỗi này dừng hẳn. */
+export function playFiles(urls: string[], onStep: (i: number) => void, gap = 300) {
+  stop(); const my = token;
+  (async () => { for (let i = 0; i < urls.length; i++) { if (i) { await new Promise((s) => setTimeout(s, gap)); if (my !== token) break; } onStep(i); await playUrl(urls[i], urls[i].startsWith('blob:') ? 1 : rate, my); if (my !== token) break; } onStep(-1); })();
+  return () => { if (my === token) stop(); };
+}
 let ctx: AudioContext | null = null;
 export const audioCtx = () => (ctx ||= new (window.AudioContext || (window as any).webkitAudioContext)());
 /** tiếng báo đúng / sai nhẹ */
