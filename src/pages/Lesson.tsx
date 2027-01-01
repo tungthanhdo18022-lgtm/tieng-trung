@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { CheckCircle, Circle, Play, Stop } from '@phosphor-icons/react';
-import { LV_NAME, lessonOf, packOf, wordsOf, type Lesson } from '../lib/data';
+import { LAB, LV_NAME, TOPICS, lessonOf, packOf, wordsOf, type Lesson } from '../lib/data';
 import { STARTER } from '../content/starter';
 import { UNITS, isDone, lessonIds, lessonLabel, lessonProgress } from '../lib/plan';
 import { useStore } from '../lib/store';
@@ -31,6 +31,7 @@ export function LessonPage({ id }: { id: string }) {
     {(tab === 'plan' || S) && <div className="grid2" style={{ alignItems: 'start' }}>
       <section className="list">{units.map((u) => <a key={u.id} className="li h" style={{ gridTemplateColumns: '32px minmax(0,1fr) auto' }} href={`#/hoc/${u.id}`}>{isDone(s, u) ? <CheckCircle size={30} weight="fill" className="jade" /> : <Circle size={30} className="mute" />}<span><b>{u.title}</b><br /><span className="mute small">{u.how[0]}</span></span><span className="mute">{u.mins}'{s.units[u.id]?.score != null ? <><br /><b className="jade">{Math.round(s.units[u.id].score! * 100)}%</b></> : ''}</span></a>)}</section>
       {(L || S) && <section className="card stack s"><h3>Học xong bài này bạn làm được</h3><ul className="how">{(L?.goals || S!.goals).map((g) => <li key={g}>{g}</li>)}</ul>{L?.note && <><hr className="hr" /><p className="b">Mẹo văn hóa</p><Rich t={L.note} /></>}</section>}</div>}
+    {tab === 'plan' && [...LAB, ...TOPICS].some((x) => x.l === id) && <section className="stack s"><h2>Nghe và nói với bài này</h2><div className="list">{[...LAB, ...TOPICS].filter((x) => x.l === id).map((x) => <a key={x.id} className="li h" style={{ gridTemplateColumns: 'minmax(0,1fr) auto' }} href={`#/nghe-noi/${x.id}`}><b>{x.t}</b><span className="mute small">{x.id.startsWith('PX') ? 'Nghe và xác nhận' : 'Nghe chép, nói đuổi'}</span></a>)}</div></section>}
     {S && <StarterBlocks S={S} />}
     {tab === 'w' && <>{L && <VocabGuide L={L} />}<section className="stack s"><h2>Tất cả từ trong bài</h2><div className="list">{words.map((w) => <WordRow key={w.id} w={w} />)}</div></section></>}
     {tab === 'd' && L && <DialogueTab L={L} />}

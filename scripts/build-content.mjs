@@ -218,6 +218,31 @@ const reads = []; for (const l of lines('content/read.txt')) {
 const corner = []; for (const l of lines('content/viettrung.txt')) {
   if (l[0] === '@') { const c = split(l.slice(1)); if (c.length !== 6) errors.push('góc Việt–Trung: ' + l); const [g, t, sign, fix, test, go] = c; corner.push({ g, t, sign, fix, test, go, ex: [] }); } else { const [z, vi] = split(l.slice(1)); corner.at(-1).ex.push([clip(sent(z, 'góc VT ' + corner.at(-1).t, { lv: 2, no: 999 })), vi]); }
 }
+// ---------- nghe & nói theo cụm, nghe rồi xác nhận ----------
+const lab = [], topics = []; const WL = { lv: 2, no: order(2, 99) };
+const late = (encs) => { const at = Math.max(101, ...encs.flatMap((e) => decode(e)).filter((k) => k.p.length).map((k) => { const c = bySurf.get(k.t); return c ? Math.min(...c.map((e) => lessonOf.get(e.id) ?? 101)) : 101; })); return `h${Math.floor(at / 100)}-${String(at % 100).padStart(2, '0')}`; };
+/** cắt câu đã mã hoá theo các cụm trong nguồn; mỗi cụm có tệp đọc riêng, thêm các đoạn đuôi để ghép câu từ cuối */
+function units(src, where, role) { const parts = src.split('/').map((x) => x.trim()); const full = sent(parts.join(' '), where, WL); const T = full.split(' '); const u = []; let i = 0;
+  for (const p of parts) { const n = nHan(p.replace(/\{.*?\}/g, '')); let c = 0; const g = []; while (i < T.length && c < n) { g.push(T[i]); c += nHan(T[i].split('|')[0]); i++; } while (i < T.length && !T[i].includes('|')) g.push(T[i++]); if (c !== n) errors.push(`${where}: cụm "${p}" cắt ngang một từ`); u.push(g.join(' ')); }
+  for (let k = 0; k < u.length; k++) { clip(u[k], role); if (k) clip(u.slice(k).join(' '), role); } return [clip(full, role), u]; }
+for (const l of lines('content/nghenoi.txt')) {
+  const k = l[0], c = split(l.slice(1)), S = lab.at(-1), X = topics.at(-1), w = X ? X.id : S ? S.id : 'nghenoi'; const E = (z, role = 'L') => clip(sent(z, w, WL), role); const need = (z, s) => { const nd = ideas(s); okIdeas(w, z, nd); return nd; }; const col = (n) => { if (c.length !== n) errors.push(`${w}: cần ${n} cột: ${l}`); };
+  if (k === '@') { col(5); lab.push({ id: 'NG' + c[0].padStart(2, '0'), n: +c[0], l: '', t: c[1], ask: c[2], hint: c[3], tip: c[4], f: [] }); }
+  else if ('ABC'.includes(k)) { const d = split(l).slice(1); if (d.length !== 4) errors.push(`${w}: ${l}`); const [s, u] = units(d[0], w, 'L'); clip(s, 'M'); if (!u[+d[2]]) errors.push(`${w}: không có cụm ${d[2]}`); S.f.push({ s, u, vi: d[1], t: +d[2], o: d[3] }); }
+  else if (k === 'D') { const d = split(l).slice(1); if (d.length !== 4) errors.push(`${w}: ${l}`); const zh = E(d[1]); S.swap = { q: d[0], zh, vi: d[2], need: need(zh, d[3]) }; }
+  else if (k === '?') { col(2); S.cue = [E(c[0], 'M'), c[1]]; }
+  else if (k === '>') { col(5); const zh = E(c[1]); S.role = { q: c[0], zh, vi: c[2], need: need(zh, c[3]), ck: c[4] }; }
+  else if (k === '%') { col(5); topics.push({ id: c[0], l: '', t: c[1], q: c[2], kind: c[3], ans: c[4], facts: [], say: [] }); }
+  else if (k === '"') { col(2); X.zh = E(c[0]); X.vi = c[1]; }
+  else if (k === '=') { col(2); X.alt = [E(c[0]), c[1]]; }
+  else if (k === '*') { const [a, b] = l.slice(1).split(' : ').map((x) => x.trim()); X.facts.push([a, b.split('/')]); if (!b.split('/').some((v) => plain(X.zh).includes(v) || plain(X.alt[0]).includes(v))) errors.push(`${w}: ý ${a} không có trong câu`); }
+  else if (k === '~') { col(10); const [zh, u] = units(c[0], w, 'L'); X.noisy = { u, at: +c[1], zh, q: E(c[2], 'M'), qv: c[3], key: c[4].split('/'), val: c[5], yes: [E(c[6]), c[7]], fix: [E(c[8]), c[9]] }; if (plain(u[+c[1]]).replace(/[^\u3400-\u9fff]/g, '') !== c[5]) errors.push(`${w}: cụm bị ồn không phải ${c[5]}`); }
+  else if (k === '+') { col(6); const r = E(c[3]); X.say.push({ zh: E(c[0], 'M'), vi: c[1], note: c[2], r, rv: c[4], need: need(r, c[5]) }); }
+  else errors.push('nghenoi: ' + l);
+}
+for (const x of lab) { if (x.f.length !== 3 || !x.swap || !x.cue || !x.role) errors.push(`${x.id}: thiếu phần`); if (new Set(x.f.map((f) => f.o)).size !== 3) errors.push(`${x.id}: ba ý trùng nhau`); x.l = late([...x.f.slice(0, 2).map((f) => f.s), x.cue[0], x.role.zh]); }
+for (const x of topics) { if (x.facts.length !== 3 || x.say.length !== 3 || !x.noisy) errors.push(`${x.id}: thiếu phần`); x.l = late([x.zh]); }
+if (lab.length !== 15 || topics.length !== 5) errors.push(`nghe & nói: ${lab.length} tình huống, ${topics.length} đoạn xác nhận`);
 // ---------- đối chiếu chuẩn HSK 1: nhiệm vụ, chủ đề, ngữ pháp, từ đều phải có bài dạy ----------
 const std = JSON.parse(rd('content/chuan.json')); const has = new Set(lessons.map((l) => l.id));
 for (const t of std.tasks) { if (!t.l.length || t.l.some((x) => !has.has(x))) errors.push(`chuẩn ${t.id}: chưa có bài dạy`); if (!scenes.some((x) => x.id === t.id)) errors.push(`chuẩn ${t.id}: chưa có bài đóng vai`); }
@@ -241,11 +266,11 @@ const missHW = [...HW].filter((c) => !seen.has(c)); if (missHW.length) warns.pus
 if (process.argv.includes('--write')) {
   const out = path.join(root, 'public/data'); fs.mkdirSync(out, { recursive: true });
   const w = (f, o) => { const s = JSON.stringify(o); fs.writeFileSync(path.join(out, f), s); console.log(f, (s.length / 1024).toFixed(0) + ' KB'); };
-  w('words.json', words); w('course.json', { lessons, packs: outPacks, exam, hw: HW }); w('more.json', { free, scenes, reads, corner, measure, alike }); w('standard.json', std); w('chars.json', { chars, rads });
+  w('words.json', words); w('course.json', { lessons, packs: outPacks, exam, hw: HW }); w('more.json', { free, scenes, reads, corner, measure, alike, lab, topics }); w('standard.json', std); w('chars.json', { chars, rads });
   for (const lv of [4, 5, 6, 7]) w(`dict${lv}.json`, [...official.values()].filter((e) => e.lv === lv).map((e) => [e.id, e.zh, e.p.join('.'), e.pos, e.trad, e.hv, e.dvi]));
   fs.writeFileSync(path.join(root, 'data/clips.json'), JSON.stringify([...clips.values()].map((c) => ({ key: c.key, role: c.role, zh: c.zh, s: c.enc.split(' ').reduce((a, x) => { const [t, p] = x.split('|'); a.push(p ? { p: p.split('.') } : { t }); return a; }, []), sur: surface(decode(c.enc)) }))));
 }
-console.log(`Tự trả lời: ${free.length} · Đóng vai: ${scenes.length} · Bài đọc: ${reads.length} · Góc Việt–Trung: ${corner.length} · Lượng từ: ${Object.keys(measure).length}`);
+console.log(`Tự trả lời: ${free.length} · Đóng vai: ${scenes.length} · Bài đọc: ${reads.length} · Góc Việt–Trung: ${corner.length} · Nghe & nói: ${lab.length} + ${topics.length} · Lượng từ: ${Object.keys(measure).length}`);
 console.log(`Từ: ${words.length} · Bài: ${lessons.length} · Chủ đề HSK3: ${outPacks.length} · Câu âm thanh: ${clips.size}`);
 console.log('Từ xuất hiện trước bài dạy:', usage.early);
 console.log('Vượt cấp:', [...usage.over].map(([k, a]) => `${k}[${a.slice(0, 3).join('; ')}${a.length > 3 ? ' +' + (a.length - 3) : ''}]`).join('\n  '));

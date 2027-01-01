@@ -14,6 +14,7 @@ Web học tiếng Trung cho người Việt bắt đầu từ con số 0, theo c
 - **Ôn tập ngắt quãng (FSRS)** tính riêng ba mặt của mỗi từ: đọc, nghe, tự nói ra.
 - **15 tình huống đóng vai**, thư viện bài đọc ngắn, góc đối chiếu Việt–Trung, sổ câu sai, thi thử HSK 1 và 2 theo cấu trúc mới, đề bù cho phần sai.
 - **Học không cần mạng**, chế độ yên lặng, cỡ chữ lớn, giao diện tối, sao lưu ra tệp, giao bài qua đường link.
+- **Nghe và nói**: 15 tình huống, mỗi tình huống đi qua nghe ý, nghe chép 4 mức, nhắc lại và nói đuổi, tự đáp khi tắt vai, tổng kết. Thêm 5 đoạn nghe để làm việc, kể lại, hỏi lại và sửa hiểu lầm. Người học có thể tạo bài từ đoạn âm thanh của mình, chỉ lưu trên máy.
 
 ## Chạy trên máy
 
@@ -76,3 +77,5 @@ npm test
 - Web độc lập, không thuộc đơn vị tổ chức thi HSK.
 
 Nguồn dữ liệu và giấy phép: xem [NGUON.md](NGUON.md).
+- Nhận xét nhịp nói (hụt âm, ngắt giữa cụm, chậm dần) là ước lượng. Thử trên câu mẫu tổng hợp: bắt đúng 28/28 chỗ ngắt sai, báo nhầm 3/75 câu đọc đúng. Chưa thử với giọng người học thật.
+- Câu trong phần Nghe và nói dùng giọng máy, chưa có giáo viên duyệt. Nội dung ở `content/nghenoi.txt`.

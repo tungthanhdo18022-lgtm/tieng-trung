@@ -1,4 +1,4 @@
-import { BASE, FREE, SCENES, lessonOf, wordsOf } from './data';
+import { BASE, FREE, LAB, SCENES, TOPICS, lessonOf, wordsOf } from './data';
 import { STARTER } from '../content/starter';
 import { decode } from './text';
 import { sentUrl, sylUrl, wordUrl } from './audio';
@@ -12,6 +12,8 @@ export function lessonFiles(id: string): string[] {
   for (const w of wordsOf(id)) { word(w.zh, w.p.split('.')); sent(w.ex); stroke(w.zh); }
   const L = lessonOf(id); if (L) { L.dialogue.forEach(([r, z]) => sent(z, r)); L.guide.forEach((g) => g.ex.forEach(([z]) => sent(z))); L.grammar.forEach((g) => { [...g.ex, ...(g.forms.filter(Boolean) as [string, string][])].forEach(([z]) => sent(z)); g.drills.forEach((d) => sent(d.zh)); }); L.quiz.forEach((q) => sent(q.full)); L.chars.forEach(([c]) => stroke(c)); }
   FREE.filter((f) => f.l === id).forEach((f) => sent(f.zh)); SCENES.filter((c) => c.l === id).forEach((c) => c.turns.forEach((t) => { sent(t.say, t.r); sent(t.zh); }));
+  LAB.filter((x) => x.l === id).forEach((x) => { x.f.forEach((f) => { sent(f.s, 'L'); s.add(sentUrl(f.s, 'M')); f.u.forEach((u, i) => { s.add(sentUrl(u, 'L')); s.add(sentUrl(f.u.slice(i).join(' '), 'L')); }); }); s.add(sentUrl(x.cue[0], 'M')); [x.swap.zh, x.role.zh].forEach((z) => s.add(sentUrl(z, 'L'))); });
+  TOPICS.filter((x) => x.l === id).forEach((x) => { [x.zh, x.alt[0], x.noisy.zh, x.noisy.yes[0], x.noisy.fix[0], ...x.noisy.u, ...x.say.map((y) => y.r)].forEach((z) => s.add(sentUrl(z, 'L'))); [x.noisy.q, ...x.say.map((y) => y.zh)].forEach((z) => s.add(sentUrl(z, 'M'))); });
   return [...s];
 }
 export async function download(ids: string[], onStep: (done: number, all: number) => void): Promise<number> {

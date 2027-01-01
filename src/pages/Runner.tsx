@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, Confetti, X } from '@phosphor-icons/react';
-import { FREE, LESSONS, SCENES, WORD, WORDS, lessonOf, loadChars, pic, wordsOf, type CharInfo, type Lesson, type Word } from '../lib/data';
+import { FREE, LAB, LESSONS, SCENES, WORD, WORDS, lessonOf, loadChars, pic, wordsOf, type CharInfo, type Lesson, type Word } from '../lib/data';
 import { STARTER } from '../content/starter';
 import { FINALS, INITIALS, TONES, finLabel } from '../content/sounds';
 import { UNIT, UNITS, againDue, lessonLabel, nextUnit, replan, skillVi, soundName } from '../lib/plan';
@@ -18,11 +18,12 @@ import { Speaker } from '../ui/Speaker';
 import { StarterBlocks } from '../ui/StarterBlocks';
 import { DialogueView, VocabGuide } from './Lesson';
 import { CAST, SceneView } from '../ui/Scene';
+import { LabCheck } from '../ui/Lab';
 import { MeasureOf } from '../ui/Measure';
 import { taskInfo } from './Today';
 import { go } from '../App';
 
-type Step = { k: 'guide'; L: Lesson; a: number; b: number } | { k: 'word'; w: Word } | { k: 'ex'; e: Ex; again?: boolean; test?: boolean } | { k: 'dl' | 'dr' | 'role'; L: Lesson } | { k: 'g'; L: Lesson; i: number } | { k: 'char'; c: string; h: string } | { k: 'scene'; id: string } | { k: 'blocks'; id: string } | { k: 'sound'; s: string } | { k: 'msg'; t: string; p: string };
+type Step = { k: 'guide'; L: Lesson; a: number; b: number } | { k: 'word'; w: Word } | { k: 'ex'; e: Ex; again?: boolean; test?: boolean } | { k: 'dl' | 'dr' | 'role'; L: Lesson } | { k: 'g'; L: Lesson; i: number } | { k: 'char'; c: string; h: string } | { k: 'scene'; id: string } | { k: 'lab'; id: string } | { k: 'blocks'; id: string } | { k: 'sound'; s: string } | { k: 'msg'; t: string; p: string };
 type Job = { title: string; sub: string; steps: Step[]; unit?: string; task?: string; test?: boolean; gate?: boolean; srs?: boolean; learn?: Word[] };
 const ex = (a: Ex[], test?: boolean): Step[] => a.map((e) => ({ k: 'ex', e, test }));
 const quietly = (j: Job | null, id: string): Job | null => (j && getState().profile.quiet && !id.startsWith('pa') ? { ...j, steps: j.steps.filter((x) => x.k !== 'role' && !(x.k === 'ex' && x.e.kind === 'speak')) } : j);
@@ -33,7 +34,7 @@ function build(id: string): Job | null {
   if (id.startsWith('yeu~')) { const k = id.slice(4); return { title: `Luyện ${skillVi(k)}`, sub: '12 câu chọn riêng cho bạn', task: 'weak', steps: ex(skillSet(k)) }; }
   if (id === 'sai' || id.startsWith('sai~')) { const k = id.slice(4); const es = s.wrong.filter((x) => !x.fixed && (!k || x.id === k)).map(fromMistake).filter(Boolean).slice(0, 15) as Ex[]; return { title: 'Sổ câu sai', sub: `${es.length} câu`, steps: ex(es) }; }
   if (id === 'back') return { title: 'Chào bạn quay lại', sub: 'Ba câu xem bạn còn nhớ gì', task: 'back', steps: ex(comebackSet()) };
-  if (id === 'lai') { const g = againDue(s).slice(0, s.plan?.tasks.find((x) => x.kind === 'again')?.n || 3); return { title: 'Thử lại tình huống cũ', sub: `${g.length} tình huống`, task: 'again', steps: g.map((x) => { const f = FREE.find((y) => y.id === x.id); return f ? ({ k: 'ex', e: freeEx(f) } as Step) : ({ k: 'scene', id: x.id } as Step); }) }; }
+  if (id === 'lai') { const g = againDue(s).slice(0, s.plan?.tasks.find((x) => x.kind === 'again')?.n || 3); return { title: 'Thử lại tình huống cũ', sub: `${g.length} tình huống`, task: 'again', steps: g.map((x) => { const f = FREE.find((y) => y.id === x.id); return f ? ({ k: 'ex', e: freeEx(f) } as Step) : ({ k: LAB.some((y) => y.id === x.id) ? 'lab' : 'scene', id: x.id } as Step); }) }; }
   if (id.startsWith('nv~')) { const sc = SCENES.find((x) => x.id === id.slice(3)); return sc ? { title: 'Đóng vai', sub: sc.t, steps: [{ k: 'scene', id: sc.id }] } : null; }
   const u = UNIT.get(id); if (!u) return null; const base = { title: u.title, sub: `${lessonLabel(u.lesson)}: ${u.lessonTitle}`, unit: id };
   const S = STARTER.find((x) => x.id === u.lesson); if (S) return u.kind === 'learn' ? { ...base, steps: [{ k: 'blocks', id: S.id }, ...ex(S.speak.slice(0, 5).map(speakSyl))] } : { ...base, steps: ex([...sample(S.listen.tone || [], 8).map(toneSylEx), ...sample(S.listen.pair || [], 9).map(pairSylEx), ...S.quiz.map(starterQuiz)]) };
@@ -78,6 +79,7 @@ function StepView({ st, next }: { st: Exclude<Step, { k: 'ex' }>; next: () => vo
   if (st.k === 'g') return <GrammarPoint g={st.L.grammar[st.i]} n={st.i} />;
   if (st.k === 'blocks') { const S = STARTER.find((x) => x.id === st.id)!; return <><header><h1>{S.title}</h1><p className="mute">{S.sub}</p></header><StarterBlocks S={S} /></>; }
   if (st.k === 'char') return <CharStep c={st.c} h={st.h} />;
+  if (st.k === 'lab') return <LabCheck sc={LAB.find((x) => x.id === st.id)!} />;
   if (st.k === 'scene') { const sc = SCENES.find((x) => x.id === st.id)!; return <SceneView sc={sc} />; }
   if (st.k === 'sound') return <SoundIntro k={st.s} />;
   if (st.k === 'dl') return <Listen L={st.L} />;

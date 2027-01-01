@@ -1,0 +1,183 @@
+# Nghe & nói theo cụm, 15 tình huống HSK 1. Nguồn khung bài: bảng kế hoạch bản 2 của chủ dự án.
+# @ số | tên | câu hỏi nghe ý | gợi ý nghe | lưu ý khi nhắc và nói đuổi
+# A, B | câu chia cụm bằng dấu / | nghĩa | cụm cần nghe (đếm từ 0) | ý đúng      (hai câu cùng bài, học một câu để dành câu kia)
+# C | như trên: câu chưa từng gặp, chỉ dùng khi kiểm tra lại
+# D | đổi đúng một chi tiết của câu A | câu đích | nghĩa | ý vừa đổi ; ý còn lại
+# ? câu của người kia | nghĩa
+# > việc cần nói | một cách đáp | nghĩa | ý bắt buộc | cách tự kiểm tra
+@ 1 | Chào hỏi | Người nói chào theo cách nào? | Nghe âm đầu. Âm nào có phụ âm cuối n? | 你好 đọc gần như ní hǎo, còn 您好 là nín hǎo. Đừng bỏ âm n cuối trong 您.
+A | 你 / 好 ！ | Chào bạn! | 0 | Thân mật, thông thường
+B | 您 / 好 ！ | Cháu chào bác ạ! | 0 | Kính trọng người lớn
+C | 再见 ！ | Tạm biệt! | 0 | Chào tạm biệt
+D | Đổi người nghe: chào cả nhóm, không phải một người. | 你们 好 ！ | Chào các bạn! | 你们/大家 ; 好
+? 谢谢 ！ | Cảm ơn!
+> Bạn vừa giúp một bạn học. Bạn ấy cảm ơn, bạn đáp lại thế nào? | 不客气 ！ | Không có gì! | 不客气/不用谢/不谢/没关系/没事 | Đáp lời cảm ơn, đừng lặp nguyên lời cảm ơn.
+
+@ 2 | Hỏi tên | Người nói hỏi tên ai? | Nghe đại từ đầu câu rồi mới nghe phần hỏi tên. | Nghe cả cụm 什么名字. Chữ 字 trong 名字 đọc nhẹ. Chỉ nghe tā thì chưa biết là 他 hay 她.
+A | 你 / 叫 / 什么 名字 ？ | Bạn tên gì? | 0 | Người đang nói chuyện cùng
+B | 他 / 叫 / 什么 名字 ？ | Bạn ấy tên gì? | 0 | Một người thứ ba
+C | 老师 / 叫 / 什么 名字 ？ | Thầy giáo tên gì? | 0 | Thầy giáo
+D | Đổi người: hỏi tên mẹ của người đó, không phải tên người đó. | 你 妈妈 叫 什么 名字 ？ | Mẹ bạn tên gì? | 妈妈 ; 什么名字/叫什么
+? 你 叫 什么 名字 ？ | Bạn tên gì?
+> Bạn là Tiểu Minh (小明). Tự giới thiệu rồi hỏi lại người kia. | 我 叫 小明 ， 你 呢 ？ | Mình là Tiểu Minh, còn bạn? | 小明 ; 你呢/你叫什么 | Có nói tên và có hỏi lại.
+
+@ 3 | Sách của ai | Sách của ai? | Chú ý âm đứng ngay trước 的. | Đọc 的 thật nhẹ. Người sở hữu đứng trước 的, đồ vật đứng sau.
+A | 这 是 / 我 的 / 书 。 | Đây là sách của tôi. | 1 | Người nói
+B | 这 是 / 你 的 / 书 。 | Đây là sách của bạn. | 1 | Người nghe
+C | 这 是 / 老师 的 / 书 。 | Đây là sách của thầy giáo. | 1 | Thầy giáo
+D | Đổi chủ của quyển sách: sách của bạn học, không phải của tôi. | 这 是 我 同学 的 书 。 | Đây là sách của bạn học tôi. | 同学 ; 书
+? 这 是 你 的 书 吗 ？ | Đây là sách của bạn à?
+> Bạn tìm được sách của mình. Xác nhận đây là sách của bạn. | 是 ， 这 是 我 的 书 。 | Đúng, đây là sách của mình. | 我的/是 | Đổi từ 你的 trong câu hỏi sang 我的 khi trả lời.
+
+@ 4 | Gia đình có mấy người | Người nói có mấy chị gái? | Đếm trước, rồi mới nghe quan hệ gia đình. | 个 và âm thứ hai của 姐姐 đọc nhẹ. Đọc liền số với lượng từ, đừng tách từng chữ.
+A | 我 有 / 两 个 / 姐姐 。 | Tôi có hai chị gái. | 1 | Hai
+B | 我 有 / 三 个 / 姐姐 。 | Tôi có ba chị gái. | 1 | Ba
+C | 我 有 / 一 个 / 姐姐 。 | Tôi có một chị gái. | 1 | Một
+D | Đổi quan hệ: hai em gái, không phải hai chị gái. | 我 有 两 个 妹妹 。 | Tôi có hai em gái. | 妹妹 ; 两个
+? 你 有 几 个 姐姐 ？ | Bạn có mấy chị gái?
+> Đóng vai một người có bốn chị gái. | 我 有 四 个 姐姐 。 | Mình có bốn chị gái. | 四个 | Giữ 个 và 姐姐, đổi đúng số lượng.
+
+@ 5 | Hôm nay thứ mấy | Hôm nay là thứ mấy? | Tập trung vào số cuối. 星期一 là thứ Hai. | Giữ âm cuối rõ. 星期三 là thứ Tư, 星期四 là thứ Năm.
+A | 今天 / 星期 三 。 | Hôm nay là thứ Tư. | 1 | Thứ Tư
+B | 今天 / 星期 四 。 | Hôm nay là thứ Năm. | 1 | Thứ Năm
+C | 今天 / 星期 六 。 | Hôm nay là thứ Bảy. | 1 | Thứ Bảy
+D | Đổi ngày: nói về ngày mai, vẫn là thứ Tư. | 明天 星期 三 。 | Ngày mai là thứ Tư. | 明天 ; 星期三
+? 今天 星期几 ？ | Hôm nay thứ mấy?
+> Đóng vai người đang xem lịch vào thứ Sáu. | 今天 星期 五 。 | Hôm nay thứ Sáu. | 星期五 | Dùng 星期五. Có thể thêm 是 trước cụm chỉ thứ.
+
+@ 6 | Muốn đi đâu | Người nói đang hỏi về nơi nào? | Lắng nghe địa điểm sau 去. | Đọc 吗 nhẹ ở cuối. Nhịp chính nằm ở nơi muốn đi.
+A | 你 想 去 / 书店 / 吗 ？ | Bạn muốn đến hiệu sách không? | 1 | Hiệu sách
+B | 你 想 去 / 学校 / 吗 ？ | Bạn muốn đến trường không? | 1 | Trường học
+C | 你 想 去 / 医院 / 吗 ？ | Bạn muốn đến bệnh viện không? | 1 | Bệnh viện
+D | Đổi nơi đến: hỏi về Bắc Kinh, không phải hiệu sách. | 你 想 去 北京 吗 ？ | Bạn muốn đi Bắc Kinh không? | 北京 ; 想去
+? 你 想 去 哪儿 ？ | Bạn muốn đi đâu?
+> Trả lời rằng bạn muốn đến trường. | 我 想 去 学校 。 | Mình muốn đến trường. | 学校 | Có một điểm đến và không còn từ để hỏi.
+
+@ 7 | Hẹn giờ | Hai người hẹn gặp lúc nào? | Nghe số trước 点 và âm ngay sau 点. | Đừng bỏ 半. Tập nói trọn giờ hẹn rồi nối với 见.
+A | 我们 / 八 点 半 / 见 。 | Chúng ta gặp lúc tám rưỡi. | 1 | 8 giờ 30
+B | 我们 / 九 点 半 / 见 。 | Chúng ta gặp lúc chín rưỡi. | 1 | 9 giờ 30
+C | 我们 / 八 点 / 见 。 | Chúng ta gặp lúc tám giờ. | 1 | 8 giờ đúng
+D | Đổi giờ: mười rưỡi, không phải tám rưỡi. | 我们 十 点 半 见 。 | Chúng ta gặp lúc mười rưỡi. | 十点 ; 半
+? 我们 几 点 见 ？ | Chúng ta gặp lúc mấy giờ?
+> Bạn muốn đổi giờ hẹn sang bảy giờ rưỡi. | 我们 七 点 半 见 。 | Chúng ta gặp lúc bảy giờ rưỡi. | 七点 ; 半 | Giữ 半 và đổi số giờ. Nói gọn 七点半见 cũng được.
+
+@ 8 | Làm việc ở đâu | Người được nhắc đến làm việc ở đâu? | Chú ý cụm sau 在. | 他 và 她 cùng đọc tā. Ở bài này gõ chữ nào cũng được.
+A | 他 在 / 学校 / 工作 。 | Bạn ấy làm việc ở trường. | 1 | Trường học
+B | 他 在 / 医院 / 工作 。 | Bạn ấy làm việc ở bệnh viện. | 1 | Bệnh viện
+C | 他 在 / 饭店 / 工作 。 | Bạn ấy làm việc ở nhà hàng. | 1 | Nhà hàng
+D | Đổi người: nói về mẹ tôi, vẫn làm ở trường. | 我 妈妈 在 学校 工作 。 | Mẹ tôi làm việc ở trường. | 妈妈 ; 学校
+? 你 在 哪儿 工作 ？ | Bạn làm việc ở đâu?
+> Đóng vai người làm việc ở hiệu sách và nói nơi làm việc. | 我 在 书店 工作 。 | Mình làm việc ở hiệu sách. | 在书店 | 在 đứng trước nơi chốn, 工作 đứng sau.
+
+@ 9 | Buổi sáng làm gì | Người nói đọc sách lúc nào? | Mấy cụm dễ nhầm đều có 午. Nghe âm ngay trước nó. | Phân biệt shàng và xià. Giữ thứ tự thời gian, nơi chốn rồi hành động.
+A | 我 / 上午 / 在 家 / 读书 。 | Buổi sáng tôi đọc sách ở nhà. | 1 | Buổi sáng
+B | 我 / 下午 / 在 家 / 读书 。 | Buổi chiều tôi đọc sách ở nhà. | 1 | Buổi chiều
+C | 我 / 晚上 / 在 家 / 读书 。 | Buổi tối tôi đọc sách ở nhà. | 1 | Buổi tối
+D | Đổi nơi chốn: đọc ở trường, không phải ở nhà. | 我 上午 在 学校 读书 。 | Buổi sáng tôi đọc sách ở trường. | 在学校 ; 上午
+? 你 下午 在 哪儿 读书 ？ | Buổi chiều bạn đọc sách ở đâu?
+> Kể rằng bạn đọc sách ở trường vào buổi chiều. | 我 下午 在 学校 读书 。 | Buổi chiều mình đọc sách ở trường. | 下午 ; 学校 | Có đủ thời gian và trường học. Đưa 下午 lên đầu câu cũng được.
+
+@ 10 | Mua hay bán | Người này muốn làm gì? | Tập trung vào thanh của âm ngay trước 书. | 买 mǎi là mua, 卖 mài là bán. Trong 想买 có hai thanh 3 liền nhau nên 想 nghe gần như xiáng.
+A | 我 想 / 买 / 书 。 | Tôi muốn mua sách. | 1 | Mua sách
+B | 我 想 / 卖 / 书 。 | Tôi muốn bán sách. | 1 | Bán sách
+C | 我 想 / 看 / 书 。 | Tôi muốn đọc sách. | 1 | Đọc sách
+D | Đổi đồ muốn mua: táo, không phải sách. | 我 想 买 苹果 。 | Tôi muốn mua táo. | 苹果 ; 买
+? 你 想 买 什么 ？ | Bạn muốn mua gì?
+> Bạn muốn mua hai quyển sách. Trả lời người bán. | 我 想 买 两 本 书 。 | Mình muốn mua hai quyển sách. | 两本 ; 书 | Đúng ý mua, đủ số lượng, có lượng từ 本.
+
+@ 11 | Đang làm gì | Người đó đang làm gì? | Nghe phần sau 正在. | Nói liền 正在 với hoạt động. Gõ 他 hay 她 đều được vì chỉ nghe âm.
+A | 他 正在 / 看 书 。 | Bạn ấy đang đọc sách. | 1 | Đọc sách
+B | 他 正在 / 看 电影 。 | Bạn ấy đang xem phim. | 1 | Xem phim
+C | 他 正在 / 喝 茶 。 | Bạn ấy đang uống trà. | 1 | Uống trà
+D | Đổi hoạt động: đang ăn cơm, không phải đọc sách. | 他 正在 吃饭 。 | Bạn ấy đang ăn cơm. | 吃饭/吃 ; 在
+? 你 正在 做 什么 ？ | Bạn đang làm gì?
+> Kể rằng bạn đang uống nước. | 我 正在 喝 水 。 | Mình đang uống nước. | 在 ; 喝水 | Nghe là biết việc đang diễn ra. 我在喝水 cũng đúng.
+
+@ 12 | Thời tiết | Người nói thấy thời tiết thế nào? | Nghe từ nằm giữa 太 và 了. | Nói liền cả khuôn 太…了, âm 了 cuối câu nhẹ.
+A | 今天 / 太 / 热 / 了 ！ | Hôm nay nóng quá! | 2 | Quá nóng
+B | 今天 / 太 / 冷 / 了 ！ | Hôm nay lạnh quá! | 2 | Quá lạnh
+C | 今天 / 天气 / 很 好 ！ | Hôm nay thời tiết rất đẹp! | 2 | Rất đẹp
+D | Đổi ngày: nói về hôm qua, vẫn là nóng quá. | 昨天 太 热 了 ！ | Hôm qua nóng quá! | 昨天 ; 热
+? 今天 天气 怎么样 ？ | Thời tiết hôm nay thế nào?
+> Bạn nhận thấy trời bắt đầu mưa. Báo cho bạn mình. | 下雨 了 ！ | Mưa rồi! | 雨 | Báo đúng hiện tượng. Câu trả lời có thể rất ngắn.
+
+@ 13 | Gọi đồ uống | Khách gọi món gì? | Nghe số lượng và từ cuối. | Nối 两杯 với tên đồ uống. 请给我 có ba thanh 3 liền nhau, hãy nghe cả cụm trước khi bắt chước.
+A | 请 给 我 / 两 杯 / 茶 。 | Cho tôi xin hai cốc trà. | 2 | Hai cốc trà
+B | 请 给 我 / 两 杯 / 水 。 | Cho tôi xin hai cốc nước. | 2 | Hai cốc nước
+C | 请 给 我 / 两 个 / 苹果 。 | Cho tôi xin hai quả táo. | 2 | Hai quả táo
+D | Đổi số lượng: ba cốc trà, không phải hai cốc. | 请 给 我 三 杯 茶 。 | Cho tôi xin ba cốc trà. | 三杯 ; 茶
+? 你 要 喝 什么 ？ | Bạn muốn uống gì?
+> Bạn muốn gọi ba cốc nước. | 请 给 我 三 杯 水 。 | Cho tôi xin ba cốc nước. | 三杯 ; 水 | Kiểm tra cả 三, 杯 và 水. 我要三杯水 cũng đúng.
+
+@ 14 | Hôm qua mua gì | Hôm qua người nói mua mấy quyển sách? | Nghe cụm đứng ngay trước 书. | Nghe cả 买了, đừng nuốt mất âm nhẹ 了. Phân biệt 两本 với 三本.
+A | 我 昨天 / 买 了 / 两 本 / 书 。 | Hôm qua tôi mua hai quyển sách. | 2 | Hai
+B | 我 昨天 / 买 了 / 三 本 / 书 。 | Hôm qua tôi mua ba quyển sách. | 2 | Ba
+C | 我 昨天 / 买 了 / 四 本 / 书 。 | Hôm qua tôi mua bốn quyển sách. | 2 | Bốn
+D | Đổi đồ đã mua: hai quả táo, không phải hai quyển sách. | 我 昨天 买 了 两 个 苹果 。 | Hôm qua tôi mua hai quả táo. | 苹果 ; 买了
+? 你 昨天 买 了 几 本 书 ？ | Hôm qua bạn mua mấy quyển sách?
+> Kể rằng hôm qua bạn đã mua một quyển sách. | 我 昨天 买 了 一 本 书 。 | Hôm qua mình mua một quyển sách. | 一本 ; 了 | 了 đứng sau 买, 一 trước 本 đọc là yì.
+
+@ 15 | Rủ bạn gặp mặt | Ngày mai hẹn nhau ở đâu? | Nghe cụm nằm giữa thời gian và 见吧. | Giữ thời gian và nơi chốn thành hai cụm. 吧 nhẹ ở cuối để rủ.
+A | 明天 / 八 点 / 在 学校 / 见 吧 。 | Ngày mai tám giờ gặp ở trường nhé. | 2 | Trường học
+B | 明天 / 八 点 / 在 书店 / 见 吧 。 | Ngày mai tám giờ gặp ở hiệu sách nhé. | 2 | Hiệu sách
+C | 明天 / 八 点 / 在 公司 / 见 吧 。 | Ngày mai tám giờ gặp ở công ty nhé. | 2 | Công ty
+D | Đổi giờ: mười giờ, không phải tám giờ. | 明天 十 点 在 学校 见 吧 。 | Ngày mai mười giờ gặp ở trường nhé. | 十点 ; 学校
+? 我们 明天 几 点 见 ？ 在 哪儿 见 ？ | Ngày mai mình gặp mấy giờ? Gặp ở đâu?
+> Đề nghị gặp ngày mai lúc chín giờ ở hiệu sách. | 明天 九 点 在 书店 见 吧 。 | Ngày mai chín giờ gặp ở hiệu sách nhé. | 九点 ; 书店 | Có đủ giờ và nơi gặp. Thêm 我们 ở đầu câu cũng được.
+
+# ---------- Nghe, kể lại và sửa hiểu lầm ----------
+# % mã | tên | câu hỏi | kiểu thao tác | đáp án thao tác
+# " câu gốc | nghĩa     = một cách kể lại | nghĩa
+# * ý cần giữ : cách nói được chấp nhận     (ba dòng)
+# ~ câu nghe không rõ, chia cụm | cụm bị ồn | câu hỏi lại | nghĩa | từ khóa câu hỏi | giá trị đúng | lời xác nhận | nghĩa | lời sửa | nghĩa
+# + lời xác nhận | nghĩa | đối chiếu | gợi ý đáp | nghĩa | ý bắt buộc       (câu đầu đúng, hai câu sau sai đúng một chi tiết)
+% PX01 | Cuộc hẹn | Hẹn ở đâu, khi nào? | slot | 明天;9:30;Hiệu sách
+" 明天 我们 去 书店 。 九 点 半 见 。 | Ngày mai mình đi hiệu sách. Chín rưỡi gặp nhé.
+= 明天 九 点 半 在 书店 见 。 | Ngày mai chín rưỡi gặp ở hiệu sách.
+* Ngày mai : 明天
+* 9 giờ 30 : 九点半/9点半/九点三十
+* Hiệu sách : 书店
+~ 明天 / 九 点 半 / 在 书店 见 。 | 1 | 几 点 见 ？ | Gặp lúc mấy giờ? | 几点/什么时候 | 九点半 | 对 ， 九 点 半 。 | Đúng, chín rưỡi. | 九 点 半 见 。 | Chín rưỡi gặp nhé.
++ 明天 九 点 半 在 书店 见 ， 对 吗 ？ | Ngày mai chín rưỡi gặp ở hiệu sách, đúng không? | Đúng cả ba chi tiết. | 对 ， 明天 见 ！ | Đúng rồi, mai gặp nhé! | 对/是/好
++ 明天 八 点 半 在 书店 见 ， 对 吗 ？ | Ngày mai tám rưỡi gặp ở hiệu sách, đúng không? | Giờ bị đổi từ 9 giờ 30 sang 8 giờ 30. | 不 是 八 点 半 ， 是 九 点 半 。 | Không phải tám rưỡi, là chín rưỡi. | 九点
++ 明天 九 点 半 在 学校 见 ， 对 吗 ？ | Ngày mai chín rưỡi gặp ở trường, đúng không? | Nơi hẹn bị đổi từ hiệu sách sang trường. | 我们 在 书店 见 。 | Mình gặp ở hiệu sách nhé. | 书店
+% PX02 | Gọi món | Người nói gọi đồ uống và món gì? | order | 茶:2;水:0;苹果:1
+" 请 给 我 两 杯 茶 。 我 还 要 一 个 苹果 。 | Cho tôi hai cốc trà. Tôi còn muốn một quả táo.
+= 我 要 两 杯 茶 和 一 个 苹果 。 | Tôi muốn hai cốc trà và một quả táo.
+* Hai cốc : 两杯/2杯
+* Trà : 茶
+* Một quả táo : 一个苹果/苹果
+~ 我 要 / 两 杯 / 茶 。 | 1 | 你 要 几 杯 ？ | Bạn muốn mấy cốc? | 几杯/几个/多少 | 两杯 | 对 ， 两 杯 。 | Đúng, hai cốc. | 我 要 两 杯 。 | Tôi muốn hai cốc.
++ 两 杯 茶 和 一 个 苹果 ， 对 吗 ？ | Hai cốc trà và một quả táo, đúng không? | Đủ trà, số cốc và quả táo. | 对 ， 谢谢 ！ | Vâng, cảm ơn! | 对/是/好
++ 两 杯 水 和 一 个 苹果 ， 对 吗 ？ | Hai cốc nước và một quả táo, đúng không? | Nhân viên nhắc nước thay vì trà. | 我 要 两 杯 茶 ， 谢谢 。 | Tôi muốn hai cốc trà, cảm ơn. | 茶
++ 三 杯 茶 和 一 个 苹果 ， 对 吗 ？ | Ba cốc trà và một quả táo, đúng không? | Nhân viên nhắc ba cốc thay vì hai cốc. | 两 杯 茶 ， 谢谢 。 | Hai cốc trà nhé, cảm ơn. | 两杯/两个/2杯
+% PX03 | Đi mua sách | Người nói đi đâu, lúc nào và mua bao nhiêu? | bill | Hôm qua,Hiệu sách,3 quyển sách
+" 我 昨天 去 了 书店 。 我 买 了 三 本 书 。 | Hôm qua tôi đi hiệu sách. Tôi mua ba quyển sách.
+= 我 昨天 在 书店 买 了 三 本 书 。 | Hôm qua tôi mua ba quyển sách ở hiệu sách.
+* Hôm qua : 昨天
+* Hiệu sách : 书店
+* Ba quyển sách : 三本书/三本/3本
+~ 我 昨天 / 买 了 / 三 本 / 书 。 | 2 | 你 买 了 几 本 ？ | Bạn mua mấy quyển? | 几本/多少 | 三本 | 对 ， 三 本 。 | Đúng, ba quyển. | 我 买 了 三 本 。 | Tôi mua ba quyển.
++ 你 昨天 在 书店 买 了 三 本 书 ， 对 吗 ？ | Hôm qua bạn mua ba quyển sách ở hiệu sách, đúng không? | Đủ ba chi tiết, chỉ đổi 我 thành 你 theo vai người hỏi. | 对 ， 我 买 了 三 本 书 。 | Đúng, mình mua ba quyển sách. | 对/是
++ 你 今天 在 书店 买 了 三 本 书 ， 对 吗 ？ | Hôm nay bạn mua ba quyển sách ở hiệu sách, đúng không? | Thời gian bị đổi từ hôm qua sang hôm nay. | 我 昨天 去 书店 了 。 | Mình đi hiệu sách hôm qua. | 昨天
++ 你 昨天 在 书店 买 了 两 本 书 ， 对 吗 ？ | Hôm qua bạn mua hai quyển sách ở hiệu sách, đúng không? | Số sách bị đổi từ ba thành hai quyển. | 我 买 了 三 本 书 。 | Mình mua ba quyển sách. | 三本/三
+% PX04 | Giờ đi làm | Ai làm ở đâu, mấy giờ bắt đầu? | duty | 小明;Bệnh viện;8:00
+" 小明 在 医院 工作 。 他 上午 八 点 上班 。 | Tiểu Minh làm việc ở bệnh viện. Bạn ấy tám giờ sáng đi làm.
+= 小明 在 医院 工作 ， 早上 八 点 上班 。 | Tiểu Minh làm ở bệnh viện, tám giờ sáng đi làm.
+* Tiểu Minh : 小明
+* Bệnh viện : 医院
+* 8 giờ sáng : 八点/8点
+~ 小明 在 / 医院 / 工作 。 | 1 | 他 在 哪儿 工作 ？ | Bạn ấy làm ở đâu? | 哪儿/哪里/什么地方 | 医院 | 对 ， 在 医院 。 | Đúng, ở bệnh viện. | 他 在 医院 工作 。 | Bạn ấy làm việc ở bệnh viện.
++ 小明 在 医院 工作 ， 早上 八 点 上班 ， 对 吗 ？ | Tiểu Minh làm ở bệnh viện, tám giờ sáng đi làm, đúng không? | Đúng. 早上八点 và 上午八点 ở đây cùng chỉ tám giờ sáng. | 对 ， 八 点 上班 。 | Đúng, tám giờ đi làm. | 对/是
++ 小明 在 学校 工作 ， 早上 八 点 上班 ， 对 吗 ？ | Tiểu Minh làm ở trường, tám giờ sáng đi làm, đúng không? | Nơi làm việc bị đổi từ bệnh viện sang trường. | 他 在 医院 工作 。 | Bạn ấy làm việc ở bệnh viện. | 医院
++ 小明 在 医院 工作 ， 早上 九 点 上班 ， 对 吗 ？ | Tiểu Minh làm ở bệnh viện, chín giờ sáng đi làm, đúng không? | Giờ đi làm bị đổi từ tám sang chín giờ. | 他 八 点 上班 。 | Bạn ấy tám giờ đi làm. | 八点/8点
+% PX05 | Chỗ ngồi trong lớp | Tiểu Minh và Lan ngồi ở đâu? | seat | 小明:front;小兰:left
+" 小明 坐 在 我 前面 。 小兰 坐 在 我 左边 。 | Tiểu Minh ngồi trước tôi. Lan ngồi bên trái tôi.
+= 小明 在 我 前面 ， 小兰 在 我 左边 。 | Tiểu Minh ở trước tôi, Lan ở bên trái tôi.
+* Tiểu Minh ở phía trước : 前面/前边
+* Lan : 小兰
+* Lan ở bên trái : 左边/左面
+~ 小兰 坐 在 我 / 左边 。 | 1 | 她 坐 在 哪儿 ？ | Bạn ấy ngồi ở đâu? | 哪儿/哪里/哪边 | 左边 | 对 ， 在 左边 。 | Đúng, ở bên trái. | 她 坐 在 我 左边 。 | Bạn ấy ngồi bên trái tôi.
++ 小明 在 你 前面 ， 小兰 在 你 左边 ， 对 吗 ？ | Tiểu Minh ở trước bạn, Lan ở bên trái bạn, đúng không? | Đủ cả hai chỗ ngồi, chỉ đổi 我 thành 你 theo vai người hỏi. | 对 ， 谢谢 ！ | Đúng rồi, cảm ơn! | 对/是
++ 小明 在 你 后面 ， 小兰 在 你 左边 ， 对 吗 ？ | Tiểu Minh ở sau bạn, Lan ở bên trái bạn, đúng không? | Chỗ của Tiểu Minh bị đổi từ phía trước ra phía sau. | 小明 在 我 前面 。 | Tiểu Minh ở trước tôi. | 前面/前边
++ 小明 在 你 前面 ， 小兰 在 你 右边 ， 对 吗 ？ | Tiểu Minh ở trước bạn, Lan ở bên phải bạn, đúng không? | Chỗ của Lan bị đổi từ bên trái sang bên phải. | 小兰 在 我 左边 。 | Lan ở bên trái tôi. | 左边

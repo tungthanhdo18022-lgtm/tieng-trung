@@ -3,8 +3,9 @@ import { ArrowsLeftRight, Microphone, Play, SpeakerHigh, Stop, Trash } from '@ph
 import { advise, finLabel, finOf, iniOf, TONES } from '../content/sounds';
 import { mark, markWord } from '../lib/text';
 import { twin } from '../lib/asr-core.mjs';
-import { judge, loadVoice, record, refPitch, type Pitch, type Rec, type Result, type SylScore } from '../lib/voice';
-import { logAnswer, logSound, logSpeak } from '../lib/store';
+import { judge, judgeFlow, loadVoice, record, refPitch, type Pitch, type Rec, type Result, type SylScore } from '../lib/voice';
+import type { Flow } from '../lib/flow';
+import { logAnswer, logMisread, logSound, logSpeak } from '../lib/store';
 import { playFiles, stop } from '../lib/audio';
 import { SaySyl, ToneCurve } from './kit';
 
@@ -22,9 +23,9 @@ export function Detail({ s }: { s: SylScore }) {
   L.push({ k: 't', name: TONES[s.t - 1].name, v: s.st, txt: s.st >= 78 ? 'Chuẩn.' : `Máy nghe giống ${TONES[s.ht - 1]?.name.toLowerCase()}. ${advise('t', String(s.t), String(s.ht))}` });
   return <div className="stack s">{L.sort((a, b) => a.v - b.v).map((x) => <div key={x.k} className="sunk"><div className="row sp"><b>{x.name}</b><b className={x.v >= 78 ? 'jade' : x.v >= 55 ? '' : 'red'}>{x.v}</b></div><div className="row top"><p className="grow">{x.txt}</p>{x.v < 78 && x.k === 't' && <ToneCurve t={s.t} w={54} />}{x.v < 78 && x.ex && <SaySyl s={x.ex} />}</div></div>)}</div>;
 }
-/** Ô thu âm + chấm điểm + hướng dẫn sửa. syls: âm tiết đã biến điệu. */
-export function Speaker({ syls, chars, refUrl, onResult, auto }: { syls: string[]; chars?: string[]; refUrl?: string; onResult?: (r: Result) => void; auto?: boolean }) {
-  const [st, set] = useState<'idle' | 'rec' | 'think'>('idle'); const [err, setErr] = useState(''); const [out, setOut] = useState<{ r: Result; me: Pitch; ref?: Pitch; url: string } | null>(null); const [sel, setSel] = useState(0); const rec = useRef<Rec | null>(null); const btn = useRef<HTMLButtonElement>(null); const live = useRef(true); const key = syls.join('.');
+/** Ô thu âm + chấm điểm + hướng dẫn sửa. syls: âm tiết đã biến điệu. along: mẫu phát trong lúc thu để nói đuổi. sizes: số âm tiết mỗi cụm, có thì nhận xét thêm nhịp nói và chỉ nêu một điều cần sửa. */
+export function Speaker({ syls, chars, refUrl, onResult, auto, along, sizes }: { syls: string[]; chars?: string[]; refUrl?: string; onResult?: (r: Result) => void; auto?: boolean; along?: boolean; sizes?: number[] }) {
+  const [st, set] = useState<'idle' | 'rec' | 'think'>('idle'); const [err, setErr] = useState(''); const [out, setOut] = useState<{ r: Result; me: Pitch; ref?: Pitch; url: string; flow?: Flow } | null>(null); const [wrongNote, setWrongNote] = useState(false); const [sel, setSel] = useState(0); const rec = useRef<Rec | null>(null); const btn = useRef<HTMLButtonElement>(null); const live = useRef(true); const key = syls.join('.');
   // đang phát gì: 'ref' mẫu, 'me' giọng mình, 'cmp' so hai giọng (step 0 mẫu, 1 giọng mình)
   const [now, setNow] = useState<{ k: 'ref' | 'me' | 'cmp'; i: number } | null>(null); const quit = useRef(() => {});
   const hear = (k: 'ref' | 'me' | 'cmp', me: string) => { if (now?.k === k) return quit.current(); const u = k === 'me' ? [me] : k === 'ref' ? [refUrl!] : [refUrl!, me]; let mine = true; const halt = playFiles(u, (i) => { if (mine && live.current) setNow(i < 0 ? (c) => (c?.k === k ? null : c) : { k, i }); }); quit.current = () => { halt(); mine = false; if (live.current) setNow(null); }; };
@@ -34,19 +35,19 @@ export function Speaker({ syls, chars, refUrl, onResult, auto }: { syls: string[
   const start = async () => {
     if (st === 'rec') return rec.current?.stop(); if (st === 'think') return; stop(); setErr(''); setOut(null);
     try {
-      set('rec'); const r = await record(3 + syls.length * 0.75, (v) => btn.current?.style.setProperty('--lv', String(v))); if (!live.current) return r.cancel(); rec.current = r; const a = await r.done; rec.current = null; if (!live.current) return; if (!a) { set('idle'); return setErr('Chưa thu được tiếng. Hãy thử lại, nói gần micro hơn.'); }
+      set('rec'); const r = await record((along ? 5 : 3) + syls.length * 0.75, (v) => btn.current?.style.setProperty('--lv', String(v))); if (!live.current) return r.cancel(); rec.current = r; if (along && refUrl) playFiles([refUrl], () => {}); const a = await r.done; if (along) stop(); rec.current = null; if (!live.current) return; if (!a) { set('idle'); return setErr('Chưa thu được tiếng. Hãy thử lại, nói gần micro hơn.'); }
       set('think'); const [j, ref] = await Promise.all([judge(a.x, syls), refUrl ? refPitch(refUrl) : undefined]); if (!live.current) return; set('idle');
       if (!j) return setErr('Máy gần như không nghe thấy gì. Nói to hơn một chút, cách micro khoảng một gang tay.');
       if (!j.r.ok) return setErr(j.r.why === 'short' ? 'Bạn nói quá nhanh hoặc quá ngắn. Hãy đọc chậm, rõ từng âm.' : 'Máy nghe không giống câu này. Hãy nghe mẫu rồi đọc lại cả câu, chậm rãi.');
       logSpeak(); logAnswer('speak', j.r.total >= 70); j.r.syl.forEach((s) => { if (s.i) logSound('i:' + s.i, s.si >= 65); logSound('f:' + s.f, s.sf >= 65); logSound('t:' + s.t, s.st >= 65); });
-      const w = j.r.syl.reduce((m, s, i, arr) => (s.score < arr[m].score ? i : m), 0); setSel(w); setOut({ r: j.r, me: j.pitch, ref, url: a.url }); onResult?.(j.r);
+      const w = j.r.syl.reduce((m, s, i, arr) => (s.score < arr[m].score ? i : m), 0); const fl = sizes && refUrl ? await judgeFlow(a.x, j.r, syls, refUrl, sizes, chars?.length === syls.length ? chars : syls.map(mark), !!along) : undefined; if (!live.current) return; setWrongNote(false); setSel(w); setOut({ r: j.r, me: j.pitch, ref, url: a.url, flow: fl }); onResult?.(j.r);
     } catch (e: any) { if (!live.current) return; set('idle'); setErr(e?.name === 'NotAllowedError' ? 'Bạn chưa cho phép dùng micro. Bấm vào biểu tượng ổ khóa cạnh địa chỉ web, bật Micro rồi thử lại.' : e?.message === 'nomic' || e?.name === 'NotFoundError' ? 'Thiết bị này không có micro hoặc trình duyệt không hỗ trợ thu âm. Bạn vẫn có thể nghe mẫu và nhại theo.' : 'Không thu âm được. Hãy tải lại trang rồi thử lại.'); }
   };
   useEffect(() => { if (auto) btn.current?.focus(); }, [key]);
   const r = out?.r, s = r?.syl[sel];
   return <div className="stack" style={{ justifyItems: 'center' }}>
     <button ref={btn} type="button" className={`mic${st === 'rec' ? ' rec' : ''}`} onClick={start} aria-label={st === 'rec' ? 'Dừng thu' : 'Bấm để nói'} disabled={st === 'think'}>{st === 'rec' ? <Stop size={38} weight="fill" /> : <Microphone size={42} weight="fill" />}</button>
-    <p className="mute c" aria-live="polite">{st === 'rec' ? 'Đang nghe... nói xong máy tự dừng' : st === 'think' ? 'Đang chấm...' : out ? 'Bấm để đọc lại' : 'Bấm rồi đọc to'}</p>
+    <p className="mute c" aria-live="polite">{st === 'rec' ? (along ? 'Mẫu đang phát, nói theo sau một nhịp' : 'Đang nghe... nói xong máy tự dừng') : st === 'think' ? 'Đang chấm...' : out ? 'Bấm để đọc lại' : 'Bấm rồi đọc to'}</p>
     {err && <p className="sunk c" role="alert">{err}</p>}
     {r && out && s && <div className="stack" style={{ width: '100%' }}>
       <div className="row" style={{ justifyContent: 'center', gap: 18 }}><span className={`score ${r.total >= 78 ? 'jade' : r.total >= 55 ? '' : 'red'}`}>{r.total}</span><div><p className="b" style={{ fontSize: 21 }}>{r.total >= 90 ? 'Rất chuẩn!' : r.total >= 78 ? 'Tốt, người Trung hiểu ngay' : r.total >= 55 ? 'Nghe được, còn chỗ cần sửa' : 'Chưa rõ, xem cách sửa bên dưới'}</p><p className="mute small">Bản thu chỉ nằm trên máy bạn, rời trang là mất.</p></div></div>
@@ -56,9 +57,11 @@ export function Speaker({ syls, chars, refUrl, onResult, auto }: { syls: string[
         {refUrl && <button className={`btn s${now?.k === 'cmp' ? ' p' : ''}`} onClick={() => hear('cmp', out.url)}>{now?.k === 'cmp' ? <Stop size={18} weight="fill" /> : <ArrowsLeftRight size={18} weight="bold" />}So hai giọng</button>}
         <button className="btn s line" onClick={() => { quit.current(); URL.revokeObjectURL(out.url); setOut(null); }}><Trash size={18} weight="bold" />Xóa bản thu</button></div>
         <p className="mute small" aria-live="polite" style={{ minHeight: 20 }}>{said || (refUrl ? '"So hai giọng" phát mẫu trước, rồi đến giọng bạn.' : '')}</p></div>
+      {out.flow && !wrongNote && <div className={out.flow.k === 'ok' ? 'sunk' : 'wrongfix'}><p><b className={out.flow.k === 'ok' ? 'jade' : 'red'}>{out.flow.k === 'ok' ? 'Nhịp tốt.' : 'Lượt sau sửa một điều:'}</b> {out.flow.txt}</p>{out.flow.k !== 'ok' && out.flow.k !== 'leak' && <button className="pri b" style={{ minHeight: 40 }} onClick={() => { logMisread(); setWrongNote(true); }}>Nhận xét này không đúng</button>}</div>}
+      {wrongNote && <p className="sunk" role="status">Đã bỏ nhận xét đó. Hãy nghe "So hai giọng" và tin tai bạn hơn.</p>}
       <div className="syls">{r.syl.map((x, i) => <button key={i} className={`syl ${cls(x.score)}${sel === i ? ' sel' : ''}`} onClick={() => setSel(i)} aria-pressed={sel === i}>{chars?.[i] && <span className="zh" style={{ fontSize: 28 }}>{chars[i]}</span>}<span className={`b t${x.t}`}>{mark(x.syl)}</span><span className="small mute">{x.score}</span></button>)}</div>
       <PitchChart me={out.me} ref={out.ref} />
-      <div><p className="b" style={{ marginBottom: 8 }}>Cách sửa âm {markWord([s.syl])}</p><Detail s={s} /></div>
+      {sizes ? <details className="how-d"><summary>Cách sửa âm {markWord([s.syl])}</summary><Detail s={s} /></details> : <div><p className="b" style={{ marginBottom: 8 }}>Cách sửa âm {markWord([s.syl])}</p><Detail s={s} /></div>}
     </div>}
   </div>;
 }

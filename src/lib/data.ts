@@ -14,6 +14,11 @@ export type Scene = { id: string; l: string; t: string; ctx: string; ev: string;
 export type Read = { id: string; l: string; k: string; t: string; lines: Pair[]; qs: { q: string; a: string[]; why: string }[] };
 export type Corner = { g: string; t: string; sign: string; fix: string; test: string; go: string; ex: Pair[] };
 
+/** một câu chia cụm để nghe chép, nhắc lại, nói đuổi. t: cụm cần nghe, o: ý đúng */
+export type LabForm = { s: string; u: string[]; vi: string; t: number; o: string };
+export type LabScene = { id: string; n: number; l: string; t: string; ask: string; hint: string; tip: string; f: [LabForm, LabForm, LabForm]; swap: { q: string; zh: string; vi: string; need: string[][] }; cue: [string, string]; role: { q: string; zh: string; vi: string; need: string[][]; ck: string } };
+export type LabTopic = { id: string; l: string; t: string; q: string; kind: 'slot' | 'order' | 'bill' | 'duty' | 'seat'; ans: string; zh: string; vi: string; alt: [string, string]; facts: [string, string[]][]; noisy: { u: string[]; at: number; zh: string; q: string; qv: string; key: string[]; val: string; yes: [string, string]; fix: [string, string] }; say: { zh: string; vi: string; note: string; r: string; rv: string; need: string[][] }[] };
+
 export const BASE = import.meta.env.BASE_URL;
 const get = async <T,>(f: string): Promise<T> => { const r = await fetch(`${BASE}data/${f}`); if (!r.ok) throw new Error(`Không tải được ${f}`); return r.json(); };
 
@@ -29,11 +34,13 @@ export let FREE: Free[] = [];
 export let SCENES: Scene[] = [];
 export let READS: Read[] = [];
 export let CORNER: Corner[] = [];
+export let LAB: LabScene[] = [];
+export let TOPICS: LabTopic[] = [];
 export let MEASURE: Record<string, string[]> = {};
 export let ALIKE: string[][] = [];
 export async function loadCore() {
-  const [w, c, p, m] = await Promise.all([get<Word[]>('words.json'), get<{ lessons: Lesson[]; packs: Pack[]; exam: Record<string, ExamBank>; hw: string }>('course.json'), get<Record<string, string>>('pics.json'), get<{ free: Free[]; scenes: Scene[]; reads: Read[]; corner: Corner[]; measure: Record<string, string[]>; alike: string[][] }>('more.json')]);
-  FREE = m.free; SCENES = m.scenes; READS = m.reads; CORNER = m.corner; MEASURE = m.measure; ALIKE = m.alike;
+  const [w, c, p, m] = await Promise.all([get<Word[]>('words.json'), get<{ lessons: Lesson[]; packs: Pack[]; exam: Record<string, ExamBank>; hw: string }>('course.json'), get<Record<string, string>>('pics.json'), get<{ free: Free[]; scenes: Scene[]; reads: Read[]; corner: Corner[]; measure: Record<string, string[]>; alike: string[][]; lab: LabScene[]; topics: LabTopic[] }>('more.json')]);
+  FREE = m.free; SCENES = m.scenes; READS = m.reads; CORNER = m.corner; MEASURE = m.measure; ALIKE = m.alike; LAB = m.lab; TOPICS = m.topics;
   WORDS = w; LESSONS = c.lessons; PACKS = c.packs; EXAM = c.exam; HANDWRITE = c.hw; PICS = p;
   for (const x of w) { WORD.set(x.id, x); BY_ZH.set(x.zh, [...(BY_ZH.get(x.zh) || []), x]); }
 }
@@ -46,7 +53,7 @@ export function lookup(zh: string, p: string[] = []): Word | undefined {
   const c = BY_ZH.get(zh); if (!c) return; const k = p.join('.');
   return c.find((w) => w.p === k) || c[0];
 }
-const NAMES: Record<string, string> = { 阿明: 'Minh (tên người)', 李月: 'Lý Nguyệt (tên người)', 小兰: 'Lan (tên người)', 小白: 'Tiểu Bạch (tên mèo)', 王: 'họ Vương', 李: 'họ Lý', 越南: 'Việt Nam', 越南语: 'tiếng Việt', 河内: 'Hà Nội', 北京: 'Bắc Kinh', 上海: 'Thượng Hải', 星期几: 'thứ mấy', 肉菜: 'món mặn', 点儿: 'một chút', 玩儿: 'chơi', 话: 'lời nói' };
+const NAMES: Record<string, string> = { 阿明: 'Minh (tên người)', 李月: 'Lý Nguyệt (tên người)', 小明: 'Tiểu Minh (tên người)', 小兰: 'Lan (tên người)', 小白: 'Tiểu Bạch (tên mèo)', 王: 'họ Vương', 李: 'họ Lý', 越南: 'Việt Nam', 越南语: 'tiếng Việt', 河内: 'Hà Nội', 北京: 'Bắc Kinh', 上海: 'Thượng Hải', 星期几: 'thứ mấy', 肉菜: 'món mặn', 点儿: 'một chút', 玩儿: 'chơi', 话: 'lời nói' };
 export const nameOf = (zh: string) => NAMES[zh];
 
 let charP: Promise<{ map: Map<string, CharInfo>; rads: Record<string, [string, string]> }> | null = null;

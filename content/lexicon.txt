@@ -1,6 +1,7 @@
 # Tên riêng và từ ghép dùng trong câu nhưng không nằm trong danh sách HSK: từ | pinyin | nghĩa
 阿明 | Ā Míng | Minh (tên người)
 李月 | Lǐ Yuè | Lý Nguyệt (tên người)
+小明 | Xiǎo Míng | Tiểu Minh (tên người)
 小兰 | Xiǎo Lán | Lan (tên người)
 王 | Wáng | họ Vương
 李 | Lǐ | họ Lý

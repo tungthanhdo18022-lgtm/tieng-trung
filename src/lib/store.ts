@@ -10,6 +10,10 @@ export type PlanTask = { id: string; kind: 'review' | 'warm' | 'unit' | 'weak' |
 export type MockRes = { id: string; lv: number; day: string; ts: number; parts: { name: string; ok: number; n: number }[]; score: number; det?: { i: number; part: string; ok: boolean; blank: boolean; why?: string }[] };
 /** bằng chứng cho từng nhiệm vụ: 1 đã gặp, 2 làm được khi có gợi ý, 3 tự trả lời, 4 nhớ lại ở lần sau */
 export type Proof = { st: 1 | 2 | 3 | 4; day: string; first: string; last: string };
+/** một lượt luyện nghe & nói. f: câu nào (0 A, 1 B, 2 C chưa từng gặp); hear: 2 đúng ngay, 1 đúng khi thử lại, 0 chưa đúng; lv: mức chép 1–4; aid: đã mở chữ hay gợi ý; cap: mức chữ cuối khi nói đuổi; own: 2 tự đáp, 1 có gợi ý, 0 chưa được; swap: đổi chi tiết; voice: nghe hiểu giọng khác; test: lượt kiểm tra lại */
+export type LabRun = { d: string; f: number; hear?: 0 | 1 | 2; lv?: 1 | 2 | 3 | 4; typed?: boolean; aid?: boolean; echo?: number; follow?: number; cap?: 'both' | 'han' | 'none'; own?: 0 | 1 | 2; swap?: 0 | 1 | 2; voice?: boolean; cause?: string; test?: boolean; week?: boolean; note?: string };
+/** một đoạn nghe rồi xác nhận: số ý giữ được, thao tác đúng ngay, hỏi lại được, sửa hiểu lầm được */
+export type TopicRun = { d: string; kept?: number; act?: boolean; ask?: boolean; fix?: boolean; aid?: boolean };
 export type Ask = { id: string; text: string; note: string; where: string; day: string; done?: boolean };
 export type State = {
   v: 1; created: string; profile: Profile; set: Settings;
@@ -21,6 +25,7 @@ export type State = {
   plan: { day: string; tasks: PlanTask[]; light?: boolean; note?: string } | null;
   nv: Record<string, Proof>; again: { id: string; due: string; n: number }[]; hw: Record<string, { n: number; best: number; day: string }>;
   asks: Ask[]; given: { unit: string; from: string }[]; saved: [string, string][]; todayMins: { day: string; mins: number } | null;
+  lab: Record<string, LabRun[]>; topic: Record<string, TopicRun[]>; misread: number;
 };
 export const dayStr = (d: Date = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 export const parseDay = (s: string) => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d, 12); };
@@ -29,7 +34,7 @@ export const diffDays = (a: string, b: string) => Math.round((+parseDay(b) - +pa
 const KEY = 'tieng-trung.v1';
 export const fresh = (): State => ({
   v: 1, created: dayStr(), profile: { done: false, name: '', mins: 30, days: [1, 2, 3, 4, 5, 6, 0], target: 1, date: '', start: 'zero', region: 'bac', quiet: false },
-  set: { py: 'always', rate: 1, theme: 'light', autoplay: true, sfx: true, size: 0, look: 2 }, units: {}, cards: {}, star: [], skill: {}, sound: {}, log: {}, wrong: [], mock: [], plan: null, nv: {}, again: [], hw: {}, asks: [], given: [], saved: [], todayMins: null,
+  set: { py: 'always', rate: 1, theme: 'light', autoplay: true, sfx: true, size: 0, look: 2 }, units: {}, cards: {}, star: [], skill: {}, sound: {}, log: {}, wrong: [], mock: [], plan: null, nv: {}, again: [], hw: {}, asks: [], given: [], saved: [], todayMins: null, lab: {}, topic: {}, misread: 0,
 });
 /** Bộ màu mới (look 2) mặc định sáng: bản cũ đang "theo máy" thì chuyển sang sáng một lần, sau đó giữ đúng lựa chọn của người dùng */
 const looks = (c: Settings): Settings => (c.look === 2 ? c : { ...c, look: 2, theme: c.theme === 'dark' ? 'dark' : 'light' });
@@ -78,6 +83,13 @@ export function logProof(id: string, ok: boolean, hint: boolean, last: string) {
 export function scheduleAgain(id: string, ok: boolean, hint: boolean) {
   update((s) => { const o = s.again.find((x) => x.id === id); const n = ok && !hint ? (o?.n || 0) + 1 : 0; const gap = n ? [3, 7, 16, 35][Math.min(n - 1, 3)] : ok ? 2 : 1; const rest = s.again.filter((x) => x.id !== id); s.again = n > 4 ? rest : [...rest, { id, due: addDays(dayStr(), gap), n }]; });
 }
+/** lưu một lượt nghe & nói, giữ 20 lượt gần nhất mỗi tình huống */
+export function logLab(id: string, r: Omit<LabRun, 'd' | 'week'>, redo = false) {
+  update((s) => { const old = redo ? (s.lab[id] || []).slice(0, -1) : s.lab[id] || [], d = dayStr(); const good = (x: LabRun) => x.hear === 2 && x.own === 2; const first = old.find(good); const week = !!first && diffDays(first.d, d) >= 7 && good(r as LabRun) && !r.aid;
+    s.lab = { ...s.lab, [id]: [...old, { ...r, d, ...(week ? { week } : {}) }].slice(-20) }; });
+}
+export const logTopic = (id: string, r: Omit<TopicRun, 'd'>) => update((s) => { s.topic = { ...s.topic, [id]: [...(s.topic[id] || []), { ...r, d: dayStr() }].slice(-20) }; });
+export const logMisread = () => update((s) => { s.misread = (s.misread || 0) + 1; });
 export const logWrite = (c: string, miss: number) => update((s) => { const o = s.hw[c]; s.hw = { ...s.hw, [c]: { n: (o?.n || 0) + 1, best: Math.min(miss, o?.best ?? 99), day: dayStr() } }; });
 export const addAsk = (text: string, where: string) => update((s) => { if (!s.asks.some((a) => a.text === text && !a.done)) s.asks = [{ id: Date.now().toString(36), text, where, note: '', day: dayStr() }, ...s.asks].slice(0, 200); });
 export const saveSent = (zh: string, vi: string) => update((s) => { s.saved = s.saved.some((x) => x[0] === zh) ? s.saved.filter((x) => x[0] !== zh) : [[zh, vi] as [string, string], ...s.saved].slice(0, 300); });

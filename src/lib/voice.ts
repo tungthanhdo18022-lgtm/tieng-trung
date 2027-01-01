@@ -2,6 +2,7 @@ import { BASE } from './data';
 import { audioCtx } from './audio';
 // @ts-ignore phần lõi viết bằng .mjs để kiểm thử được trong Node
 import * as A from './asr-core.mjs';
+import { flow, gaps, leaked, splitBy, type Flow } from './flow';
 export type SylScore = { syl: string; i: string; f: string; t: number; er: boolean; si: number; sf: number; st: number; hi: string; hf: string; ht: number; from: number; to: number; score: number };
 export type Result = { ok: boolean; why: string; syl: SylScore[]; total: number };
 export type Pitch = { f0: Float32Array; st: (number | null)[] };
@@ -10,6 +11,13 @@ export const loadVoice = () => (model ||= fetch(`${BASE}data/voice.bin`).then((r
 export const splitSyl: (s: string) => { i: string; f: string; t: number; er: boolean } = A.splitSyl;
 async function to16k(buf: AudioBuffer): Promise<Float32Array> {
   const o = new OfflineAudioContext(1, Math.max(1, Math.ceil(buf.duration * 16000)), 16000); const s = o.createBufferSource(); s.buffer = buf; s.connect(o.destination); s.start(); return (await o.startRendering()).getChannelData(0);
+}
+const waves = new Map<string, Promise<Float32Array>>();
+const wave = (url: string) => { if (!waves.has(url)) waves.set(url, fetch(url).then((r) => { if (!r.ok) throw new Error(); return r.arrayBuffer(); }).then((b) => audioCtx().decodeAudioData(b)).then(to16k)); return waves.get(url)!; };
+/** nhận xét nhịp nói so với bản mẫu; along: thu trong lúc mẫu đang phát */
+export async function judgeFlow(x: Float32Array, me: Result, syls: string[], url: string, sizes: number[], names: string[], along: boolean): Promise<Flow> {
+  const r = await wave(url).catch(() => null); if (r && along && leaked(x, r)) return { k: 'leak', unit: -1, txt: 'Giọng mẫu lọt vào micro nên nhận xét không đáng tin. Đeo tai nghe rồi thu lại.' };
+  const M = await loadVoice(); const y = A.trim(x) as Float32Array, t = r && (A.trim(r) as Float32Array | null); const k = t ? A.score(M, t, syls) : null; return flow(me.syl, k?.ok ? k.syl : null, gaps(y), sizes, names, splitBy((p, z) => { const q = A.trim(p) as Float32Array | null, v = q && (A.score(M, q, z) as any); return v?.ok ? v.syl.reduce((n: number, e: { score: number }) => n + e.score, 0) / z.length : 0; }, y, syls));
 }
 const refs = new Map<string, Promise<Pitch>>();
 /** đường cao độ của bản mẫu */

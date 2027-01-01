@@ -45,6 +45,22 @@ export function playFiles(urls: string[], onStep: (i: number) => void, gap = 300
   (async () => { for (let i = 0; i < urls.length; i++) { if (i) { await new Promise((s) => setTimeout(s, gap)); if (my !== token) break; } onStep(i); await playUrl(urls[i], urls[i].startsWith('blob:') ? 1 : rate, my); if (my !== token) break; } onStep(-1); })();
   return () => { if (my === token) stop(); };
 }
+/** Phát từng đoạn rồi chừa khoảng trống cho người học nói. turn(i, true): đến lượt người học. Trả về true nếu chạy hết. */
+export async function playTurns(items: { urls: string; zh: string; wait: boolean }[], turn: (i: number, you: boolean) => void, r?: number): Promise<boolean> {
+  stop(); const my = token;
+  for (let i = 0; i < items.length; i++) { turn(i, false); const at = performance.now(); if (!(await playUrl(items[i].urls, r ?? rate, my))) { if (my !== token) return false; await tts(items[i].zh, r ?? rate); } if (my !== token) return false; const d = performance.now() - at; if (items[i].wait) turn(i, true); await new Promise((s) => setTimeout(s, items[i].wait ? d * 1.15 + 700 : 260)); if (my !== token) return false; }
+  return true;
+}
+/** câu có một cụm bị tiếng ồn che */
+export async function playNoisy(urls: string[], at: number): Promise<void> {
+  stop(); const my = token; const c = audioCtx(); await c.resume();
+  const bufs = await Promise.all(urls.map((u) => fetch(u).then((r) => { if (!r.ok) throw new Error(); return r.arrayBuffer(); }).then((b) => c.decodeAudioData(b)))).catch(() => null); if (!bufs || my !== token) return;
+  let t = c.currentTime + 0.05; const src: AudioBufferSourceNode[] = [];
+  bufs.forEach((b, i) => { const s = c.createBufferSource(), g = c.createGain(); s.buffer = b; g.gain.value = i === at ? 0.05 : 1; s.connect(g).connect(c.destination); s.start(t); src.push(s);
+    if (i === at) { const n = c.createBuffer(1, Math.ceil(b.duration * c.sampleRate), c.sampleRate), d = n.getChannelData(0); let v = 0; for (let k = 0; k < d.length; k++) { v = v * 0.86 + (Math.random() * 2 - 1) * 0.14; d[k] = v * 0.9 * Math.min(1, k / 900, (d.length - k) / 900); } const z = c.createBufferSource(); z.buffer = n; z.connect(c.destination); z.start(t); src.push(z); }
+    t += b.duration - 0.04; });
+  await new Promise<void>((res) => { const h = setInterval(() => { if (my !== token) { src.forEach((x) => { try { x.stop(); } catch { /* đã dừng */ } }); } if (my !== token || c.currentTime >= t) { clearInterval(h); res(); } }, 60); });
+}
 let ctx: AudioContext | null = null;
 export const audioCtx = () => (ctx ||= new (window.AudioContext || (window as any).webkitAudioContext)());
 /** tiếng báo đúng / sai nhẹ */

@@ -1,4 +1,4 @@
-import { FREE, LESSONS, PACKS, SCENES } from './data';
+import { FREE, LAB, LESSONS, PACKS, SCENES } from './data';
 import { STARTER } from '../content/starter';
 import { dueCards, wordIds } from './srs';
 import { acc, addDays, dayStr, diffDays, getState, parseDay, update, type PlanTask, type State } from './store';
@@ -56,7 +56,7 @@ export const soundName = (k: string) => { const [a, b] = k.split(':'); return a 
 export function daysAway(s: State) { const d = Object.keys(s.log).filter((k) => k < dayStr() && (s.log[k].n > 0 || s.log[k].units.length)).sort().at(-1); return d ? diffDays(d, dayStr()) : 0; }
 export const minsToday = (s: State) => (s.todayMins?.day === dayStr() ? s.todayMins.mins : s.profile.mins);
 /** các câu/nhiệm vụ đến hẹn kiểm tra lại */
-export const againDue = (s: State) => s.again.filter((x) => x.due <= dayStr() && (FREE.some((f) => f.id === x.id) || SCENES.some((c) => c.id === x.id)));
+export const againDue = (s: State) => s.again.filter((x) => x.due <= dayStr() && (FREE.some((f) => f.id === x.id) || SCENES.some((c) => c.id === x.id) || LAB.some((c) => c.id === x.id)));
 /** Lập kế hoạch cho hôm nay. Mỗi việc đều kèm lý do để người học hiểu vì sao phải làm. */
 export function makePlan(s: State): NonNullable<State['plan']> {
   const day = dayStr(), B = minsToday(s), tasks: PlanTask[] = []; let left = B; const q = s.profile.quiet;
